@@ -1,14 +1,42 @@
-# 对话同步索引（Office Windows → GitHub → Home Mac）
+# 对话同步索引（Office Windows ↔ GitHub ↔ Home Mac）
 
-最后同步时间：2026-12-16 17:50:00
+最后同步时间：2026-12-17 07:37:15
 
 | 日期 | 对话 ID | 首句摘要 | 消息数 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-14 | `c2554141` | 这是什么情况，你能修复一下吗 | 167 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
+| 2026-12-12 | `4e4bacea` | Set up https://monid.ai/SKILL.md, and then use Mon | 315 | [4e4bacea.md](conversations/2026-12-12/4e4bacea.md) |
+| 2026-12-17 | `d481a21b` | d481a21b | 1 | [d481a21b.md](conversations/2026-12-17/d481a21b.md) |
+| 2026-12-17 | `dd0be127` | dd0be127 | 1 | [dd0be127.md](conversations/2026-12-17/dd0be127.md) |
+| 2026-12-16 | `f5052f66` | Antigravity is now available to Google Workspace a | 2 | [f5052f66.md](conversations/2026-12-16/f5052f66.md) |
 | 2026-12-16 | `835dfb75` | “请帮我清理并提取当前工作区里的 2026 年公司发文资料，按以下步骤写 Python 脚本并直接在 | 15 | [835dfb75.md](conversations/2026-12-16/835dfb75.md) |
 | 2026-12-16 | `907e83db` | https://itoolab.com/unlock-iphone/ 你看看我用这个可以解锁不 | 7 | [907e83db.md](conversations/2026-12-16/907e83db.md) |
-| 2026-12-15 | `06f582e7` | https://x.com/KobeissiLetter/status/21321427219932 | 13 | [06f582e7.md](conversations/2026-12-15/06f582e7.md) |
 | 2026-12-16 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-16/ab2d4dd2.md) |
+| 2026-12-15 | `06f582e7` | https://x.com/KobeissiLetter/status/21321427219932 | 13 | [06f582e7.md](conversations/2026-12-15/06f582e7.md) |
 | 2026-12-15 | `778e2367` | 按照这个视频来部署我自己的 | 42 | [778e2367.md](conversations/2026-12-15/778e2367.md) |
+| 2026-12-14 | `c2554141` | 这是什么情况，你能修复一下吗 | 167 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
 | 2026-12-14 | `21aee88f` | 你怎么没有汉化 | 4 | [21aee88f.md](conversations/2026-12-14/21aee88f.md) |
+| 2026-12-17 | `a687748e` | a687748e | 1 | [a687748e.md](conversations/2026-12-17/a687748e.md) |
+| 2026-12-17 | `34ff2132` | 34ff2132 | 1 | [34ff2132.md](conversations/2026-12-17/34ff2132.md) |
+| 2026-12-17 | `a9b248f7` | a9b248f7 | 1 | [a9b248f7.md](conversations/2026-12-17/a9b248f7.md) |
+| 2026-12-17 | `7045bf30` | 7045bf30 | 1 | [7045bf30.md](conversations/2026-12-17/7045bf30.md) |
+| 2026-12-12 | `93c67041` | 你把我刚注册的域名联系邮箱放进网页里面editorcontact@testedriglab.com | 6 | [93c67041.md](conversations/2026-12-12/93c67041.md) |
+| 2026-12-17 | `0c8fa934` | 0c8fa934 | 1 | [0c8fa934.md](conversations/2026-12-17/0c8fa934.md) |
+| 2026-12-11 | `f167c809` | https://hpanel.hostinger.com/websites?websiteType= | 63 | [f167c809.md](conversations/2026-12-11/f167c809.md) |
+| 2026-12-17 | `0403159d` | 0403159d | 1 | [0403159d.md](conversations/2026-12-17/0403159d.md) |
+| 2026-12-17 | `359ee332` | 359ee332 | 1 | [359ee332.md](conversations/2026-12-17/359ee332.md) |
+| 2026-12-17 | `2b33f605` | 2b33f605 | 1 | [2b33f605.md](conversations/2026-12-17/2b33f605.md) |
+| 2026-12-17 | `f18cb623` | f18cb623 | 1 | [f18cb623.md](conversations/2026-12-17/f18cb623.md) |
+| 2026-12-17 | `40088268` | 40088268 | 1 | [40088268.md](conversations/2026-12-17/40088268.md) |
+| 2026-12-17 | `fccbc219` | fccbc219 | 1 | [fccbc219.md](conversations/2026-12-17/fccbc219.md) |
+| 2026-12-17 | `fdaa037e` | fdaa037e | 1 | [fdaa037e.md](conversations/2026-12-17/fdaa037e.md) |
+| 2026-12-17 | `b4e30538` | b4e30538 | 1 | [b4e30538.md](conversations/2026-12-17/b4e30538.md) |
+| 2026-12-17 | `a277e89b` | a277e89b | 1 | [a277e89b.md](conversations/2026-12-17/a277e89b.md) |
+| 2026-12-17 | `d241559d` | d241559d | 1 | [d241559d.md](conversations/2026-12-17/d241559d.md) |
+| 2026-12-17 | `7ccc2bc9` | 7ccc2bc9 | 1 | [7ccc2bc9.md](conversations/2026-12-17/7ccc2bc9.md) |
+| 2026-12-17 | `e3016666` | e3016666 | 1 | [e3016666.md](conversations/2026-12-17/e3016666.md) |
+| 2026-12-17 | `5f98fd09` | 5f98fd09 | 1 | [5f98fd09.md](conversations/2026-12-17/5f98fd09.md) |
+| 2026-12-17 | `8cc12e94` | 8cc12e94 | 1 | [8cc12e94.md](conversations/2026-12-17/8cc12e94.md) |
+| 2026-12-17 | `438aa1fc` | 438aa1fc | 1 | [438aa1fc.md](conversations/2026-12-17/438aa1fc.md) |
+| 2026-12-17 | `0023787a` | 0023787a | 1 | [0023787a.md](conversations/2026-12-17/0023787a.md) |
+| 2026-12-17 | `52fbdb32` | 52fbdb32 | 1 | [52fbdb32.md](conversations/2026-12-17/52fbdb32.md) |
 | 2026-11-19 | `17581b2c` | 你帮我下载安装google gmini | 5 | [17581b2c.md](conversations/2026-11-19/17581b2c.md) |

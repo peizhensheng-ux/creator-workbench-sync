@@ -8,12 +8,13 @@ import os
 import re
 import subprocess
 
-BRAIN_DIR = r"C:\Users\Lenovo\.gemini\antigravity\brain"
+BRAIN_DIR = os.path.expanduser(os.path.join("~", ".gemini", "antigravity", "brain"))
 REPO_DIR = os.path.dirname(os.path.abspath(__file__))
 CONV_OUT_DIR = os.path.join(REPO_DIR, "conversations")
 
 REDACT_PATTERNS = [
     (re.compile(r"monid_live_[A-Za-z0-9]+"), "monid_live_[REDACTED]"),
+    (re.compile(r"ghp_[A-Za-z0-9]+"), "ghp_[REDACTED]"),
     (re.compile(r"IR[A-Za-z0-9]{20,}"), "IR[REDACTED_SID]"),
     (re.compile(r"CdAFJE~[A-Za-z0-9~._-]+"), "[REDACTED_IMPACT_TOKEN]"),
     (re.compile(r"4107131647Spzlzc001！?"), "[REDACTED_WB_PASSWORD]"),
@@ -130,26 +131,47 @@ def export_all() -> list[dict]:
             "rel_path": f"conversations/{date_folder}/{short_id}.md",
         })
 
-    # Write INDEX.md
-    summaries.sort(key=lambda x: x["last_time"], reverse=True)
+    # Merge existing INDEX.md entries (from other machines) with freshly exported ones
+    merged: dict[str, dict] = {}
+    index_path = os.path.join(REPO_DIR, "INDEX.md")
+    if os.path.exists(index_path):
+        with open(index_path, "r", encoding="utf-8", errors="replace") as f:
+            for ln in f:
+                m_row = re.match(
+                    r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*`([^`]+)`\s*\|\s*(.*?)\s*\|\s*(\d+)\s*\|\s*\[[^\]]+\]\(([^)]+)\)\s*\|$",
+                    ln.strip(),
+                )
+                if m_row:
+                    merged[m_row.group(2)] = {
+                        "date": m_row.group(1),
+                        "last_time": f"{m_row.group(1)} 00:00:00",
+                        "short_id": m_row.group(2),
+                        "title": m_row.group(3),
+                        "turns": int(m_row.group(4)),
+                        "rel_path": m_row.group(5),
+                    }
+    for s in summaries:
+        merged[s["short_id"]] = s
+
+    all_summaries = sorted(merged.values(), key=lambda x: x["last_time"], reverse=True)
     idx_lines = [
-        "# 对话同步索引（Office Windows → GitHub → Home Mac）",
+        "# 对话同步索引（Office Windows ↔ GitHub ↔ Home Mac）",
         "",
         f"最后同步时间：{datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
         "",
         "| 日期 | 对话 ID | 首句摘要 | 消息数 | 链接 |",
         "| --- | --- | --- | --- | --- |",
     ]
-    for s in summaries:
+    for s in all_summaries:
         safe_title = s["title"].replace("|", "\\|")
         idx_lines.append(
             f"| {s['date']} | `{s['short_id']}` | {safe_title} | {s['turns']} | [{s['short_id']}.md]({s['rel_path']}) |"
         )
 
-    with open(os.path.join(REPO_DIR, "INDEX.md"), "w", encoding="utf-8") as f:
+    with open(index_path, "w", encoding="utf-8") as f:
         f.write("\n".join(idx_lines) + "\n")
 
-    return summaries
+    return all_summaries
 
 
 def checkpoint_workbench_db():
