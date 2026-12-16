@@ -1,0 +1,142 @@
+{
+  "code": "zh",
+  "hreflang": "zh-Hans",
+  "htmlLang": "zh-Hans",
+  "label": "简体中文",
+  "prefix": "zh",
+  "tagline": "独立 PC 硬件与桌面外设选购指南",
+  "brandSub": "硬件选购实验室",
+  "subbarLeft": "读者优先的硬件选购逻辑 — 零赞助商排名",
+  "subbarRight": "2026年12月更新 · 12 篇原创选购指南",
+  "nav": {
+    "guides": "全部指南",
+    "components": "核心硬件",
+    "monitors": "显示器",
+    "peripherals": "键鼠外设",
+    "audio": "桌面音频",
+    "editorialPolicy": "编辑准则",
+    "disclosure": "利益披露",
+    "about": "关于我们",
+    "languageLabel": "语言"
+  },
+  "home": {
+    "title": "TestedRigLab — 独立 PC 硬件与桌面外设选购指南",
+    "description": "独立、通俗易懂的 PC 硬件、显示器、键盘、鼠标与桌面音频选购指南，提供核心参数对比表、常见避坑要点与长期维护成本分析。",
+    "disclosureStrong": "编辑透明度声明：",
+    "disclosureText": "TestedRigLab 发布独立的 PC 硬件与桌面外设选购指南，专注于真实的工程权衡、静音舒适度与多年长期维护成本。没有任何品牌赞助或审批我们的榜单。",
+    "disclosureLink": "阅读完整披露声明 →",
+    "eyebrow": "独立 PC 硬件与桌面外设实验室",
+    "heroTitle": "基于真实工程权衡的选购指南，拒绝参数表噱头。",
+    "heroLead": "从安静压制 250W 的 CPU 散热、ATX 3.1 电源余量，到 OLED 文字清晰度与无声学装修房间的麦克风选型，每一篇指南都讲透真正影响体验的关键因素——以及三年后可能让你多花钱的隐性成本。",
+    "stats": [
+      [
+        "12",
+        "篇深度选购指南"
+      ],
+      [
+        "4",
+        "大核心硬件品类"
+      ],
+      [
+        "100%",
+        "本地托管原创配图"
+      ],
+      [
+        "0",
+        "赞助商付费排名"
+      ]
+    ],
+    "allGuides": "全部指南",
+    "searchPlaceholder": "搜索指南、参数或型号……",
+    "readGuide": "阅读指南 →",
+    "categoryArchive": "分类归档"
+  },
+  "article": {
+    "disclosureStrong": "编辑与推广披露：",
+    "disclosureText": "TestedRigLab 是一家独立的硬件研究媒体。所有推荐均基于真实的参数权衡与长期持有价值，绝无付费排名。文中产品按钮指向品牌官方站点或经核验的合作零售渠道；通过合作链接完成符合条件的购买可能会为我们带来少量佣金，但不会增加您的任何额外费用。",
+    "disclosureLink": "阅读完整披露政策",
+    "home": "首页",
+    "by": "作者",
+    "updated": "更新于",
+    "coverCaptionSuffix": "本地托管的编辑部硬件技术示意图。",
+    "quickVerdict": "快速选购结论",
+    "referenceSlot": "访问品牌官网",
+    "checkRef": "品牌官网",
+    "comparisonHeading": "核心规格横向对比",
+    "comparisonIntro": "在投入预算前，可使用下方对比矩阵直观比较该品类的核心硬件规格、适用场景与真实取舍。",
+    "colModel": "型号与价位",
+    "colBestFor": "最适合",
+    "colProsCons": "优缺点",
+    "colReference": "官方链接",
+    "pitfallsHeading": "常见选购避坑指南",
+    "maintenanceHeading": "长期耗材与维护成本",
+    "colComponent": "耗材 / 维护项目",
+    "colInterval": "常见周期",
+    "colEstCost": "预估费用",
+    "colNotes": "实用说明",
+    "faqHeading": "常见问题解答",
+    "moreIn": "更多相关指南："
+  },
+  "modal": {
+    "title": "产品参考入口",
+    "body": "该参考按钮预留用于在合作伙伴计划审核通过后，链接至经核验的正规零售商现货页面。我们绝不使用未经验证的跳转链接或虚假追踪链接。",
+    "close": "关闭提示"
+  },
+  "footer": {
+    "blurb": "面向 PC 硬件、显示器、输入外设与桌面工作室音频的独立选购指南。每篇指南均深入拆解真实工程权衡、常见避坑要点与多年维护成本。",
+    "categoriesHeading": "硬件分类",
+    "policiesHeading": "编辑与政策",
+    "aboutLink": "关于 TestedRigLab",
+    "editorialPolicyLink": "编辑准则",
+    "disclosureLink": "联盟推广披露",
+    "privacyLink": "隐私政策",
+    "contactLink": "联系我们",
+    "copyright": "© 2026 TestedRigLab. 保留所有权利。",
+    "note": "无外部盗链图片 · 独立编辑标准"
+  },
+  "categories": {
+    "pc-components-cooling": {
+      "name": "PC 硬件与散热",
+      "description": "面向静音、稳定台式主机的散热余量、供电架构与存储方案选购指南。"
+    },
+    "monitors-displays": {
+      "name": "显示器与屏幕",
+      "description": "覆盖游戏与生产力场景的面板技术权衡、文字清晰度、HDR 表现与桌面人体工学指南。"
+    },
+    "keyboards-mice": {
+      "name": "键盘与鼠标",
+      "description": "兼顾日常打字与竞技游戏的轴体声学、传感器稳定性、无线延迟与手腕人体工学解析。"
+    },
+    "studio-audio-mics": {
+      "name": "桌面音频与麦克风",
+      "description": "适合未做声学处理家居环境的开放式耳机声学、桌面友好型动圈麦克风与纯净耳放搭配指南。"
+    }
+  },
+  "staticPages": {
+    "about": {
+      "title": "关于 TestedRigLab",
+      "description": "TestedRigLab 的网站定位、覆盖硬件品类与内容更新节奏说明。",
+      "html": "<h1>关于 TestedRigLab</h1><p><strong>TestedRigLab</strong> 是一家独立、以线上内容为核心的硬件选购研究媒体，致力于帮助装机玩家、远程办公专业人士和桌面外设爱好者摆脱营销噪音，做出扎实可靠的购买决策。</p><h2>网站定位</h2><p>如今的硬件选购内容充斥着搬运官方新闻稿与盲目吹捧参数表的榜单。我们的目标更聚焦也更务实：讲清每一项购买背后的真实工程权衡、物理兼容性限制、人体工学现实以及多年长期维护成本，帮你将硬件精准匹配到实际工作负载与预算中。</p><h2>覆盖品类</h2><ul><li><strong>PC 硬件与散热：</strong>CPU 风冷与一体式水冷散热器、ATX 3.1 全模组电源，以及 PCIe NVMe 固态硬盘存储架构。</li><li><strong>显示器与屏幕：</strong>高刷新率电竞面板、4K 色准生产力显示器，以及 34 英寸带鱼屏方案。</li><li><strong>键盘与鼠标：</strong>热插拔机械键盘、轻量化无线游戏鼠标，以及日常人体工学主力外设。</li><li><strong>桌面音频与麦克风：</strong>开放式监听耳机、适合桌面环境的动圈 USB/XLR 麦克风，以及紧凑型桌面解码耳放一体机。</li></ul><h2>内容更新节奏</h2><p>我们按<strong>季度周期</strong>复核并更新核心选购指南，以跟进硬件小改款、固件更新、实际市场价格变动以及停产型号。若遇到厂商静默更换主控、屏幕涂层变更或质保政策调整等实质性变动，我们会在核实后立即进行计划外修订，并在每篇指南顶部清晰标注最新更新日期。</p><h2>纯线上数字媒体</h2><p>TestedRigLab 仅作为在线编辑出版物运营。如有内容咨询、勘误反馈或合作事宜，请发送邮件至 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>。</p>"
+    },
+    "editorial-policy": {
+      "title": "编辑准则",
+      "description": "说明 TestedRigLab 如何基于公开规格、官方手册、持有成本分析与真实用户反馈来研究并编写选购指南。",
+      "html": "<h1>编辑准则</h1><p>读者的信任建立在完全透明的基础之上，我们在此公开说明 <strong>TestedRigLab</strong> 每一篇指南的研究与编写方式。</p><h2>我们的研究依据（杜绝虚构实验室数据）</h2><p>TestedRigLab 是一家专注于规格分析与选购研究的出版物。<strong>我们绝不编造内部实验室跑分、虚构测试图表或捏造上手体验。</strong>每一篇选购指南都通过以下四类可核查的信息来源系统整理并交叉验证：</p><ul><li><strong>厂商公开规格参数：</strong>官方散热指标、电气合规标准（如 ATX 3.1 / PCIe 5.1）、面板技术、轴体脚位以及声学与电气额定参数。</li><li><strong>官方产品手册与技术数据表：</strong>由制造商直接发布的安装限高/限长尺寸、VESA 承重规格、USB-C PD 供电档位、质保免责条款及固件功能。</li><li><strong>长期持有与耗材成本分析：</strong>针对 3 至 5 年使用周期内的常见易损件进行务实预算评估，包括硅脂、替换耳罩、PTFE 鼠标脚贴、键帽以及一体式水冷泵寿命等。</li><li><strong>汇总的真实用户长期反馈：</strong>从硬核硬件社区长期用户中梳理反复出现的可靠性规律、固件怪癖、品控投诉及人体工学取舍。</li></ul><h2>选品与对比标准</h2><p>横向对比表中的型号均按真实买家分层精心挑选（覆盖综合首选、性价比之选及高负载或特定场景专选）。我们在介绍每个品类优势的同时，都会明确列出具体缺点与常见避坑要点。</p><h2>编辑独立性与勘误机制</h2><p>任何品牌、经销商或推广联盟都无法付费买榜、干预排序或在发布前审阅稿件。如果厂商发布了硬件修订版，或您发现任何事实与参数偏差，请致信 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>，我们将在核实后第一时间更新指南。</p>"
+    },
+    "disclosure": {
+      "title": "联盟推广披露",
+      "description": "TestedRigLab 的标准 FTC 联盟佣金披露声明，说明编辑独立性不受商家佣金影响。",
+      "html": "<h1>联盟推广披露</h1><p>根据美国联邦贸易委员会（FTC）关于广告中背书与推荐使用的指南（16 CFR Part 255），<strong>TestedRigLab</strong> 在此清晰披露本站可能获取收入的方式。</p><h2>联盟佣金的运作方式</h2><p>TestedRigLab 参与或计划参与信誉良好的电子产品零售商及硬件合作伙伴的联盟营销计划。当本站启用经核验的联盟链接后，您点击产品链接并完成符合条件的购买时，TestedRigLab 可能会获得少量佣金——<strong>且不会向您收取任何额外费用</strong>。无论您是通过本站链接还是直接访问零售商购买，支付的价格都完全一致。</p><h2>编辑判断独立于佣金之外</h2><p><strong>潜在的联盟佣金绝不会影响我们的编辑结论、选品决定、优缺点评价或对比排序。</strong>当价格更低的硬件在性价比或耐用度上优于昂贵竞品时，我们会毫不犹豫地推荐前者；无论某款产品是否具备佣金资格，我们都会坦诚记录其缺陷、兼容性限制及长期维护成本。</p><h2>品牌官网与合作渠道链接</h2><p>TestedRigLab 绝不嵌入虚假跳转或失效追踪链接。指南中的产品按钮直接指向品牌官方网站或经核验的合作零售页面，方便您直接核对最新规格参数、地区供货与质保政策。</p><h2>拒绝赞助商付费排名</h2><p>我们不接受任何以换取好评、保证入选选购指南或删除已记录产品缺点为目的的付费合作。如对本披露声明有任何疑问，请联系 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>。</p>"
+    },
+    "privacy": {
+      "title": "隐私政策",
+      "description": "TestedRigLab.com 的透明隐私实践与基础 Cookie 说明。",
+      "html": "<h1>隐私政策</h1><p><strong>最后更新：</strong>2026年12月11日</p><p><strong>TestedRigLab</strong>（<code>testedriglab.com</code>）致力于保护访问者隐私。本站是一家轻量级静态资讯出版物：无需注册用户账号、不收集支付信息，也绝不向第三方出售个人数据。</p><h2>1. 我们收集的信息</h2><ul><li><strong>标准服务器日志：</strong>与大多数网站托管服务一样，我们的托管基础设施可能会临时记录基础技术请求数据（例如 IP 地址、浏览器类型、来源页面及时间戳），仅用于站点安全防护、DDoS 缓解与可用性诊断。</li><li><strong>主动发送的电子邮件：</strong>如果您向 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> 发送勘误或咨询邮件，我们仅会使用您的邮箱地址与邮件内容来回复您的请求。</li></ul><h2>2. 基础 Cookie 与浏览器存储说明</h2><p>TestedRigLab 不部署侵入性的跨站行为广告追踪器。我们对 Cookie 与本地浏览器存储的使用保持在最低限度：</p><ul><li><strong>必要与托管层 Cookie：</strong>我们的托管或 CDN 层可能会设置基础技术性 Cookie，仅用于保障网站安全、负载均衡和页面稳定分发。您所选择的界面语言可能会保存在浏览器的本地存储中。</li><li><strong>第三方零售商 Cookie（外链跳转）：</strong>未来启用经核验的联盟链接后，当您点击跳转至第三方零售商网站时，该零售商或其联盟网络可能会在您的浏览器中放置标准的引荐 Cookie，用于归因符合条件的订单。此类 Cookie 完全受对应零售商隐私政策的约束。</li></ul><h2>3. 管理您的 Cookie 偏好</h2><p>您可以随时通过网页浏览器设置查看、拦截或删除 Cookie。拦截非必要 Cookie 不会影响您正常阅读 TestedRigLab 上的任何选购指南。</p><h2>4. 政策更新与联系方式</h2><p>随着站点功能演进，我们可能会更新本隐私政策，并在本页顶部标明最新修订日期。如涉及隐私问题或邮件通信数据删除请求，请致信 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>。</p>"
+    },
+    "contact": {
+      "title": "联系我们",
+      "description": "通过 editorcontact@testedriglab.com 联系 TestedRigLab，咨询商务合作、品牌事宜或提交内容勘误。",
+      "html": "<h1>联系 TestedRigLab</h1><p>我们欢迎读者反馈、事实勘误与正规的行业联系。作为一家纯线上数字出版物，电子邮件是联系我们编辑团队最快、最可靠的方式。</p><p><strong>主要联系邮箱：</strong> <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a></p><h2>1. 内容勘误与规格更新</h2><p>硬件厂商经常静默调整元器件批次、推送固件更新或停产特定型号。如果您在任何指南中发现过时的规格参数、价位区间或文字错漏，请发送邮件至 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>，邮件主题注明 <code>[Correction]</code>，并附上：</p><ul><li>对应指南的标题或页面链接</li><li>存在疑问的具体产品型号与规格参数</li><li>官方厂商数据表或产品手册的参考信息</li></ul><h2>2. 商务与联盟合作</h2><p>有关联盟网络资质审核、零售商数据对接或常规商务合作，请致信 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> 并在主题注明 <code>[Partnership]</code>。请注意，我们不出售外链植入、客座软文或付费榜单席位。</p><h2>3. 品牌与公关联系</h2><p>硬件品牌及公关代表如需分享官方产品技术手册、新闻稿、固件更新日志或停产通知，请发送邮件至 <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>，主题注明 <code>[Brand Inquiry]</code>。提供产品资料不代表保证获得编辑报道，也不会影响我们的独立推荐结论。</p>"
+    }
+  }
+}

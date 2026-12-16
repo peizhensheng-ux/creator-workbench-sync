@@ -1,0 +1,16 @@
+# Node / Next.js build artifacts
+**/node_modules/
+**/.next/
+**/.env
+**/.env.*
+
+# SQLite WAL / SHM lock files (main .db is synced after checkpoint)
+**/*.db-wal
+**/*.db-shm
+
+# Python / OS / Build outputs
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+testedriglab/dist/

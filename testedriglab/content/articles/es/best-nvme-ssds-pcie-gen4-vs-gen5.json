@@ -1,0 +1,207 @@
+{
+  "slug": "best-nvme-ssds-pcie-gen4-vs-gen5",
+  "category": "pc-components-cooling",
+  "categoryName": "Componentes de PC y Refrigeración",
+  "title": "Mejores SSD NVMe PCIe Gen 4 vs. Gen 5 para equipos de juegos y estaciones de trabajo",
+  "subtitle": "Realidad de lectura aleatoria 4K con cola baja, saturación de caché SLC, calor del controlador y cuándo el ancho de banda secuencial Gen 5 justifica de verdad su sobrecoste.",
+  "metaDescription": "Compara SSD NVMe PCIe Gen 4 y Gen 5 para juegos y estaciones de trabajo: latencia aleatoria 4K, escritura sostenida, DRAM vs. HMB y disipación necesaria.",
+  "author": "Equipo de Hardware de TestedRigLab",
+  "updatedDate": "2026-12-11",
+  "readTime": "6 min de lectura",
+  "coverAlt": "Esquema técnico minimalista de un SSD NVMe M.2 2280 que muestra el controlador PCIe, la caché DRAM, los chips de memoria NAND flash y un disipador de aluminio con aletas.",
+  "quickVerdict": {
+    "summary": "Para juegos, multitarea diaria y la mayoría del trabajo creativo, un SSD TLC PCIe Gen 4 de gama alta de 2 TB ofrece una agilidad prácticamente idéntica a una unidad Gen 5 por aproximadamente la mitad de precio y con mucho menos calor. Compra un SSD PCIe Gen 5 solo si tu estación de trabajo ingiere con regularidad flujos de vídeo RAW de varios gigabytes, grandes puntos de control de modelos de IA o conjuntos de datos locales masivos.",
+    "topPicks": [
+      {
+        "label": "Mejor en general",
+        "productId": "wd-black-sn850x-2tb",
+        "productName": "WD_BLACK SN850X 2TB",
+        "oneLiner": "Lecturas aleatorias rápidas en cola baja, caché DRAM dedicada y eficiencia fresca a una sola cara lo convierten en el Gen 4 insignia más seguro."
+      },
+      {
+        "label": "Mejor relación calidad-precio",
+        "productId": "lexar-nm790-2tb",
+        "productName": "Lexar NM790 2TB",
+        "oneLiner": "Controlador TLC sin DRAM muy fresco que rinde muy por encima de su precio en bibliotecas de juegos y uso general de escritorio."
+      },
+      {
+        "label": "Mejor para cargas exigentes",
+        "productId": "crucial-t705-2tb",
+        "productName": "Crucial T705 2TB",
+        "oneLiner": "Rendimiento secuencial Gen 5 de 14 500 MB/s para discos de trabajo en 8K y transferencias de grandes conjuntos de datos locales."
+      }
+    ]
+  },
+  "introParagraphs": [
+    "Las velocidades secuenciales anunciadas en las cajas de SSD NVMe se han duplicado desde los 7000 MB/s en PCIe Gen 4 hasta superar los 14 000 MB/s en PCIe Gen 5, pero la mayoría de los jugadores apenas notan medio segundo de diferencia cronómetro en mano. Esa brecha entre pruebas sintéticas y sensación real en escritorio es la mayor trampa al comprar almacenamiento moderno.",
+    "La velocidad real depende de tu cuello de botella concreto. Arrancar Windows, compilar código y cargar recursos de mundos abiertos dependen de lecturas aleatorias 4K de baja cola y latencia, mientras que recorrer vídeo 8K sin compresión o copiar conjuntos de datos de 200 GB exige rendimiento secuencial sostenido y rápida recuperación de la caché SLC."
+  ],
+  "buyingLogicSections": [
+    {
+      "heading": "Por qué 14 000 MB/s secuenciales apenas cambian los tiempos de carga en juegos",
+      "paragraphs": [
+        "Durante la carga de un juego, la CPU pasa la mayor parte del tiempo descomprimiendo archivos y compilando sombreadores en lugar de esperar al ancho de banda bruto del bus. Incluso los títulos con DirectStorage rara vez saturan un enlace Gen 4 de 7000 MB/s durante más de una fracción de segundo.",
+        "Fíjate en las lecturas aleatorias 4K en profundidad de cola 1 (QD1). Las mejores unidades Gen 4 ya alcanzan entre 85 y 100 MB/s en QD1, lo bastante cerca de Gen 5 como para que destinar esos $110 de ahorro a duplicar la capacidad de 2 TB a 4 TB ofrezca una experiencia diaria notablemente mejor."
+      ]
+    },
+    {
+      "heading": "Caché DRAM frente a Host Memory Buffer (HMB) y escritura sostenida",
+      "paragraphs": [
+        "Los SSD mantienen una tabla de mapeo que vincula direcciones lógicas con celdas NAND físicas. Modelos insignia como el WD_BLACK SN850X y el Samsung 990 Pro incluyen DRAM dedicada para ese mapa, manteniendo estable la latencia en cargas mixtas exigentes, virtualización o discos casi llenos.",
+        "Las unidades TLC modernas sin DRAM como el Lexar NM790 toman prestada una pequeña porción de la RAM del sistema mediante Host Memory Buffer (HMB) para cerrar casi toda esa brecha en juegos mientras trabajan más frescas. Aun así, evita la memoria QLC para el sistema operativo o discos temporales: en cuanto se llena su caché pseudo-SLC, la escritura sostenida puede desplomarse a 150 MB/s."
+      ]
+    },
+    {
+      "heading": "Presupuesto térmico PCIe Gen 5, disipadores de placa base y líneas compartidas",
+      "paragraphs": [
+        "Los controladores PCIe Gen 5 consumen entre 9 W y 12 W bajo carga, aproximadamente el doble que una unidad Gen 4 eficiente. Sin un disipador grueso con aletas y flujo de aire constante en la caja, un SSD Gen 5 supera rápido los 75 °C a 80 °C y reduce su velocidad hasta niveles de Gen 4.",
+        "Revisa también el diagrama de reparto de líneas PCIe de tu placa base antes de comprar Gen 5. En muchas placas convencionales, ocupar una segunda ranura M.2 Gen 5 recorta la ranura principal de la GPU de x16 a x8 líneas, mientras que una ranura Gen 4 conectada al chipset evita por completo compartir líneas."
+      ]
+    }
+  ],
+  "comparisonTable": {
+    "specColumns": [
+      "Interfaz",
+      "Lect. / Escr. sec.",
+      "Caché / NAND",
+      "Resistencia / Garantía"
+    ],
+    "products": [
+      {
+        "productId": "wd-black-sn850x-2tb",
+        "name": "WD_BLACK SN850X 2TB",
+        "priceTier": "~$145–$165",
+        "specs": [
+          "PCIe 4.0 x4",
+          "7300 / 6600 MB/s",
+          "DRAM dedicada / TLC",
+          "1200 TBW / 5 años"
+        ],
+        "bestFor": "Unidad principal para sistema operativo, juegos y estación creativa mixta",
+        "pros": [
+          "Consistencia líder en tiempos de carga de juegos y sólida latencia QD1",
+          "Trabaja lo bastante fresco para los disipadores M.2 estándar de la placa"
+        ],
+        "cons": [
+          "Consumo en reposo ligeramente mayor que diseños modernos sin DRAM",
+          "La versión con disipador de fábrica choca con las cubiertas de la placa"
+        ]
+      },
+      {
+        "productId": "samsung-990-pro-2tb",
+        "name": "Samsung 990 Pro 2TB",
+        "priceTier": "~$165–$185",
+        "specs": [
+          "PCIe 4.0 x4",
+          "7450 / 6900 MB/s",
+          "DRAM dedicada / TLC",
+          "1200 TBW / 5 años"
+        ],
+        "bestFor": "Estaciones de trabajo Gen 4 eficientes y ordenadores portátiles",
+        "pros": [
+          "Excelente recuperación en escritura sostenida y bajo consumo por gigabyte",
+          "Herramientas maduras de firmware y diagnóstico en Samsung Magician"
+        ],
+        "cons": [
+          "Suele costar $15–$25 más que otros Gen 4 insignia comparables",
+          "Conviene actualizar el firmware desde el primer día para una salud óptima"
+        ]
+      },
+      {
+        "productId": "lexar-nm790-2tb",
+        "name": "Lexar NM790 2TB",
+        "priceTier": "~$120–$135",
+        "specs": [
+          "PCIe 4.0 x4",
+          "7400 / 6500 MB/s",
+          "Sin DRAM (HMB) / TLC",
+          "1500 TBW / 5 años"
+        ],
+        "bestFor": "Bibliotecas de juegos con gran valor y almacenamiento secundario fresco",
+        "pros": [
+          "Consumo y calor muy bajos incluso sin disipadores voluminosos",
+          "Generosa resistencia de 1500 TBW en un escalón de precio inferior"
+        ],
+        "cons": [
+          "Sin DRAM dedicada para bases de datos mixtas extremas o máquinas virtuales",
+          "La escritura sostenida tras agotar la caché cae antes que en modelos con DRAM"
+        ]
+      },
+      {
+        "productId": "crucial-t705-2tb",
+        "name": "Crucial T705 2TB",
+        "priceTier": "~$250–$290",
+        "specs": [
+          "PCIe 5.0 x4",
+          "14 500 / 12 700 MB/s",
+          "DRAM dedicada / TLC",
+          "1200 TBW / 5 años"
+        ],
+        "bestFor": "Edición de vídeo 8K exigente, grandes modelos de IA y transferencias masivas",
+        "pros": [
+          "Duplica el ancho de banda secuencial de los mejores SSD PCIe Gen 4",
+          "Mantiene escrituras sostenidas de varios gigabytes por segundo si está bien refrigerado"
+        ],
+        "cons": [
+          "Importante sobreprecio con ganancias mínimas en carga de videojuegos",
+          "Exige un disipador alto con aletas y flujo de aire directo en la caja"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "title": "Instalar un SSD Gen 5 bajo una chapa plana decorativa sin flujo de aire",
+      "detail": "Las placas metálicas finas pensadas para unidades Gen 3 de 4 W no pueden disipar un controlador Gen 5 de 10 W. Utiliza siempre un disipador grueso con aletas —o la armadura alta dedicada para Gen 5 de tu placa base— y asegúrate de retirar el plástico protector transparente de la almohadilla térmica."
+    },
+    {
+      "title": "Recortar la ranura principal de la GPU a x8 líneas por elegir mal el zócalo M.2",
+      "detail": "Consulta el diagrama de bloques del manual de tu placa base antes de atornillar un segundo o tercer NVMe. Algunas ranuras M.2 roban líneas de la CPU directamente a la ranura gráfica PCIe x16 principal en lugar de pasar por el chipset."
+    },
+    {
+      "title": "Comprar una unidad QLC como disco temporal o volumen de sistema y edición de vídeo",
+      "detail": "La NAND QLC tiene sentido para archivo o bibliotecas económicas de juegos, pero las escrituras frecuentes y pesadas desgastan antes las celdas y provocan desplomes acusados de velocidad al superar el 70 % de capacidad. Quédate con TLC para cualquier unidad principal de arranque o proyectos."
+    }
+  ],
+  "maintenanceAndConsumables": {
+    "intro": "Las unidades de estado sólido no tienen piezas móviles, así que el costo a largo plazo se centra en almohadillas térmicas, mantenimiento de firmware y reutilización limpia de unidades antiguas.",
+    "items": [
+      {
+        "component": "Almohadillas térmicas M.2 de repuesto (1,0 mm–1,5 mm)",
+        "interval": "Cada 3–4 años o al cambiar de placa base",
+        "estimatedCost": "$8–$15",
+        "notes": "Las almohadillas de silicona de fábrica se resecan o se rompen al retirar disipadores; iguala bien el grosor para que el controlador haga contacto firme."
+      },
+      {
+        "component": "Disipador M.2 de aluminio de perfil bajo adicional",
+        "interval": "Mejora única si la placa carece de disipador",
+        "estimatedCost": "$12–$25",
+        "notes": "Imprescindible para unidades Gen 4 rápidas o Gen 5 instaladas en ranuras descubiertas o estaciones de trabajo más antiguas."
+      },
+      {
+        "component": "Carcasa externa NVMe USB 3.2 / USB4",
+        "interval": "En ciclos de renovación de 4–5 años",
+        "estimatedCost": "$20–$55",
+        "notes": "Convierte un SSD interno Gen 4 retirado de 1 TB o 2 TB en una unidad portátil robusta para copias de seguridad o transferencias rápidas."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona un SSD PCIe Gen 5 en una ranura PCIe Gen 4 de la placa base?",
+      "answer": "Sí; PCIe es retrocompatible, por lo que funcionará con seguridad a unos 7200 MB/s. Ahorra el sobreprecio de Gen 5 salvo que tu CPU y placa base admitan de forma nativa líneas M.2 PCIe 5.0."
+    },
+    {
+      "question": "¿Cuánto espacio libre conviene dejar en un SSD NVMe?",
+      "answer": "Deja al menos entre un 15 % y un 20 % libre. La caché SLC dinámica se reduce bruscamente cuando una unidad supera el 90 % de ocupación, ralentizando las escrituras sostenidas y acelerando el desgaste interno de la NAND."
+    },
+    {
+      "question": "¿Debo comprar el SSD desnudo o la versión con disipador preinstalado?",
+      "answer": "Compra la versión desnuda para placas base modernas de escritorio que incluyan disipadores M.2 integrados. Elige el modelo con disipador de fábrica solo para ampliar una PlayStation 5 o ranuras descubiertas sin cubierta."
+    },
+    {
+      "question": "¿Es segura una unidad HMB sin DRAM como disco principal de arranque en Windows?",
+      "answer": "Sí, siempre que utilice memoria NAND TLC como el Lexar NM790. Da el salto a DRAM dedicada solo si ejecutas bases de datos intensivas, máquinas virtuales o edición continua de vídeo 4K."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "code": "es",
+  "hreflang": "es",
+  "htmlLang": "es",
+  "label": "Español",
+  "prefix": "es",
+  "tagline": "Guías independientes de compra de hardware de PC y equipo de escritorio",
+  "brandSub": "Laboratorio de Compra de Hardware",
+  "subbarLeft": "Criterio de compra centrado en el lector — cero ubicaciones patrocinadas",
+  "subbarRight": "Actualizado en diciembre de 2026 · 12 guías originales de compra",
+  "nav": {
+    "guides": "Guías",
+    "components": "Componentes",
+    "monitors": "Monitores",
+    "peripherals": "Periféricos",
+    "audio": "Audio",
+    "editorialPolicy": "Política editorial",
+    "disclosure": "Divulgación",
+    "about": "Acerca de",
+    "languageLabel": "Idioma"
+  },
+  "home": {
+    "title": "TestedRigLab — Guías independientes de compra de hardware de PC y equipo de escritorio",
+    "description": "Guías de compra independientes y claras sobre hardware de PC, monitores, teclados, ratones y audio de escritorio, con tablas comparativas de especificaciones, errores comunes y costos de mantenimiento a largo plazo.",
+    "disclosureStrong": "Transparencia editorial:",
+    "disclosureText": "TestedRigLab publica guías independientes de compra de hardware de PC y equipo de escritorio centradas en compromisos reales de ingeniería, confort acústico y costos de mantenimiento a varios años. Ninguna marca patrocina ni aprueba nuestras clasificaciones.",
+    "disclosureLink": "Leer nuestra divulgación completa →",
+    "eyebrow": "Laboratorio Independiente de Hardware de PC y Escritorio",
+    "heroTitle": "Guías de compra basadas en compromisos de ingeniería, no en exageraciones de fichas técnicas.",
+    "heroLead": "Desde refrigeración silenciosa de CPU de 250 W y margen de potencia ATX 3.1 hasta nitidez de texto en OLED y micrófonos para habitaciones sin tratamiento acústico, cada guía explica qué marca realmente la diferencia y qué te costará dinero tres años después.",
+    "stats": [
+      [
+        "12",
+        "Guías de compra a fondo"
+      ],
+      [
+        "4",
+        "Categorías principales de hardware"
+      ],
+      [
+        "100%",
+        "Gráficos alojados localmente"
+      ],
+      [
+        "0",
+        "Ubicaciones patrocinadas"
+      ]
+    ],
+    "allGuides": "Todas las guías",
+    "searchPlaceholder": "Buscar guías, especificaciones o modelos...",
+    "readGuide": "Leer guía →",
+    "categoryArchive": "Archivo de categoría"
+  },
+  "article": {
+    "disclosureStrong": "Divulgación editorial y de afiliados:",
+    "disclosureText": "TestedRigLab es una publicación independiente de investigación de hardware. Todas las recomendaciones reflejan compromisos reales de especificaciones y valor de propiedad a largo plazo, nunca ubicaciones pagadas. Los botones de producto dirigen a los sitios oficiales de los fabricantes o a tiendas asociadas verificadas; las compras elegibles pueden generar una pequeña comisión sin costo adicional para ti.",
+    "disclosureLink": "Leer nuestra política de divulgación completa",
+    "home": "Inicio",
+    "by": "Por",
+    "updated": "Actualizado",
+    "coverCaptionSuffix": "Gráfico editorial de hardware alojado localmente.",
+    "quickVerdict": "Veredicto rápido de compra",
+    "referenceSlot": "Sitio oficial",
+    "checkRef": "Sitio oficial",
+    "comparisonHeading": "Comparativa directa de especificaciones clave",
+    "comparisonIntro": "Usa la matriz siguiente para comparar las especificaciones principales, los casos de uso previstos y los compromisos reales dentro de esta categoría antes de asignar tu presupuesto.",
+    "colModel": "Modelo y gama",
+    "colBestFor": "Ideal para",
+    "colProsCons": "Ventajas y desventajas",
+    "colReference": "Enlace oficial",
+    "pitfallsHeading": "Errores comunes de compra que debes evitar",
+    "maintenanceHeading": "Consumibles y costos de mantenimiento a largo plazo",
+    "colComponent": "Consumible / elemento de mantenimiento",
+    "colInterval": "Intervalo típico",
+    "colEstCost": "Costo est.",
+    "colNotes": "Notas prácticas",
+    "faqHeading": "Preguntas frecuentes",
+    "moreIn": "Más en"
+  },
+  "modal": {
+    "title": "Referencia del producto",
+    "body": "Este botón de referencia está reservado para enlaces verificados de disponibilidad en tiendas una vez completada la aprobación del programa de socios. Nunca utilizamos redirecciones no verificadas ni enlaces de seguimiento falsos.",
+    "close": "Cerrar referencia"
+  },
+  "footer": {
+    "blurb": "Guías independientes de compra para hardware de PC, pantallas, periféricos de entrada y audio de estudio para escritorio. Cada guía desglosa compromisos reales de ingeniería, errores frecuentes y costos de mantenimiento a varios años.",
+    "categoriesHeading": "Categorías",
+    "policiesHeading": "Editorial y políticas",
+    "aboutLink": "Acerca de TestedRigLab",
+    "editorialPolicyLink": "Política editorial",
+    "disclosureLink": "Divulgación de afiliados",
+    "privacyLink": "Política de privacidad",
+    "contactLink": "Contacto",
+    "copyright": "© 2026 TestedRigLab. Todos los derechos reservados.",
+    "note": "Sin enlaces externos a imágenes · Estándares editoriales independientes"
+  },
+  "categories": {
+    "pc-components-cooling": {
+      "name": "Componentes de PC y Refrigeración",
+      "description": "Guías de margen térmico, entrega de energía y arquitectura de almacenamiento diseñadas para equipos de escritorio silenciosos y fiables."
+    },
+    "monitors-displays": {
+      "name": "Monitores y Pantallas",
+      "description": "Compromisos de tecnología de panel, nitidez de texto, comportamiento HDR y ajuste ergonómico de escritorio para pantallas de juegos y estudio."
+    },
+    "keyboards-mice": {
+      "name": "Teclados y Ratones",
+      "description": "Acústica de interruptores, estabilidad de sensores, latencia inalámbrica y ergonomía de muñeca para escritura diaria y juego competitivo."
+    },
+    "studio-audio-mics": {
+      "name": "Audio de Estudio y Micrófonos",
+      "description": "Acústica de auriculares abiertos, micrófonos dinámicos ideales para escritorio y amplificación limpia para habitaciones sin tratamiento acústico."
+    }
+  },
+  "staticPages": {
+    "about": {
+      "title": "Acerca de TestedRigLab",
+      "description": "Posicionamiento del sitio, categorías de hardware cubiertas y calendario de actualización de contenido de TestedRigLab.",
+      "html": "<h1>Acerca de TestedRigLab</h1><p><strong>TestedRigLab</strong> es una publicación independiente y nativa digital de compra de hardware dedicada a ayudar a ensambladores de PC, profesionales remotos y entusiastas del escritorio a tomar decisiones fundamentadas sin ruido comercial.</p><h2>Posicionamiento del sitio</h2><p>La compra de hardware moderno está saturada de notas de prensa recicladas y clasificaciones infladas a partir de fichas técnicas. Nuestro objetivo es más concreto y práctico: explicar los compromisos reales de ingeniería, las restricciones de compatibilidad, la realidad ergonómica y los costos de mantenimiento a varios años detrás de cada compra, para que ajustes el hardware a tu carga de trabajo y presupuesto reales.</p><h2>Categorías que cubrimos</h2><ul><li><strong>Componentes de PC y Refrigeración:</strong> disipadores de aire y refrigeración líquida para CPU, fuentes de alimentación modulares ATX 3.1 y arquitectura de almacenamiento PCIe NVMe.</li><li><strong>Monitores y Pantallas:</strong> paneles gaming de alta tasa de refresco, pantallas 4K de productividad con precisión de color y configuraciones ultrawide de 34 pulgadas.</li><li><strong>Teclados y Ratones:</strong> teclados mecánicos hot-swap, ratones gaming inalámbricos ligeros y periféricos ergonómicos para uso diario.</li><li><strong>Audio de Estudio y Micrófonos:</strong> auriculares de estudio abiertos, micrófonos dinámicos USB/XLR adaptados al escritorio y combos compactos DAC/amplificador.</li></ul><h2>Frecuencia de actualización de contenido</h2><p>Revisamos y actualizamos nuestras guías principales con una <strong>frecuencia trimestral</strong> para reflejar nuevas revisiones de hardware, actualizaciones de firmware, cambios de precio en tienda y modelos descatalogados. Las correcciones relevantes —como cuando un fabricante modifica en silencio un controlador, el recubrimiento de un panel o una política de garantía— se aplican fuera de ciclo en cuanto se verifican, con la fecha de actualización visible en la parte superior de cada guía.</p><h2>Publicación exclusivamente digital</h2><p>TestedRigLab opera estrictamente como una publicación editorial en línea. Para consultas editoriales, correcciones o propuestas de colaboración, escríbenos a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>.</p>"
+    },
+    "editorial-policy": {
+      "title": "Política editorial",
+      "description": "Cómo TestedRigLab investiga y elabora sus guías de compra a partir de especificaciones públicas, manuales oficiales, análisis de costos de propiedad y comentarios reales de usuarios.",
+      "html": "<h1>Política editorial</h1><p>La confianza del lector depende de ser totalmente transparentes sobre cómo se investiga y redacta cada guía en <strong>TestedRigLab</strong>.</p><h2>Nuestra base de investigación (sin datos de laboratorio inventados)</h2><p>TestedRigLab es una publicación de análisis de especificaciones e investigación de compra. <strong>No fabricamos puntuaciones de laboratorio propias, gráficos sintéticos ni anécdotas ficticias de pruebas presenciales.</strong> En su lugar, cada guía de compra se compila y contrasta sistemáticamente mediante cuatro fuentes verificables:</p><ul><li><strong>Especificaciones públicas del fabricante:</strong> clasificaciones térmicas oficiales, estándares eléctricos (como ATX 3.1 / PCIe 5.1), tecnologías de panel, distribuciones de pines y especificaciones acústicas o eléctricas.</li><li><strong>Manuales oficiales y hojas técnicas:</strong> dimensiones de holgura, cargas de montaje VESA, perfiles de USB-C Power Delivery, exclusiones de garantía y capacidades de firmware documentadas directamente por los fabricantes.</li><li><strong>Análisis de propiedad a largo plazo y consumibles:</strong> presupuesto práctico de elementos de desgaste recurrente —como pasta térmica, almohadillas de repuesto, deslizadores PTFE para ratón, teclas y vida útil de bombas AIO— en un horizonte de 3 a 5 años.</li><li><strong>Comentarios reales agregados de usuarios:</strong> patrones recurrentes de fiabilidad, peculiaridades de firmware, incidencias de control de calidad y compromisos ergonómicos reportados por propietarios a largo plazo en comunidades entusiastas de hardware.</li></ul><h2>Estándares de selección y comparación de productos</h2><p>Los modelos incluidos en nuestras tablas comparativas se seleccionan para representar niveles reales y diferenciados de comprador (mejor equilibrio general, relación calidad-precio y cargas exigentes o usos especializados). Destacamos desventajas concretas y errores comunes de compra en cada categoría junto con sus puntos fuertes.</p><h2>Independencia editorial y correcciones</h2><p>Ninguna marca, distribuidor ni red de afiliados puede pagar por aparecer, dictar clasificaciones ni revisar borradores antes de su publicación. Si un fabricante actualiza una revisión de hardware o detectas una discrepancia técnica o factual, escribe a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> para que podamos verificarla y actualizar la guía con prontitud.</p>"
+    },
+    "disclosure": {
+      "title": "Divulgación de afiliados",
+      "description": "Divulgación estándar de comisiones de afiliados conforme a la FTC para TestedRigLab, explicando la independencia editorial frente a las comisiones comerciales.",
+      "html": "<h1>Divulgación de afiliados</h1><p>De conformidad con las Guías de la Comisión Federal de Comercio (FTC) sobre el uso de recomendaciones y testimonios en publicidad (16 CFR Parte 255), <strong>TestedRigLab</strong> ofrece esta divulgación clara sobre cómo puede generar ingresos nuestra publicación.</p><h2>Cómo funcionan las comisiones de afiliados</h2><p>TestedRigLab participa, o tiene previsto participar, en programas de marketing de afiliados con tiendas de electrónica y socios de hardware de confianza. Cuando los enlaces de afiliados verificados estén activos en este sitio, hacer clic en un enlace de producto y completar una compra elegible puede generar una pequeña comisión para TestedRigLab, <strong>sin ningún costo adicional para ti</strong>. El precio que pagas es idéntico tanto si utilizas nuestro enlace como si visitas directamente la tienda.</p><h2>El criterio editorial es independiente de las comisiones</h2><p><strong>Las posibles comisiones de afiliados nunca influyen en nuestras conclusiones editoriales, selecciones de productos, ventajas y desventajas ni clasificaciones comparativas.</strong> Recomendamos habitualmente hardware más económico cuando ofrece mejor valor o durabilidad que alternativas más caras, y documentamos abiertamente inconvenientes, límites de compatibilidad y costos de mantenimiento a largo plazo con independencia de si un producto genera comisión.</p><h2>Enlaces oficiales de fabricantes y socios</h2><p>TestedRigLab nunca inserta redirecciones engañosas ni enlaces de seguimiento rotos. Los botones de producto en nuestras guías enlazan directamente con los sitios web oficiales de los fabricantes o socios comerciales verificados para que puedas confirmar especificaciones y garantía actualizadas.</p><h2>Sin ubicaciones patrocinadas</h2><p>No aceptamos pagos a cambio de reseñas favorables, inclusión garantizada en guías de compra ni eliminación de inconvenientes documentados. Si tienes preguntas sobre esta divulgación, contáctanos en <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>.</p>"
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Prácticas claras de privacidad y explicación básica de cookies para TestedRigLab.com.",
+      "html": "<h1>Política de privacidad</h1><p><strong>Última actualización:</strong> 11 de diciembre de 2026</p><p><strong>TestedRigLab</strong> (<code>testedriglab.com</code>) se compromete a proteger la privacidad de sus visitantes. Este sitio es una publicación informativa estática y ligera: no exigimos cuentas de usuario, no recopilamos datos de pago y no vendemos información personal a terceros.</p><h2>1. Información que recopilamos</h2><ul><li><strong>Registros estándar del servidor:</strong> como la mayoría de los proveedores de alojamiento web, nuestra infraestructura puede registrar temporalmente datos técnicos básicos de las solicitudes (como dirección IP, tipo de navegador, URL de referencia y marcas de tiempo) estrictamente para seguridad del sitio, mitigación de ataques DDoS y diagnóstico de disponibilidad.</li><li><strong>Comunicaciones voluntarias por correo electrónico:</strong> si escribes a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> con una corrección o consulta, utilizamos tu dirección de correo y tu mensaje únicamente para responder a tu solicitud.</li></ul><h2>2. Aviso básico sobre cookies y almacenamiento del navegador</h2><p>TestedRigLab no ejecuta rastreadores publicitarios conductuales invasivos entre sitios. Nuestro uso de cookies y almacenamiento local del navegador es mínimo:</p><ul><li><strong>Cookies esenciales y de alojamiento:</strong> nuestra capa de alojamiento o CDN puede establecer cookies técnicas básicas estrictamente para mantener la seguridad del sitio, el balanceo de carga y la entrega fiable de páginas. El idioma de interfaz que elijas puede guardarse localmente en el almacenamiento del navegador.</li><li><strong>Cookies de tiendas de terceros (enlaces salientes):</strong> una vez habilitados los enlaces de afiliados verificados en el futuro, hacer clic en un enlace saliente hacia una tienda de terceros puede hacer que esa tienda o su red de afiliados coloque una cookie estándar de referencia en tu navegador para atribuir compras elegibles. Dichas cookies se rigen exclusivamente por la política de privacidad de la tienda correspondiente.</li></ul><h2>3. Gestión de tus preferencias de cookies</h2><p>Puedes revisar, bloquear o eliminar las cookies en cualquier momento desde la configuración de tu navegador web. Bloquear las cookies no esenciales no te impedirá leer ninguna guía de compra en TestedRigLab.</p><h2>4. Actualizaciones de la política y contacto</h2><p>Podemos actualizar esta Política de privacidad a medida que evolucionen las funciones del sitio, mostrando la fecha de la última revisión en la parte superior de esta página. Para consultas sobre privacidad o solicitudes de eliminación de datos relacionados con correspondencia por correo electrónico, escribe a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>.</p>"
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Contacta con TestedRigLab en editorcontact@testedriglab.com para colaboraciones comerciales, consultas de marcas y correcciones editoriales.",
+      "html": "<h1>Contacto con TestedRigLab</h1><p>Agradecemos los comentarios de los lectores, las correcciones factuales y las consultas legítimas del sector. Como publicación exclusivamente digital, el correo electrónico es la vía más rápida y fiable para contactar con nuestro equipo.</p><p><strong>Correo principal:</strong> <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a></p><h2>1. Correcciones de contenido y actualizaciones de especificaciones</h2><p>Los fabricantes de hardware suelen publicar revisiones silenciosas de componentes, actualizaciones de firmware y retiradas de modelos. Si detectas una especificación desactualizada, una franja de precio incorrecta o una errata en cualquier guía, escribe a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> con el asunto <code>[Correction]</code> e incluye:</p><ul><li>El título o la URL de la guía</li><li>El modelo de producto y la especificación concretos</li><li>Un enlace o referencia a la hoja técnica o manual oficial del fabricante</li></ul><h2>2. Colaboraciones comerciales y de afiliados</h2><p>Para verificación de redes de afiliados, catálogos de tiendas o consultas comerciales generales, escribe a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> con el asunto <code>[Partnership]</code>. Ten en cuenta que no vendemos inserciones de enlaces, artículos invitados ni puestos pagados en clasificaciones.</p><h2>3. Consultas de marcas y prensa</h2><p>Las marcas de hardware y representantes de prensa que compartan hojas técnicas oficiales, comunicados, historiales de firmware o avisos de descatalogación pueden escribir a <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> con el asunto <code>[Brand Inquiry]</code>. Compartir documentación o información de producto no garantiza cobertura editorial ni influye en nuestras recomendaciones independientes.</p>"
+    }
+  }
+}

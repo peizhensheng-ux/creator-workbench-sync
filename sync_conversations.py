@@ -152,7 +152,20 @@ def export_all() -> list[dict]:
     return summaries
 
 
+def checkpoint_workbench_db():
+    db_path = os.path.join(REPO_DIR, "creator-workbench", "data", "workbench.db")
+    if os.path.exists(db_path):
+        try:
+            import sqlite3
+            conn = sqlite3.connect(db_path, timeout=5)
+            conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+            conn.close()
+        except Exception as e:
+            print("DB checkpoint skipped:", e)
+
+
 def git_push():
+    checkpoint_workbench_db()
     subprocess.run(["git", "-C", REPO_DIR, "add", "-A"], check=True)
     status = subprocess.run(
         ["git", "-C", REPO_DIR, "status", "--porcelain"],
@@ -161,7 +174,7 @@ def git_push():
     if not status.stdout.strip():
         print("No changes to commit.")
         return
-    msg = f"sync conversations {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}"
+    msg = f"sync workbench, site & conversations {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}"
     subprocess.run(["git", "-C", REPO_DIR, "commit", "-m", msg], check=True)
     subprocess.run(["git", "-C", REPO_DIR, "push", "-u", "origin", "main"], check=True)
     print("Pushed:", msg)

@@ -1,0 +1,207 @@
+{
+  "slug": "best-atx-31-modular-power-supplies",
+  "category": "pc-components-cooling",
+  "categoryName": "Componentes de PC y Refrigeración",
+  "title": "Cómo elegir una fuente de alimentación modular ATX 3.1 sin pagar de más",
+  "subtitle": "Claves de seguridad del conector 12V-2x6, picos transitorios de potencia, curvas de eficiencia y ajuste acústico en unidades de 750 W a 1000 W.",
+  "metaDescription": "Aprende a elegir una fuente modular ATX 3.1 sin pagar de más: seguridad del conector 12V-2x6, margen para picos transitorios, ruido Cybenetics y vataje real.",
+  "author": "Equipo de Hardware de TestedRigLab",
+  "updatedDate": "2026-12-11",
+  "readTime": "6 min de lectura",
+  "coverAlt": "Esquema técnico minimalista de una fuente modular ATX 3.1 que muestra los pines de detección 12V-2x6, la distribución del raíl principal y el flujo de aire del ventilador.",
+  "quickVerdict": {
+    "summary": "La mayoría de los equipos modernos de juegos y creación con una sola GPU encuentran su punto óptimo en una fuente modular ATX 3.1 de 850 W y categoría Gold bien construida con cable 12V-2x6 nativo. Evita pagar de más por distintivos Titanium o unidades sobredimensionadas de 1200 W salvo que combines una GPU tope de gama de más de 450 W con una CPU de 250 W a plena carga simultánea.",
+    "topPicks": [
+      {
+        "label": "Mejor en general",
+        "productId": "corsair-rm850x-atx-31",
+        "productName": "Corsair RM850x (2024 ATX 3.1)",
+        "oneLiner": "Ajuste acústico ultrasilencioso, cables flexibles con relieve y cumplimiento nativo 12V-2x6 respaldados por 10 años de garantía."
+      },
+      {
+        "label": "Mejor relación calidad-precio",
+        "productId": "msi-mag-a850gl-pcie5",
+        "productName": "MSI MAG A850GL PCIE5",
+        "oneLiner": "Profundidad compacta de 140 mm y conector 12V-2x6 bicolor que confirma visualmente el encaje completo a un precio muy competitivo."
+      },
+      {
+        "label": "Mejor para cargas exigentes",
+        "productId": "seasonic-vertex-gx-1000-atx-31",
+        "productName": "Seasonic Vertex GX-1000 (ATX 3.1)",
+        "oneLiner": "Amplio margen de 1000 W, regulación de voltaje impecable y curvas de ventilador tranquilas para estaciones de trabajo con GPU insignia."
+      }
+    ]
+  },
+  "introParagraphs": [
+    "Comprar una fuente de alimentación resulta frustrante porque la etiqueta de la caja —una cifra en vatios y un sello 80 Plus— oculta los factores que protegen de verdad tu equipo. Dos fuentes Gold de 850 W con apenas $15 de diferencia pueden tener niveles de ruido, supresión de rizado, tiempo de retención y flexibilidad de cables radicalmente distintos.",
+    "El salto a ATX 3.0 y ATX 3.1 trajo mejoras eléctricas y mecánicas reales para las GPU actuales, sobre todo ante picos de potencia de microsegundos y conectores de 12 V de alta corriente. Saber qué detalles de ATX 3.1 importan de verdad —y qué gamas de marketing sobran— ahorra entre $60 y $100 sin comprometer la estabilidad."
+  ],
+  "buyingLogicSections": [
+    {
+      "heading": "ATX 3.1 vs. ATX 3.0: qué cambia realmente el conector 12V-2x6",
+      "paragraphs": [
+        "ATX 3.1 sustituye el antiguo encabezado 12VHPWR por el conector revisado 12V-2x6. Los pines principales de potencia son 0,25 milímetros más largos mientras que los cuatro pines de detección son 1,5 milímetros más cortos. Si un enchufe queda a medio insertar, los pines de detección retraídos pierden contacto primero e impiden entregar alta potencia a través de una unión floja y de alta resistencia.",
+        "Tanto ATX 3.0 como ATX 3.1 exigen soportar picos transitorios de microsegundos: hasta el 200 % de la potencia nominal durante 100 microsegundos y hasta el 300 % en el cable de la GPU. Como ATX 3.1 reduce el tiempo mínimo de retención (hold-up) de 17 ms a 12 ms, las unidades superiores siguen diferenciándose con condensadores principales de más de 16 ms."
+      ]
+    },
+    {
+      "heading": "Calcular el vataje según picos transitorios y el punto óptimo del 40 %–60 %",
+      "paragraphs": [
+        "Suma el consumo pico realista de tu CPU y la potencia de placa de tu GPU, añade 100 W para placa base, unidades y ventiladores, y multiplica por 1,25 a 1,35 para mantener margen silencioso. Una CPU de juegos de 150 W con una GPU de 320 W ronda los 550 W de carga DC pico, haciendo ideal una fuente ATX 3.1 de 850 W.",
+        "Hacer trabajar una fuente entre el 40 % y el 65 % de carga durante el juego la mantiene cerca de su eficiencia máxima y por debajo de los umbrales agresivos del ventilador. Comprar 1200 W para un equipo de 450 W desperdicia dinero y puede dejar la fuente en una zona menos eficiente durante el uso ligero de escritorio."
+      ]
+    },
+    {
+      "heading": "Sellos de eficiencia frente a curvas acústicas, tiempo de retención y flexibilidad de cables",
+      "paragraphs": [
+        "Pasar de 80 Plus Gold a Platinum o Titanium suele ahorrar solo entre un 2 % y un 4 % en pérdidas de conversión, unos 8 a 15 vatios jugando. Salvo que tu PC renderice medio día con tarifas eléctricas elevadas, pagar $80 extra por Titanium tarda años en amortizarse.",
+        "En su lugar, revisa las notas acústicas independientes de Cybenetics (A- o superior) y ventiladores con rodamiento fluidodinámico (FDB) e histéresis suave en modo cero RPM. La flexibilidad de los cables también cuenta: los condensadores rígidos integrados en el cable complican el guiado en espacios estrechos, mientras que los cables flexibles con relieve reducen la tensión mecánica sobre el conector de la GPU."
+      ]
+    }
+  ],
+  "comparisonTable": {
+    "specColumns": [
+      "Potencia / Norma",
+      "Eficiencia y ruido",
+      "Conector GPU",
+      "Fondo / Garantía"
+    ],
+    "products": [
+      {
+        "productId": "corsair-rm850x-atx-31",
+        "name": "Corsair RM850x (2024 ATX 3.1)",
+        "priceTier": "~$135–$155",
+        "specs": [
+          "850 W / ATX 3.1",
+          "Cybenetics Gold / ruido A-",
+          "12V-2x6 nativo (600 W)",
+          "160 mm / 10 años"
+        ],
+        "bestFor": "Equipos silenciosos de gama media-alta con una GPU que priorizan longevidad",
+        "pros": [
+          "Ventilador de cúpula magnética de 140 mm muy silencioso con dial manual",
+          "Cables modulares flexibles con relieve que facilitan el guiado estrecho"
+        ],
+        "cons": [
+          "Su longitud de 160 mm va justa en cajas compactas con jaulas frontales de discos",
+          "Cuesta $25–$35 más que rivales Gold ATX 3.1 de entrada"
+        ]
+      },
+      {
+        "productId": "msi-mag-a850gl-pcie5",
+        "name": "MSI MAG A850GL PCIE5",
+        "priceTier": "~$100–$120",
+        "specs": [
+          "850 W / ATX 3.1",
+          "80 Plus Gold / ruido B+",
+          "12V-2x6 nativo (bicolor)",
+          "140 mm / 7 años"
+        ],
+        "bestFor": "Equipos de 850 W con presupuesto ajustado y semitorres compactas",
+        "pros": [
+          "La punta amarilla en el conector 12V-2x6 delata de inmediato un mal encaje",
+          "Chasis compacto de 140 mm que deja amplio espacio para el cableado"
+        ],
+        "cons": [
+          "Curva de ventilador más audible bajo cargas sostenidas superiores a 600 W",
+          "Garantía de 7 años frente a los 10 años de rivales de primer nivel"
+        ]
+      },
+      {
+        "productId": "be-quiet-pure-power-12-m-850w",
+        "name": "be quiet! Pure Power 12 M 850W",
+        "priceTier": "~$110–$125",
+        "specs": [
+          "850 W / ATX 3.1",
+          "80 Plus Gold / ruido A-",
+          "12V-2x6 nativo (600 W)",
+          "160 mm / 10 años"
+        ],
+        "bestFor": "Equipos de gama media enfocados en el silencio con 10 años de cobertura bajo $125",
+        "pros": [
+          "Ventilador de rodamiento estriado constantemente silencioso en cargas típicas de juego",
+          "Sólida estabilidad de voltaje y garantía completa de 10 años"
+        ],
+        "cons": [
+          "Sin modo semipasivo cero RPM (el ventilador gira suavemente de forma continua)",
+          "Algo menos de conectores secundarios SATA y Molex"
+        ]
+      },
+      {
+        "productId": "seasonic-vertex-gx-1000-atx-31",
+        "name": "Seasonic Vertex GX-1000 (ATX 3.1)",
+        "priceTier": "~$195–$220",
+        "specs": [
+          "1000 W / ATX 3.1",
+          "80 Plus Gold / ruido A-",
+          "12V-2x6 nativo (600 W)",
+          "160 mm / 10 años"
+        ],
+        "bestFor": "GPU tope de gama de 450 W–600 W y estaciones de trabajo con múltiples unidades",
+        "pros": [
+          "Regulación de raíles muy ajustada y condensadores japoneses de alta calidad",
+          "Modo híbrido de ventilador conmutable y acústica refinada en baja carga"
+        ],
+        "cons": [
+          "Potencia excesiva para tarjetas gráficas de gama media por debajo de 300 W",
+          "Precio elevado muy cercano a territorio Platinum"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "title": "Reutilizar cables modulares de una fuente de alimentación anterior",
+      "detail": "La distribución de pines del lado de la fuente no está estandarizada entre marcas, ni siquiera entre distintas gamas del mismo fabricante. Enchufar un cable modular antiguo en una fuente ATX 3.1 nueva puede enviar 12 V directos a tierra o a líneas de 5 V, destruyendo al instante SSD, placas base o GPU."
+    },
+    {
+      "title": "Pagar $80 extra por eficiencia Titanium en un PC gaming de gama media",
+      "detail": "Los sellos de eficiencia miden la conversión de pared a DC, no la calidad interna ni el silencio. Una fuente Gold ATX 3.1 de primer nivel con 10 años de garantía y ventilador FDB silencioso casi siempre es mejor compra que un modelo Titanium ruidoso o sobrevalorado."
+    },
+    {
+      "title": "Forzar un doblez cerrado en el cable 12V-2x6 contra el cristal lateral",
+      "detail": "Doblar bruscamente un cable 12V-2x6 justo a la salida del conector de la GPU aplica torsión lateral sobre los pines terminales. Deja al menos 35 milímetros de tramo recto antes de curvarlo, o utiliza un cable nativo oficial de 90 grados suministrado por el fabricante de tu fuente."
+    }
+  ],
+  "maintenanceAndConsumables": {
+    "intro": "Una fuente de calidad debería sobrevivir a dos renovaciones completas de placa base y GPU si mantienes el polvo fuera de su entrada y la proteges frente a una red eléctrica inestable.",
+    "items": [
+      {
+        "component": "Limpieza de filtro antipolvo de entrada y soplado",
+        "interval": "Cada 3–6 meses",
+        "estimatedCost": "$0–$10",
+        "notes": "Enjuaga los filtros inferiores extraíbles y sécalos por completo; nunca abras la carcasa de una fuente debido al voltaje residual letal de sus condensadores."
+      },
+      {
+        "component": "Cable 12V-2x6 de repuesto oficial de la misma marca",
+        "interval": "Tras 25–30 ciclos de conexión o cambio de GPU",
+        "estimatedCost": "$20–$35",
+        "notes": "Los terminales micro-fit de alta corriente están especificados para unos 30 ciclos de conexión; sustitúyelo por un cable oficial de la marca si notas holgura."
+      },
+      {
+        "component": "Batería de repuesto para SAI interactivo en línea",
+        "interval": "Cada 3–5 años",
+        "estimatedCost": "$35–$65",
+        "notes": "Combina fuentes ATX 3.1 con PFC activo con un SAI de onda senoidal pura si tu zona sufre bajadas de tensión o microcortes frecuentes."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito una fuente ATX 3.1 si mi GPU todavía usa cables PCIe de 8 pines estándar?",
+      "answer": "No de forma estricta hoy, pero comprar ATX 3.1 tiene pleno sentido en cualquier montaje nuevo. Obtienes mayor tolerancia a picos transitorios, arquitectura moderna y un cable 12V-2x6 nativo listo para tu próxima tarjeta gráfica."
+    },
+    {
+      "question": "¿Es compatible un cable 12V-2x6 con el puerto 12VHPWR de una GPU anterior?",
+      "answer": "Sí. El cable emplea el mismo conector físico y distribución de pines, mientras que las revisiones de seguridad residen en la fuente y en los conectores de las GPU más recientes. Presiona siempre el enchufe con firmeza hasta que haga clic el pestillo."
+    },
+    {
+      "question": "¿Debe apuntar el ventilador de la fuente hacia abajo por la rejilla inferior o hacia arriba dentro de la caja?",
+      "answer": "Sobre un escritorio o suelo duro con rejilla inferior filtrada, móntala con el ventilador hacia abajo para aspirar aire fresco independiente del calor de la GPU. Móntala hacia arriba solo si la torre descansa directamente sobre una alfombra gruesa."
+    },
+    {
+      "question": "¿Importa más una certificación Cybenetics que el sello 80 Plus?",
+      "answer": "Sí. Cybenetics evalúa miles de puntos de carga, mide el consumo parásito en espera y asigna una nota acústica explícita de Standard a A++, ofreciendo una radiografía real mucho más clara que 80 Plus por sí solo."
+    }
+  ]
+}

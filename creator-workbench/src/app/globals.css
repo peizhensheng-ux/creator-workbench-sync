@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #eef4f3;
+  --surface: rgba(255, 255, 255, 0.84);
+  --ink: #111827;
+  --muted: #4b5563;
+  --border: rgba(229, 231, 235, 0.85);
+  --accent: #0f766e;
+  --accent-soft: #ccfbf1;
+}
+
+body {
+  background-color: #162a2c;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(12, 34, 36, 0.18),
+      rgba(10, 28, 30, 0.28)
+    ),
+    url("/bg-taoist-4k.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+/* Crisp frosted-glass cards floating cleanly over the deep jade-mist Taoist mountain backdrop */
+main .bg-white {
+  background-color: rgba(255, 255, 255, 0.80) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-color: rgba(255, 255, 255, 0.65) !important;
+  box-shadow: 0 8px 28px rgba(8, 28, 30, 0.14);
+}
+
+aside.bg-white {
+  background-color: rgba(255, 255, 255, 0.82) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 114, 128, 0.45);
+  border-radius: 9999px;
+}

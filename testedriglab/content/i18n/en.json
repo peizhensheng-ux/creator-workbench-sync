@@ -1,0 +1,142 @@
+{
+  "code": "en",
+  "hreflang": "en",
+  "htmlLang": "en",
+  "label": "English",
+  "prefix": "",
+  "tagline": "Independent PC Hardware & Desk Gear Buying Guides",
+  "brandSub": "Hardware Buying Lab",
+  "subbarLeft": "Reader-first hardware buying logic — zero sponsored placements",
+  "subbarRight": "Updated December 2026 · 12 Original Buying Guides",
+  "nav": {
+    "guides": "Guides",
+    "components": "Components",
+    "monitors": "Monitors",
+    "peripherals": "Peripherals",
+    "audio": "Audio",
+    "editorialPolicy": "Editorial Policy",
+    "disclosure": "Disclosure",
+    "about": "About",
+    "languageLabel": "Language"
+  },
+  "home": {
+    "title": "TestedRigLab — Independent PC Hardware & Desk Gear Buying Guides",
+    "description": "Independent, plain-English PC hardware, monitor, keyboard, mouse, and desktop audio buying guides with side-by-side spec tables, pitfalls, and long-term maintenance costs.",
+    "disclosureStrong": "Editorial Transparency:",
+    "disclosureText": "TestedRigLab publishes independent PC hardware and desk gear buying guides focused on real engineering trade-offs, acoustic comfort, and multi-year upkeep costs. No brand sponsors or approves our rankings.",
+    "disclosureLink": "Read our full disclosure →",
+    "eyebrow": "Independent PC Hardware & Desk Gear Lab",
+    "heroTitle": "Buying guides built on engineering trade-offs, not spec-sheet hype.",
+    "heroLead": "From quiet 250W CPU cooling and ATX 3.1 power headroom to OLED text clarity and untreated-room microphones, every guide explains what actually moves the needle—and what costs you money three years later.",
+    "stats": [
+      [
+        "12",
+        "Deep-Dive Buying Guides"
+      ],
+      [
+        "4",
+        "Core Hardware Categories"
+      ],
+      [
+        "100%",
+        "Locally Hosted Visuals"
+      ],
+      [
+        "0",
+        "Sponsored Placements"
+      ]
+    ],
+    "allGuides": "All Guides",
+    "searchPlaceholder": "Search guides, specs, or models...",
+    "readGuide": "Read guide →",
+    "categoryArchive": "Category Archive"
+  },
+  "article": {
+    "disclosureStrong": "Editorial & Affiliate Disclosure:",
+    "disclosureText": "TestedRigLab is an independent hardware research publication. All recommendations reflect real spec trade-offs and long-term ownership value—never paid placements. Outbound product links direct you to official manufacturer sites or verified retail partners; qualifying purchases may earn a small commission at no extra cost to you.",
+    "disclosureLink": "Read our full disclosure policy",
+    "home": "Home",
+    "by": "By",
+    "updated": "Updated",
+    "coverCaptionSuffix": "Locally hosted editorial hardware visual.",
+    "quickVerdict": "Quick Buying Verdict",
+    "referenceSlot": "Visit Official Site",
+    "checkRef": "Official Site",
+    "comparisonHeading": "Side-by-Side Core Specification Comparison",
+    "comparisonIntro": "Use the matrix below to compare core hardware specs, intended use cases, and real-world trade-offs across this category before committing your budget.",
+    "colModel": "Model & Tier",
+    "colBestFor": "Best For",
+    "colProsCons": "Pros & Cons",
+    "colReference": "Official Link",
+    "pitfallsHeading": "Common Buying Pitfalls to Avoid",
+    "maintenanceHeading": "Long-Term Consumables & Maintenance Costs",
+    "colComponent": "Consumable / Upkeep Item",
+    "colInterval": "Typical Interval",
+    "colEstCost": "Est. Cost",
+    "colNotes": "Practical Notes",
+    "faqHeading": "Frequently Asked Questions",
+    "moreIn": "More in"
+  },
+  "modal": {
+    "title": "Product Reference",
+    "body": "This reference button is reserved for verified retailer availability links once partner program approval is complete. We never use unverified redirects or fake tracking links.",
+    "close": "Close Reference"
+  },
+  "footer": {
+    "blurb": "Independent buying guides for PC hardware, displays, input peripherals, and desktop studio audio. Every guide breaks down real engineering trade-offs, common pitfalls, and multi-year upkeep costs.",
+    "categoriesHeading": "Categories",
+    "policiesHeading": "Editorial & Policies",
+    "aboutLink": "About TestedRigLab",
+    "editorialPolicyLink": "Editorial Policy",
+    "disclosureLink": "Affiliate Disclosure",
+    "privacyLink": "Privacy Policy",
+    "contactLink": "Contact",
+    "copyright": "© 2026 TestedRigLab. All rights reserved.",
+    "note": "No external image hotlinks · Independent editorial standards"
+  },
+  "categories": {
+    "pc-components-cooling": {
+      "name": "PC Components & Cooling",
+      "description": "Thermal headroom, power delivery, and storage architecture guides built for quiet, reliable desktop rigs."
+    },
+    "monitors-displays": {
+      "name": "Monitors & Displays",
+      "description": "Panel technology trade-offs, text clarity, HDR behavior, and ergonomic desk fit for gaming and studio displays."
+    },
+    "keyboards-mice": {
+      "name": "Keyboards & Mice",
+      "description": "Switch acoustics, sensor stability, wireless latency, and wrist ergonomics for daily typing and competitive play."
+    },
+    "studio-audio-mics": {
+      "name": "Studio Audio & Mics",
+      "description": "Open-back acoustics, desk-friendly dynamic microphones, and clean amplification for untreated home setups."
+    }
+  },
+  "staticPages": {
+    "about": {
+      "title": "About TestedRigLab",
+      "description": "Site positioning, hardware categories covered, and content update schedule for TestedRigLab.",
+      "html": "<h1>About TestedRigLab</h1><p><strong>TestedRigLab</strong> is an independent, digital-first hardware buying publication dedicated to helping PC builders, remote professionals, and desk-setup enthusiasts make grounded purchasing decisions without marketing noise.</p><h2>Site Positioning</h2><p>Modern hardware shopping is crowded with recycled press releases and inflated spec-sheet rankings. Our goal is narrower and more practical: explain the real engineering trade-offs, compatibility constraints, ergonomic realities, and multi-year upkeep costs behind every purchase so you can match hardware to your actual workload and budget.</p><h2>Categories We Cover</h2><ul><li><strong>PC Components &amp; Cooling:</strong> CPU air and liquid coolers, ATX 3.1 modular power supplies, and PCIe NVMe storage architecture.</li><li><strong>Monitors &amp; Displays:</strong> High-refresh gaming panels, 4K color-accurate productivity displays, and 34-inch ultrawide setups.</li><li><strong>Keyboards &amp; Mice:</strong> Hot-swappable mechanical keyboards, lightweight wireless gaming mice, and ergonomic daily drivers.</li><li><strong>Studio Audio &amp; Mics:</strong> Open-back studio headphones, desk-friendly dynamic USB/XLR microphones, and compact desktop DAC/amp combos.</li></ul><h2>Content Update Cadence</h2><p>We review and refresh our core buying guides on a <strong>quarterly schedule</strong> to account for new hardware revisions, firmware updates, street-price shifts, and discontinued SKUs. Material corrections—such as a manufacturer silently revising a controller, panel coating, or warranty policy—are applied out-of-band as soon as verified, with the updated date clearly stamped at the top of each guide.</p><h2>Digital-Only Publication</h2><p>TestedRigLab operates strictly as an online editorial publication. For editorial questions, corrections, or partnership inquiries, please reach us at <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>.</p>"
+    },
+    "editorial-policy": {
+      "title": "Editorial Policy",
+      "description": "How TestedRigLab researches and compiles buying guides from public specs, official manuals, ownership cost analysis, and real user feedback.",
+      "html": "<h1>Editorial Policy</h1><p>Reader trust depends on being completely upfront about how every guide on <strong>TestedRigLab</strong> is researched and written.</p><h2>Our Research Basis (No Fabricated Lab Data)</h2><p>TestedRigLab is a specification-analysis and buying-research publication. <strong>We do not fabricate in-house laboratory benchmark scores, synthetic test charts, or fictional hands-on anecdotes.</strong> Instead, every buying guide is systematically compiled and cross-checked using four verifiable sources:</p><ul><li><strong>Publicly Published Manufacturer Specifications:</strong> Official thermal ratings, electrical compliance standards (such as ATX 3.1 / PCIe 5.1), panel technologies, switch pinouts, and acoustic/electrical ratings.</li><li><strong>Official Product Manuals &amp; Technical Datasheets:</strong> Clearance dimensions, VESA mounting loads, USB-C Power Delivery profiles, warranty exclusions, and firmware capabilities documented directly by manufacturers.</li><li><strong>Long-Term Ownership &amp; Consumable Cost Analysis:</strong> Practical budgeting for recurring wear items—such as thermal paste, replacement earpads, PTFE mouse skates, keycaps, and AIO pump lifespans—over a 3-to-5-year ownership window.</li><li><strong>Aggregated Real-World User Feedback:</strong> Recurring reliability patterns, firmware quirks, quality-control complaints, and ergonomic trade-offs reported by long-term owners across enthusiast hardware communities.</li></ul><h2>Product Selection &amp; Comparison Standards</h2><p>Models featured in our side-by-side comparison tables are chosen to represent distinct real-world buyer tiers (overall value, budget-conscious, and high-load or specialty use cases). We highlight concrete cons and common purchasing pitfalls for every category alongside strengths.</p><h2>Editorial Independence &amp; Corrections</h2><p>No brand, distributor, or affiliate network can pay for placement, dictate rankings, or review drafts prior to publication. If a manufacturer updates a hardware revision or you identify a factual or specification discrepancy, email <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> so we can verify and update the guide promptly.</p>"
+    },
+    "disclosure": {
+      "title": "Affiliate Disclosure",
+      "description": "Standard FTC affiliate commission disclosure for TestedRigLab explaining editorial independence from merchant commissions.",
+      "html": "<h1>Affiliate Disclosure</h1><p>In accordance with the Federal Trade Commission (FTC) Guides Concerning the Use of Endorsements and Testimonials in Advertising (16 CFR Part 255), <strong>TestedRigLab</strong> provides this clear disclosure regarding how our publication may earn revenue.</p><h2>How Affiliate Commissions Work</h2><p>TestedRigLab participates in, or intends to participate in, affiliate marketing programs with reputable electronics retailers and hardware partners. When verified affiliate links are active on this site, clicking a product link and completing a qualifying purchase may earn TestedRigLab a small commission—<strong>at zero additional cost to you</strong>. The price you pay is identical whether you use our link or visit the retailer directly.</p><h2>Editorial Judgment Is Independent of Commissions</h2><p><strong>Potential affiliate commissions never influence our editorial conclusions, product selections, pros and cons, or comparison rankings.</strong> We routinely recommend lower-priced hardware when it delivers better value or longevity than more expensive alternatives, and we openly document product drawbacks, compatibility limits, and long-term maintenance costs regardless of whether a product is eligible for a commission.</p><h2>Official Manufacturer &amp; Partner Links</h2><p>TestedRigLab never embeds deceptive redirects or broken tracking URLs. Product buttons in our guides link directly to official manufacturer websites or verified retail partner pages so you can confirm current specifications, regional availability, and warranty terms directly.</p><h2>No Sponsored Placements</h2><p>We do not accept payment in exchange for favorable reviews, guaranteed inclusion in buying guides, or removal of documented product drawbacks. If you have questions about this disclosure, contact us at <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>.</p>"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Clear privacy practices and basic cookie explanation for TestedRigLab.com.",
+      "html": "<h1>Privacy Policy</h1><p><strong>Last Updated:</strong> December 11, 2026</p><p><strong>TestedRigLab</strong> (<code>testedriglab.com</code>) is committed to protecting visitor privacy. This site is a lightweight static informational publication: we do not require user accounts, do not collect payment details, and do not sell personal information to third parties.</p><h2>1. Information We Collect</h2><ul><li><strong>Standard Server Logs:</strong> Like most web hosts, our hosting infrastructure may temporarily log basic technical request data (such as IP address, browser type, referring URL, and timestamps) strictly for site security, DDoS mitigation, and uptime diagnostics.</li><li><strong>Voluntary Email Communications:</strong> If you email <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> with a correction or inquiry, we use your email address and message solely to respond to your request.</li></ul><h2>2. Basic Cookie &amp; Browser Storage Notice</h2><p>TestedRigLab does not run invasive cross-site behavioral ad trackers. Our use of cookies and local browser storage is minimal:</p><ul><li><strong>Essential &amp; Hosting Cookies:</strong> Basic technical cookies may be set by our hosting or CDN layer strictly to maintain site security, load balancing, and reliable page delivery. Your selected interface language may be stored locally in browser storage.</li><li><strong>Third-Party Retailer Cookies (Outbound Links):</strong> Once verified affiliate links are enabled in the future, clicking an outbound link to a third-party retailer may cause that retailer or its affiliate network to place a standard referral cookie on your browser to attribute qualifying purchases. Those cookies are governed exclusively by the respective retailer's privacy policy.</li></ul><h2>3. Managing Your Cookie Preferences</h2><p>You can inspect, block, or delete cookies at any time through your web browser settings. Blocking non-essential cookies will not prevent you from reading any buying guide on TestedRigLab.</p><h2>4. Policy Updates &amp; Contact</h2><p>We may update this Privacy Policy as site features evolve, with the latest revision date posted at the top of this page. For privacy questions or data deletion requests regarding email correspondence, write to <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a>.</p>"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact TestedRigLab at editorcontact@testedriglab.com for business partnerships, brand inquiries, and editorial corrections.",
+      "html": "<h1>Contact TestedRigLab</h1><p>We welcome reader feedback, factual corrections, and legitimate industry inquiries. As a digital-only publication, email is the fastest and most reliable way to reach our team.</p><p><strong>Primary Email:</strong> <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a></p><h2>1. Content Corrections &amp; Spec Updates</h2><p>Hardware manufacturers frequently issue silent component revisions, firmware updates, and SKU discontinuations. If you spot an outdated specification, pricing tier, or typo in any guide, please email <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> with the subject line <code>[Correction]</code> and include:</p><ul><li>The guide title or URL</li><li>The specific product model and specification in question</li><li>A link or reference to the official manufacturer datasheet or manual</li></ul><h2>2. Business &amp; Affiliate Partnerships</h2><p>For affiliate network verification, retailer data feeds, or general business inquiries, email <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> with the subject line <code>[Partnership]</code>. Please note that we do not sell link insertions, guest posts, or paid ranking slots.</p><h2>3. Brand &amp; PR Inquiries</h2><p>Hardware brands and PR representatives sharing official product datasheets, press releases, firmware changelogs, or discontinuation notices can write to <a href=\"mailto:editorcontact@testedriglab.com\"><code>editorcontact@testedriglab.com</code></a> with the subject line <code>[Brand Inquiry]</code>. Sharing documentation or product information does not guarantee editorial coverage or influence our independent recommendations.</p>"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "slug": "best-cpu-coolers-air-vs-aio",
+  "category": "pc-components-cooling",
+  "categoryName": "Componentes de PC y Refrigeración",
+  "title": "Mejores disipadores de aire vs. AIO de gama media para equipos de 125 W–250 W",
+  "subtitle": "Margen térmico a ruido normalizado, compatibilidad de radiadores y fiabilidad a cinco años comparados entre disipadores de aire de doble torre y líquidas AIO de 240 mm–360 mm.",
+  "metaDescription": "Compara disipadores de aire de doble torre y refrigeraciones líquidas AIO de 240 mm–360 mm para CPU de 125 W–250 W: térmicas normalizadas por ruido, compatibilidad con caja y mantenimiento.",
+  "author": "Equipo de Hardware de TestedRigLab",
+  "updatedDate": "2026-12-11",
+  "readTime": "6 min de lectura",
+  "coverAlt": "Esquema técnico minimalista que compara las aletas de un disipador de aire de doble torre con heatpipes y un radiador AIO de 360 mm con circuito de bomba.",
+  "quickVerdict": {
+    "summary": "Para la mayoría de los equipos de juegos y creación de 125 W a 220 W, un disipador de aire moderno de doble torre y siete heatpipes iguala o supera a las líquidas de 240 mm con menor ruido y a mitad de precio. Da el salto a un AIO de 360 mm con radiador grueso solo cuando las cargas sostenidas en todos los núcleos superen con regularidad los 230 W o tu caja limite la altura de la torre.",
+    "topPicks": [
+      {
+        "label": "Mejor en general",
+        "productId": "thermalright-phantom-spirit-120-evo",
+        "productName": "Thermalright Phantom Spirit 120 EVO",
+        "oneLiner": "Siete heatpipes de cobre y ventiladores silenciosos de alta presión estática manejan picos de hasta 250 W siendo asequible y libre de mantenimiento."
+      },
+      {
+        "label": "Mejor relación calidad-precio",
+        "productId": "thermalright-peerless-assassin-120-se",
+        "productName": "Thermalright Peerless Assassin 120 SE",
+        "oneLiner": "Refrigeración imbatible por dólar para CPU de escritorio de 125 W a 200 W con una altura muy manejable de 155 mm."
+      },
+      {
+        "label": "Mejor para cargas exigentes",
+        "productId": "arctic-liquid-freezer-iii-360",
+        "productName": "ARCTIC Liquid Freezer III 360",
+        "oneLiner": "Un radiador de 38 mm de grosor y un ventilador integrado para VRM mantienen frescos los renderizados sostenidos de más de 250 W a bajas RPM."
+      }
+    ]
+  },
+  "introParagraphs": [
+    "Elegir entre un disipador por aire y una refrigeración líquida todo en uno (AIO) solía seguir una regla sencilla basada en vatios: aire para procesadores convencionales, líquida para los tope de gama. Esa frontera desapareció en cuanto los disipadores asequibles de doble torre con siete heatpipes empezaron a igualar a las líquidas de 240 mm y 280 mm delgadas con el mismo nivel sonoro.",
+    "En un equipo de 125 W a 250 W, la verdadera decisión depende de la saturación térmica sostenida, el carácter acústico, el espacio libre dentro de la caja y la fiabilidad a cinco años. Una carga de juego de 110 W se comporta de forma muy distinta a un renderizado de 250 W en Blender, y elegir mal el disipador desperdicia $80 o te deja con los ventiladores rugiendo."
+  ],
+  "buyingLogicSections": [
+    {
+      "heading": "Por qué las térmicas normalizadas por ruido importan más que las cifras pico",
+      "paragraphs": [
+        "Las clasificaciones de TDP de los fabricantes son poco fiables porque no existe una temperatura ambiente, velocidad de ventilador ni temperatura de silicio estándar detrás de ellas. La cifra de 260 W de una marca supone un ventilador a 2200 RPM chillando a 48 dBA, mientras otra prueba a unos cómodos 38 dBA.",
+        "Evalúa los disipadores a un techo acústico fijo, aproximadamente entre 35 y 38 dBA a 50 centímetros. A ese nivel de ruido, la densidad de aletas, la planitud de la base y el contacto de los heatpipes importan más que las RPM máximas. En procesadores AMD AM5 con puntos calientes CCD descentrados y en encapsulados Intel LGA 1700/1851, los soportes con desplazamiento o bases adaptadas suelen rebajar entre 2 y 4 grados Celsius sin girar más rápido."
+      ]
+    },
+    {
+      "heading": "Cuándo toca techo el aire de doble torre y cuándo compensa un AIO de 360 mm",
+      "paragraphs": [
+        "Hasta unos 210 W de consumo continuo, un buen disipador de aire de doble torre iguala a un AIO de 240 mm. Los heatpipes transfieren el calor de inmediato durante los picos en juegos y evitan el leve zumbido agudo de bomba que algunos usuarios perciben en reposo.",
+        "Cuando tu flujo de trabajo mantiene entre 230 W y 280 W durante 20 minutos o más —transcodificación de vídeo, compilación de código o simulación—, un AIO de 360 mm justifica su precio. El líquido añade masa térmica que suaviza los picos, y un radiador de 360 mm reparte el calor entre tres ventiladores de 120 mm expulsándolo directamente por el techo de la caja. Un núcleo más grueso de 38 mm reduce aún más las RPM."
+      ]
+    },
+    {
+      "heading": "Holgura de RAM, grosor del radiador y fallos a cinco años",
+      "paragraphs": [
+        "El encaje físico atrapa a más ensambladores que el consumo eléctrico. Los disipadores de doble torre suelen sobresalir sobre las dos primeras ranuras de memoria; subir el ventilador frontal de 120 mm sobre módulos RGB altos añade entre 6 y 10 milímetros de altura y puede chocar con un panel lateral de 160 mm. Una memoria de perfil bajo de 33 mm a 35 mm mantiene la alineación limpia.",
+        "Las líquidas cambian el límite de altura por restricciones en el panel superior y compromisos de durabilidad. Un radiador de 38 mm más ventiladores de 25 mm requiere 63 mm por encima de la placa base, lo que puede chocar con disipadores VRM altos. A cinco años vista, las únicas piezas de desgaste en un disipador de aire son ventiladores de $15, mientras que los AIO sellados pierden fluido lentamente por permeación y dependen de bombas no reparables."
+      ]
+    }
+  ],
+  "comparisonTable": {
+    "specColumns": [
+      "Tipo de disipador",
+      "Altura / Grosor",
+      "Configuración de ventiladores",
+      "Techo silencioso"
+    ],
+    "products": [
+      {
+        "productId": "thermalright-phantom-spirit-120-evo",
+        "name": "Thermalright Phantom Spirit 120 EVO",
+        "priceTier": "~$45–$55",
+        "specs": [
+          "Aire doble torre (7 heatpipes)",
+          "157 mm de altura",
+          "2x 120 mm FDB PWM",
+          "Hasta ~240 W–250 W"
+        ],
+        "bestFor": "Equipos equilibrados y silenciosos de 125 W–230 W para juegos y productividad",
+        "pros": [
+          "Iguala a la mayoría de AIO de 240 mm a 36–38 dBA",
+          "Cero ruido de bomba y sin riesgo de permeación de líquido"
+        ],
+        "cons": [
+          "El ventilador frontal cubre módulos de RAM de más de 42 mm",
+          "Acceso más ajustado a la placa base una vez instalado"
+        ]
+      },
+      {
+        "productId": "thermalright-peerless-assassin-120-se",
+        "name": "Thermalright Peerless Assassin 120 SE",
+        "priceTier": "~$33–$40",
+        "specs": [
+          "Aire doble torre (6 heatpipes)",
+          "155 mm de altura",
+          "2x 120 mm S-FDB PWM",
+          "Hasta ~220 W"
+        ],
+        "bestFor": "Equipos de gama media enfocados en valor con CPU de 125 W–200 W",
+        "pros": [
+          "Rendimiento térmico por dólar líder en su clase",
+          "155 mm de altura encajan en semitorres económicas más estrechas"
+        ],
+        "cons": [
+          "Los ventiladores de serie emiten un leve zumbido sobre 1350 RPM",
+          "Ligeramente detrás de sucesores de 7 heatpipes a partir de 230 W"
+        ]
+      },
+      {
+        "productId": "noctua-nh-d15-g2",
+        "name": "Noctua NH-D15 G2",
+        "priceTier": "~$145–$155",
+        "specs": [
+          "Aire doble torre (8 heatpipes)",
+          "168 mm de altura",
+          "2x 140 mm SSO2 PWM",
+          "Hasta ~260 W–270 W"
+        ],
+        "bestFor": "Estaciones de trabajo solo por aire obsesionadas con el silencio en cajas anchas",
+        "pros": [
+          "Perfil acústico grave excepcional y calidad de fabricación sobresaliente",
+          "Soporte gratuito de kits de montaje para futuros zócalos a largo plazo"
+        ],
+        "cons": [
+          "Cuesta el triple que rivales de doble torre de gama media",
+          "Sus 168 mm de altura excluyen muchas semitorres estándar"
+        ]
+      },
+      {
+        "productId": "arctic-liquid-freezer-iii-360",
+        "name": "ARCTIC Liquid Freezer III 360",
+        "priceTier": "~$90–$115",
+        "specs": [
+          "AIO 360 mm (radiador 38 mm)",
+          "63 mm radiador + ventiladores",
+          "3x 120 mm PWM + ventilador VRM",
+          "Hasta ~280 W–300 W"
+        ],
+        "bestFor": "Renderizado sostenido de 230 W–300 W y cargas multinúcleo intensas",
+        "pros": [
+          "Su núcleo de 38 mm supera a AIO de 360 mm más finos con menor ruido",
+          "El ventilador VRM integrado refrigera las fases de alimentación de la placa"
+        ],
+        "cons": [
+          "63 mm de grosor total exigen verificar bien el montaje superior de la caja",
+          "La bomba y el circuito sellado tienen una vida útil finita de 5–7 años"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "title": "Comprar un AIO de 240 mm esperando que enfríe más que una buena doble torre de aire",
+      "detail": "La mayoría de las líquidas de 240 mm ofrecen temperaturas normalizadas por ruido prácticamente idénticas a una torre de aire de $45 con siete heatpipes, pero cuestan el doble y añaden ruido de bomba. Elige un AIO de 240 mm solo cuando una caja SFF o poco profunda impida físicamente instalar un disipador de 155 mm."
+    },
+    {
+      "title": "Ignorar el grosor del conjunto de radiador y la holgura superior de los VRM",
+      "detail": "Las fichas de las cajas suelen indicar «soporte superior de radiador de 360 mm» asumiendo un conjunto estándar de 52 mm. Meter ahí un bloque de 63 mm choca con frecuencia contra disipadores VRM altos o los cables EPS superiores."
+    },
+    {
+      "title": "Dejar las curvas de ventilación por defecto que aceleran de golpe en cada pico de boost",
+      "detail": "Las CPU modernas suben 15 grados Celsius en medio segundo al abrir una pestaña del navegador. Configura una base plana del 35 % al 45 % hasta los 65 °C y activa una histéresis de 2 a 3 segundos en BIOS para que el disipador permanezca tranquilo en uso cotidiano."
+    }
+  ],
+  "maintenanceAndConsumables": {
+    "intro": "El precio inicial solo cuenta la mitad de la historia. Incluye renovaciones de pasta térmica, desgaste de ventiladores y vida útil del AIO al presupuestar un equipo para cinco años.",
+    "items": [
+      {
+        "component": "Pasta térmica de alta viscosidad (no conductiva)",
+        "interval": "Cada 24–36 meses",
+        "estimatedCost": "$8–$15",
+        "notes": "Las pastas más densas resisten mejor el efecto pump-out en CPU de alto consumo que las fórmulas líquidas; ten a mano alcohol isopropílico."
+      },
+      {
+        "component": "Ventiladores de presión estática de repuesto (120 mm / 140 mm)",
+        "interval": "Cada 4–6 años",
+        "estimatedCost": "$12–$30",
+        "notes": "Los rodamientos fluidodinámicos duran más que los de casquillo baratos; sustituir ventiladores gastados devuelve una torre de aire a su acústica original."
+      },
+      {
+        "component": "Reemplazo completo de refrigeración líquida AIO",
+        "interval": "Cada 5–7 años",
+        "estimatedCost": "$90–$140",
+        "notes": "La permeación gradual del refrigerante y el desgaste de la bomba reducen el margen térmico y aumentan el burbujeo en unidades AIO selladas."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Basta un disipador de aire de doble torre de $45 para una CPU de 200 W–250 W?",
+      "answer": "Sí para juegos y cargas intermitentes, así como para cargas sostenidas de 220 W a 240 W dentro de una caja con frontal mallado. Si ejecutas renderizados continuos de más de 250 W durante horas cada día, un AIO de 360 mm mantiene temperaturas más bajas con menos ruido."
+    },
+    {
+      "question": "¿Conviene montar el radiador del AIO arriba o en el frontal de la caja?",
+      "answer": "En el techo como extracción mantiene la bomba por debajo del punto más alto del circuito para que el aire atrapado nunca se acumule en el bloque de la bomba, y evita precalentar el aire que entra a la GPU. En el frontal reduce la CPU entre 2 y 4 grados, pero calienta el aire de la GPU."
+    },
+    {
+      "question": "¿Necesito un marco de contacto (contact frame) para equipos LGA 1700 o AM5?",
+      "answer": "En LGA 1700, un marco de contacto reduce la flexión del zócalo y puede rebajar entre 3 y 6 grados Celsius bajo carga. En AM5 actúa sobre todo como protector contra reboses de pasta en las muescas del IHS más que como una gran mejora térmica."
+    },
+    {
+      "question": "¿Cuánto suena una bomba AIO comparada con ventiladores de aire en reposo?",
+      "answer": "Unos buenos ventiladores de doble torre a 550 RPM son prácticamente inaudibles en reposo. Muchas bombas AIO producen un leve zumbido a 2600 RPM salvo que se bajen al 65 % por PWM, algo que los usuarios sensibles notan en habitaciones silenciosas."
+    }
+  ]
+}
