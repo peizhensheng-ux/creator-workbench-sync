@@ -1,5 +1,19 @@
+import fs from "node:fs";
+import path from "node:path";
 import { getDb } from "./db";
 import type { AppSettings } from "./types";
+
+function resolveCrossPlatformPostsDir(rawPath: string): string {
+  const trimmed = rawPath.trim();
+  if (trimmed && fs.existsSync(trimmed)) {
+    return trimmed;
+  }
+  const sibling = path.resolve(process.cwd(), "..", "testedriglab", "content", "posts");
+  if (fs.existsSync(sibling)) {
+    return sibling;
+  }
+  return trimmed;
+}
 
 export function getSettings(): AppSettings {
   const db = getDb();
@@ -22,7 +36,7 @@ export function getSettings(): AppSettings {
     wp_site_url: map.get("wp_site_url") || "",
     wp_username: map.get("wp_username") || "",
     wp_app_password: map.get("wp_app_password") || "",
-    local_posts_dir: map.get("local_posts_dir") || "",
+    local_posts_dir: resolveCrossPlatformPostsDir(map.get("local_posts_dir") || ""),
     webhook_url: map.get("webhook_url") || "",
     webhook_secret: map.get("webhook_secret") || "",
     impact_account_sid: map.get("impact_account_sid") || "",

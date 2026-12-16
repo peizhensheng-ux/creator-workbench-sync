@@ -188,6 +188,17 @@ function initSchema(db: DatabaseSync) {
       created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
   `);
+
+  const prodCols = (
+    db
+      .prepare("PRAGMA table_info(affiliate_products)")
+      .all() as Array<{ name: string }>
+  ).map((c) => c.name);
+  if (!prodCols.includes("image_url")) {
+    db.exec(
+      "ALTER TABLE affiliate_products ADD COLUMN image_url TEXT NOT NULL DEFAULT ''"
+    );
+  }
 }
 
 function seedIfEmpty(db: DatabaseSync) {

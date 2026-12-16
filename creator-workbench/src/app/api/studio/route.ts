@@ -74,7 +74,7 @@ export async function POST(req: NextRequest) {
     }
 
     const totalItemCount = products.length + customNames.length;
-    const mode = totalItemCount > 1 ? "roundup" : "single";
+    const mode = body.mode === "single" ? "single" : totalItemCount > 1 ? "roundup" : "single";
     const language = body.language || "en";
     const videoFormat = body.videoFormat || "both";
     const occasion = String(body.occasion || "").trim();
@@ -137,7 +137,10 @@ export async function POST(req: NextRequest) {
       "5. **Who This Article Is NOT For**：直接劝退不适合的读者（大幅提升信任度）",
       "6. **Our 3 Selection Criteria**：清晰说明筛选这批产品的 3 个硬标准",
       "7. **Side-by-Side Comparison Table**：移动端友好 Markdown 表格（Product / Price / Best For / Key Strength / Honest Flaw / Link）",
-      "8. **Individual Deep-Dive Reviews**：每款含真实亮点（Pros）、必须提前知道的真实缺点（Cons）、以及具体适合人群（Who It's For）",
+      "8. **Individual Deep-Dive Reviews**：每款含真实亮点（Pros）、必须提前知道的真实缺点（Cons）、以及具体适合人群（Who It's For）。⚠️ 如果下方产品档案中提供了「产品实拍图 URL」，请务必在该产品小标题下方紧接着插入一行 Markdown 图片：`![产品英文名](图片URL)`",
+      mode === "single"
+        ? "【单品深度测评特别要求】全文聚焦这一款核心产品深度拆解（开箱定位 → 核心规格与真实表现 → 实测缺点与劝退点 → 与 1-2 个同价位热门竞品的简短对比 → 购买建议与 FAQ），不要写成泛泛的多品合集。"
+        : "",
       "9. **Recommendation by Use Case**：按场景/预算对号入座（如送礼、远程办公、创作者、预算党）",
       "10. **FAQ（3-4 个高频买前问题）+ Internal Linking Suggestions + Warm Conclusion & CTA**",
       "===ARTICLE_END===",
@@ -159,7 +162,7 @@ export async function POST(req: NextRequest) {
       "产品档案与真实口碑数据：",
       ...products.map(
         (p, idx) =>
-          `${idx + 1}. ${p.name_en} (${p.name_cn}) | $${p.price_usd} | 联盟: ${p.affiliate_network} (${p.commission_rate}) | 链接: ${p.affiliate_url}\n   优点: ${p.verified_pros}\n   避坑: ${p.hidden_cons}\n   适合: ${p.best_for} | 劝退: ${p.avoid_for}\n   海外实抓: ${p.overseas_feedback.slice(0, 600)}\n   国内实抓: ${p.domestic_feedback.slice(0, 400)}`
+          `${idx + 1}. ${p.name_en} (${p.name_cn}) | $${p.price_usd} | 联盟: ${p.affiliate_network} (${p.commission_rate}) | 链接: ${p.affiliate_url}${p.image_url ? ` | 产品实拍图: ${p.image_url}` : ""}\n   优点: ${p.verified_pros}\n   避坑: ${p.hidden_cons}\n   适合: ${p.best_for} | 劝退: ${p.avoid_for}\n   海外实抓: ${p.overseas_feedback.slice(0, 600)}\n   国内实抓: ${p.domestic_feedback.slice(0, 400)}`
       ),
       ...customNames.map(
         (name, idx) => `${products.length + idx + 1}. ${name}（外部对比对象，价格与优缺点请参考下方实时调研数据）`
@@ -191,9 +194,18 @@ export async function POST(req: NextRequest) {
       return m ? m[1].trim() : "";
     };
 
-    const articleMd = pick("===ARTICLE_START===", "===ARTICLE_END===") || raw;
-    const videoScript = pick("===VIDEO_START===", "===VIDEO_END===") || "";
-    const socialSnippets = pick("===SOCIAL_START===", "===SOCIAL_END===") || "";
+    let articleMd = (pick("===ARTICLE_START===", "===ARTICLE_END===") || raw).replace(/yourtag-20/g, "testedriglab-20");
+    // Ensure single-product review includes its product image if provided and missing
+    if (products.length === 1 && products[0].image_url && !articleMd.includes(products[0].image_url)) {
+      const imgMd = `\n\n![${products[0].name_en}](${products[0].image_url})\n`;
+      const firstH2 = articleMd.indexOf("\n## ");
+      articleMd =
+        firstH2 !== -1
+          ? articleMd.slice(0, firstH2) + imgMd + articleMd.slice(firstH2)
+          : imgMd + articleMd;
+    }
+    const videoScript = (pick("===VIDEO_START===", "===VIDEO_END===") || "").replace(/yourtag-20/g, "testedriglab-20");
+    const socialSnippets = (pick("===SOCIAL_START===", "===SOCIAL_END===") || "").replace(/yourtag-20/g, "testedriglab-20");
 
     const insertRes = db
       .prepare(

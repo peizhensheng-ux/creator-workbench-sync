@@ -168,6 +168,12 @@ def render_markdown_with_toc(md_text: str) -> tuple[str, list[tuple[str, str]]]:
         if line.startswith("# "):
             # Skip duplicate H1 inside markdown body since header already renders H1
             continue
+        elif re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line.strip()):
+            m_img = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line.strip())
+            alt_t = esc(m_img.group(1))
+            src_u = esc(m_img.group(2))
+            cap = f"<figcaption>{alt_t}</figcaption>" if alt_t else ""
+            out.append(f'<figure class="md-figure" style="margin:20px 0;text-align:center;"><img src="{src_u}" alt="{alt_t}" loading="lazy" style="max-width:100%;border-radius:12px;border:1px solid #e5e5e0;" />{cap}</figure>')
         elif line.startswith("## "):
             sec_idx += 1
             heading = line[3:].strip()
@@ -255,15 +261,15 @@ def clean_studio_markdown(md_text: str) -> tuple[str, str, str]:
     cleaned_lines = []
     for line in md_text.splitlines():
         s = line.strip()
-        m_title = re.match(r"^(?:[-*]\s*)?\*\*SEO Title:\*\*\s*(.+)$", s, re.I)
+        m_title = re.match(r"^(?:[-*]\s*)?\*\*(?:SEO Title|SEO\s*标题|Titre SEO|Título SEO|SEOタイトル)[:：]\*\*\s*(.+)$", s, re.I)
         if m_title:
             seo_title = m_title.group(1).strip()
             continue
-        m_desc = re.match(r"^(?:[-*]\s*)?\*\*Meta Description:\*\*\s*(.+)$", s, re.I)
+        m_desc = re.match(r"^(?:[-*]\s*)?\*\*(?:Meta Description|元描述|Description méta|Meta descripción|メタディスクリプション)[:：]\*\*\s*(.+)$", s, re.I)
         if m_desc:
             meta_desc = m_desc.group(1).strip()
             continue
-        if re.match(r"^>\s*\*?FTC Affiliate Disclosure:", s, re.I):
+        if re.match(r"^>\s*\*?(?:FTC Affiliate Disclosure|FTC\s*联盟披露)[:：]", s, re.I):
             continue
         if re.match(r"^##\s*SEO Title\s*&\s*Meta Description", s, re.I):
             continue
@@ -294,6 +300,16 @@ def load_markdown_posts_for_lang(lang_code: str) -> list[dict]:
         subtitle = meta_desc or meta.get("description") or meta.get("subtitle") or ""
         if subtitle == title:
             subtitle = ""
+        if not subtitle:
+            for ln in body.splitlines():
+                t = ln.strip()
+                if not t or t.startswith("#") or t.startswith(">") or t.startswith("|") or t.startswith("*") or t.startswith("-") or t == "---":
+                    continue
+                plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t)
+                plain = re.sub(r"[*_`]", "", plain).strip()
+                if len(plain) >= 20:
+                    subtitle = plain[:125].rstrip() + ("..." if len(plain) > 125 else "")
+                    break
         updated = meta.get("updatedAt") or meta.get("date") or "2026-12-13"
         posts.append({
             "isMarkdown": True,

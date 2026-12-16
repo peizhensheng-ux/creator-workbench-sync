@@ -110,6 +110,7 @@ export interface AffiliateProduct {
   affiliate_network: string;
   commission_rate: string;
   affiliate_url: string;
+  image_url: string;
   holiday_tags: string; // JSON string array e.g. ["christmas", "bfcm"]
   rating: number;
   priority: "high" | "medium" | "low";

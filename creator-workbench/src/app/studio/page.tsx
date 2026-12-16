@@ -32,6 +32,41 @@ interface StudioRecord {
   updated_at: string;
 }
 
+const SITE_CATEGORIES = [
+  { slug: "holiday-gifts", label: "🎄 节日送礼榜单" },
+  { slug: "ai-tools", label: "⚡ AI 工具与软件" },
+  { slug: "keyboards-mice", label: "⌨️ 键鼠与桌面外设" },
+  { slug: "studio-audio-mics", label: "🎧 桌面音频与耳机" },
+  { slug: "monitors-displays", label: "🖥️ 显示器与屏幕" },
+  { slug: "pc-components-cooling", label: "🔧 核心硬件 / 电源 / 配件" },
+];
+
+function inferSiteCategory(selectedProds: AffiliateProduct[], occasionText: string): string {
+  const sample = `${selectedProds.map((p) => `${p.name_en} ${p.name_cn} ${p.category}`).join(" ")} ${occasionText}`;
+  if (/christmas|holiday|gift/i.test(occasionText)) return "holiday-gifts";
+  if (
+    selectedProds.some((p) => p.category === "ai_tool") ||
+    /\b(ai|saas|software|vps|hosting|neuronwriter|heygen|elevenlabs|notion|perplexity|appsumo|capcut|runway|kling)\b/i.test(
+      sample
+    )
+  ) {
+    return "ai-tools";
+  }
+  if (/keyboard|mouse|mice|keychron|logitech|mx master|trackball|键盘|鼠标/i.test(sample)) {
+    return "keyboards-mice";
+  }
+  if (/headphone|earbud|mic|microphone|audio|dac|amp|shokz|sony wh|speaker|耳机|麦克风|音箱/i.test(sample)) {
+    return "studio-audio-mics";
+  }
+  if (/monitor|display|ultrawide|oled|1440p|4k|显示器/i.test(sample)) {
+    return "monitors-displays";
+  }
+  if (/charger|gan|power|ssd|nvme|cooler|psu|dock|3d printer|bambu|oura|insta360|camera|充电|电源|相机|打印机|戒指/i.test(sample)) {
+    return "pc-components-cooling";
+  }
+  return "holiday-gifts";
+}
+
 export default function StudioPage() {
   const [products, setProducts] = useState<AffiliateProduct[]>([]);
   const [availableDates, setAvailableDates] = useState<Array<{ d: string; c: number }>>([]);
@@ -48,6 +83,8 @@ export default function StudioPage() {
   const [occasion, setOccasion] = useState("2026 Christmas Tech Gift Guide");
   const [customProducts, setCustomProducts] = useState("");
   const [enableLiveResearch, setEnableLiveResearch] = useState(true);
+  const [reviewMode, setReviewMode] = useState<"single" | "roundup">("roundup");
+  const [siteCategory, setSiteCategory] = useState("holiday-gifts");
 
   const [busy, setBusy] = useState(false);
   const [syncing, setSyncing] = useState(false);
@@ -79,17 +116,41 @@ export default function StudioPage() {
     setKbItems(kbs);
     setStudios(list);
 
-    if (selectedProdIds.length === 0 && prods.length > 0) {
+    const params = new URLSearchParams(window.location.search);
+    const paramProdId = Number(params.get("productId") || 0);
+    const paramMode = params.get("mode");
+
+    if (paramProdId > 0) {
+      const targetProd = prods.find((p) => p.id === paramProdId);
+      if (targetProd) {
+        setSelectedProdIds([targetProd.id]);
+        setReviewMode("single");
+        setOccasion("");
+        setCustomProducts("");
+        setSiteCategory(inferSiteCategory([targetProd], ""));
+        notify(`已锁定单品「${targetProd.name_cn}」深度测评模式，直接点击下方生成即可`);
+      }
+    } else if (selectedProdIds.length === 0 && prods.length > 0) {
       setSelectedProdIds([prods[0].id]);
+    }
+    if (paramMode === "single") {
+      setReviewMode("single");
     }
     if (selectedKbIds.length === 0 && kbs.length > 0) {
       const templateIds = kbs
-        .filter((k) => k.title.includes("爆款模板"))
+        .filter((k) => k.title.includes("终极融合") || k.title.includes("视频爆款模板") || k.title.includes("Top 1%"))
         .map((k) => k.id);
-      if (templateIds.length > 0) setSelectedKbIds(templateIds);
+      if (templateIds.length > 0) {
+        setSelectedKbIds(templateIds);
+      } else {
+        const fallback = kbs.filter((k) => k.title.includes("爆款模板")).map((k) => k.id);
+        if (fallback.length > 0) setSelectedKbIds(fallback);
+      }
     }
     if (!active && list.length > 0) {
       setActive(list[0]);
+      const matchingProds = prods.filter((p) => list[0].product_ids?.includes(String(p.id)));
+      setSiteCategory(inferSiteCategory(matchingProds, list[0].title || list[0].occasion || ""));
     }
   }
 
@@ -119,6 +180,7 @@ export default function StudioPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           action: "generate",
+          mode: reviewMode,
           productIds: selectedProdIds,
           customProducts,
           enableLiveResearch,
@@ -208,6 +270,7 @@ export default function StudioPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           title: active.title,
+          category: siteCategory,
           article_md: active.article_md,
           video_script: active.video_script,
           social_snippets: active.social_snippets,
@@ -267,11 +330,49 @@ export default function StudioPage() {
               <div className="text-xs font-semibold text-gray-800">
                 1. 选择评测产品（{products.length} 款 · 已选 {selectedProdIds.length}）
               </div>
+              <div className="flex items-center gap-2">
+                {selectedProdIds.length > 0 && (
+                  <button
+                    onClick={() => setSelectedProdIds([])}
+                    className="text-[11px] text-gray-500 hover:underline cursor-pointer"
+                  >
+                    清空
+                  </button>
+                )}
+                <button
+                  onClick={() => void loadAll()}
+                  className="text-[11px] text-teal-700 hover:underline cursor-pointer"
+                >
+                  刷新
+                </button>
+              </div>
+            </div>
+            <div className="grid grid-cols-2 gap-1.5 bg-gray-100 p-1 rounded-lg text-[11px]">
               <button
-                onClick={() => void loadAll()}
-                className="text-[11px] text-teal-700 hover:underline cursor-pointer"
+                onClick={() => {
+                  setReviewMode("single");
+                  if (selectedProdIds.length > 1) {
+                    setSelectedProdIds([selectedProdIds[0]]);
+                  }
+                  if (/christmas/i.test(occasion)) setOccasion("");
+                }}
+                className={`py-1 rounded-md font-medium cursor-pointer ${
+                  reviewMode === "single"
+                    ? "bg-white text-orange-700 shadow-sm"
+                    : "text-gray-600 hover:text-gray-900"
+                }`}
               >
-                刷新
+                🎯 单品深度测评
+              </button>
+              <button
+                onClick={() => setReviewMode("roundup")}
+                className={`py-1 rounded-md font-medium cursor-pointer ${
+                  reviewMode === "roundup"
+                    ? "bg-white text-teal-800 shadow-sm"
+                    : "text-gray-600 hover:text-gray-900"
+                }`}
+              >
+                📊 多品对比/榜单
               </button>
             </div>
             {availableDates.length > 0 && (
@@ -300,13 +401,19 @@ export default function StudioPage() {
                   return (
                     <button
                       key={p.id}
-                      onClick={() =>
-                        setSelectedProdIds(
-                          checked
+                      onClick={() => {
+                        const nextIds =
+                          reviewMode === "single"
+                            ? checked
+                              ? []
+                              : [p.id]
+                            : checked
                             ? selectedProdIds.filter((x) => x !== p.id)
-                            : [...selectedProdIds, p.id]
-                        )
-                      }
+                            : [...selectedProdIds, p.id];
+                        setSelectedProdIds(nextIds);
+                        const nextProds = products.filter((item) => nextIds.includes(item.id));
+                        setSiteCategory(inferSiteCategory(nextProds, occasion));
+                      }}
                       className={`px-2 py-1 rounded-lg border text-[11px] text-left cursor-pointer ${
                         checked
                           ? "bg-teal-700 text-white border-teal-700 font-medium"
@@ -514,6 +621,18 @@ export default function StudioPage() {
                       打开独立站草稿 ↗
                     </a>
                   )}
+                  <select
+                    value={siteCategory}
+                    onChange={(e) => setSiteCategory(e.target.value)}
+                    title="选择这篇评测同步到独立站的哪个栏目"
+                    className="px-2.5 py-1.5 rounded-lg border border-gray-300 bg-white text-xs font-medium text-gray-800"
+                  >
+                    {SITE_CATEGORIES.map((c) => (
+                      <option key={c.slug} value={c.slug}>
+                        {c.label}
+                      </option>
+                    ))}
+                  </select>
                   <button
                     disabled={syncing}
                     onClick={handleSyncToSite}

@@ -28,8 +28,8 @@ export async function POST(req: NextRequest) {
     const res = db
       .prepare(
         `INSERT INTO affiliate_products
-         (name_cn, name_en, category, brand, asin, price_usd, affiliate_network, commission_rate, affiliate_url, holiday_tags, rating, priority)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+         (name_cn, name_en, category, brand, asin, price_usd, affiliate_network, commission_rate, affiliate_url, image_url, holiday_tags, rating, priority)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
       )
       .run(
         body.name_cn || body.name_en || "新产品",
@@ -41,6 +41,7 @@ export async function POST(req: NextRequest) {
         body.affiliate_network || "Amazon Associates",
         body.commission_rate || "4%",
         body.affiliate_url || "",
+        body.image_url || "",
         JSON.stringify(body.holiday_tags || ["christmas-2026"]),
         Number(body.rating || 4.5),
         body.priority || "medium"
@@ -52,7 +53,7 @@ export async function POST(req: NextRequest) {
     db.prepare(
       `UPDATE affiliate_products SET
         name_cn = ?, name_en = ?, category = ?, brand = ?, asin = ?, price_usd = ?,
-        affiliate_network = ?, commission_rate = ?, affiliate_url = ?, priority = ?,
+        affiliate_network = ?, commission_rate = ?, affiliate_url = ?, image_url = ?, priority = ?,
         best_for = ?, avoid_for = ?, review_draft = ?, updated_at = datetime('now')
        WHERE id = ?`
     ).run(
@@ -65,6 +66,7 @@ export async function POST(req: NextRequest) {
       body.affiliate_network || "",
       body.commission_rate || "",
       body.affiliate_url || "",
+      body.image_url || "",
       body.priority || "medium",
       body.best_for || "",
       body.avoid_for || "",
@@ -72,6 +74,58 @@ export async function POST(req: NextRequest) {
       Number(body.id)
     );
     return NextResponse.json({ ok: true });
+  }
+
+  if (body.action === "fetch_image" && body.id) {
+    const prod = db
+      .prepare("SELECT * FROM affiliate_products WHERE id = ?")
+      .get(Number(body.id)) as unknown as AffiliateProduct | undefined;
+    const targetUrl = String(body.url || prod?.affiliate_url || "").trim();
+    if (!targetUrl || !/^https?:\/\//i.test(targetUrl)) {
+      return NextResponse.json({ ok: false, error: "请先填入有效的产品官网或商品链接" }, { status: 400 });
+    }
+    try {
+      const resp = await fetch(targetUrl, {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          Accept: "text/html,application/xhtml+xml",
+        },
+        signal: AbortSignal.timeout(8000),
+      });
+      const html = await resp.text();
+      const patterns = [
+        /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i,
+        /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i,
+        /<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)["']/i,
+        /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image["']/i,
+      ];
+      let found = "";
+      for (const re of patterns) {
+        const m = html.match(re);
+        if (m?.[1]) {
+          found = m[1].trim();
+          break;
+        }
+      }
+      if (!found) {
+        return NextResponse.json({
+          ok: false,
+          error: "该页面未返回公开 og:image 主图，请直接右键复制官网产品图链接粘贴到上方",
+        });
+      }
+      const resolvedUrl = new URL(found, targetUrl).toString();
+      db.prepare("UPDATE affiliate_products SET image_url = ?, updated_at = datetime('now') WHERE id = ?").run(
+        resolvedUrl,
+        Number(body.id)
+      );
+      return NextResponse.json({ ok: true, image_url: resolvedUrl });
+    } catch (err) {
+      return NextResponse.json({
+        ok: false,
+        error: `抓图失败（${err instanceof Error ? err.message : "网络超时"}），可手动粘贴产品图链接`,
+      });
+    }
   }
 
   if (body.action === "delete_product" && body.id) {

@@ -64,6 +64,43 @@ function markdownToSimpleHtml(md: string): string {
   return out.filter(Boolean).join("\n");
 }
 
+const VALID_CATEGORIES = new Set([
+  "holiday-gifts",
+  "ai-tools",
+  "pc-components-cooling",
+  "monitors-displays",
+  "keyboards-mice",
+  "studio-audio-mics",
+]);
+
+function inferSiteCategory(title: string, body: string): string {
+  const sample = `${title} ${body.slice(0, 600)}`;
+  if (/christmas|holiday|gift/i.test(sample)) return "holiday-gifts";
+  if (/\b(ai|saas|software|vps|hosting|neuronwriter|heygen|elevenlabs|notion|perplexity|appsumo|capcut|runway|kling)\b/i.test(sample)) {
+    return "ai-tools";
+  }
+  if (/keyboard|mouse|mice|keychron|logitech|mx master|trackball/i.test(sample)) {
+    return "keyboards-mice";
+  }
+  if (/headphone|earbud|mic|microphone|audio|dac|amp|shokz|sony wh|speaker|podcast/i.test(sample)) {
+    return "studio-audio-mics";
+  }
+  if (/monitor|display|ultrawide|oled|1440p|4k/i.test(sample)) {
+    return "monitors-displays";
+  }
+  if (/charger|gan|power|ssd|nvme|cooler|psu|dock|3d printer|bambu|oura|insta360|camera/i.test(sample)) {
+    return "pc-components-cooling";
+  }
+  return "holiday-gifts";
+}
+
+function extractMetaDescription(md: string, fallback: string): string {
+  const m = md.match(
+    /^\s*(?:[-*]\s*)?\*\*(?:Meta Description|元描述|Description méta|Meta descripción|メタディスクリプション)[:：]\*\*\s*(.+)$/im
+  );
+  return m?.[1]?.trim() || fallback;
+}
+
 function makeSlug(title: string): string {
   return (
     title
@@ -79,7 +116,7 @@ export async function POST(req: NextRequest) {
   const settings = getSettings();
 
   const title = String(body.title || "Untitled Review").trim();
-  const markdown = String(body.article_md || "").trim();
+  const markdown = String(body.article_md || "").trim().replace(/yourtag-20/g, "testedriglab-20");
   const videoScript = String(body.video_script || "");
   const socialSnippets = String(body.social_snippets || "");
 
@@ -154,18 +191,17 @@ export async function POST(req: NextRequest) {
     try {
       fs.mkdirSync(settings.local_posts_dir, { recursive: true });
       const filePath = path.join(settings.local_posts_dir, `${slug}.md`);
-      const inferredCategory =
-        /ai|saas|software|neuronwriter|heygen|elevenlabs|notion|perplexity|appsumo/i.test(
-          `${title} ${markdown.slice(0, 400)}`
-        )
-          ? "ai-tools"
-          : "holiday-gifts";
+      const requestedCat = String(body.category || "").trim();
+      const targetCategory = VALID_CATEGORIES.has(requestedCat)
+        ? requestedCat
+        : inferSiteCategory(title, markdown);
+      const enDesc = extractMetaDescription(markdown, title);
       const frontmatter = [
         "---",
         `title: ${JSON.stringify(title)}`,
         `slug: ${JSON.stringify(slug)}`,
-        `category: ${JSON.stringify(body.category || inferredCategory)}`,
-        `description: ${JSON.stringify(title)}`,
+        `category: ${JSON.stringify(targetCategory)}`,
+        `description: ${JSON.stringify(enDesc)}`,
         `updatedAt: "${new Date().toISOString().slice(0, 10)}"`,
         `readTime: "6 min read"`,
         `featured: "true"`,
@@ -181,7 +217,7 @@ export async function POST(req: NextRequest) {
       const translateJobs = TARGET_LOCALES.map(async (loc) => {
         const tPrompt = [
           `Translate the following product review article and its title into natural, native ${loc.name}.`,
-          "Rules: Keep ALL Markdown syntax, tables, and URLs intact. Keep product brand/model names in English. Output strictly with two markers:",
+          "Rules: Keep ALL Markdown syntax, images, tables, and URLs intact. Keep product brand/model names in English. Output strictly with two markers:",
           "===TITLE=== translated title here ===BODY=== translated markdown body here",
           "",
           `Title: ${title}`,
@@ -192,15 +228,16 @@ export async function POST(req: NextRequest) {
         if (!tRes.ok || !tRes.text) return;
         const m = tRes.text.match(/===TITLE===([\s\S]*?)===BODY===([\s\S]*)/);
         const locTitle = m ? m[1].trim() : title;
-        const locBody = m ? m[2].trim() : tRes.text.trim();
+        const locBody = (m ? m[2].trim() : tRes.text.trim()).replace(/yourtag-20/g, "testedriglab-20");
+        const locDesc = extractMetaDescription(locBody, locTitle);
         const locDir = path.join(settings.local_posts_dir, loc.code);
         fs.mkdirSync(locDir, { recursive: true });
         const locFrontmatter = [
           "---",
           `title: ${JSON.stringify(locTitle)}`,
           `slug: ${JSON.stringify(slug)}`,
-          `category: ${JSON.stringify(body.category || inferredCategory)}`,
-          `description: ${JSON.stringify(locTitle)}`,
+          `category: ${JSON.stringify(targetCategory)}`,
+          `description: ${JSON.stringify(locDesc)}`,
           `updatedAt: "${new Date().toISOString().slice(0, 10)}"`,
           `readTime: "6 min"`,
           `featured: "true"`,
@@ -220,11 +257,12 @@ export async function POST(req: NextRequest) {
       const buildScript = path.join(siteRoot, "build.py");
       if (fs.existsSync(buildScript)) {
         try {
-          await execFileAsync("python3", [buildScript], {
+          const pyBin = process.platform === "win32" ? "python" : "python3";
+          await execFileAsync(pyBin, [buildScript], {
             cwd: siteRoot,
             timeout: 30000,
           });
-          buildNote = `，已完成 ${translatedCount + 1} 国语言同步并自动重建 dist/！`;
+          buildNote = `，已归入栏目 [${targetCategory}]，完成 ${translatedCount + 1} 国语言同步并自动重建 dist/！`;
         } catch (buildErr) {
           buildNote = `（文件已写入，但 build.py 构建提示：${buildErr instanceof Error ? buildErr.message.slice(0, 120) : "请手动运行"}）`;
         }

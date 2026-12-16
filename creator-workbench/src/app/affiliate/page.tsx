@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
   ShoppingBag,
@@ -14,6 +15,8 @@ import {
   AlertTriangle,
   ExternalLink,
   Save,
+  Zap,
+  Image as ImageIcon,
 } from "lucide-react";
 import type { AffiliateProduct, HolidayCampaign } from "@/lib/types";
 
@@ -366,8 +369,33 @@ export default function AffiliatePage() {
         ...selectedProd,
       }),
     });
-    notify("产品链接与信息已保存");
+    notify("产品链接、实拍图与信息已保存");
     await loadAll();
+  }
+
+  async function handleFetchProductImage(prod: AffiliateProduct) {
+    setBusy("image");
+    try {
+      const res = await fetch("/api/affiliate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "fetch_image",
+          id: prod.id,
+          url: prod.affiliate_url,
+        }),
+      });
+      const json = await res.json();
+      if (json.ok && json.image_url) {
+        setSelectedProd({ ...prod, image_url: json.image_url });
+        notify("已自动提取官网高清产品图");
+        await loadAll();
+      } else {
+        notify(json.error || "未能提取到图片，请手动粘贴产品图 URL");
+      }
+    } finally {
+      setBusy(null);
+    }
   }
 
   async function handleSaveToKb(title: string, content: string, category: string) {
@@ -1041,6 +1069,13 @@ export default function AffiliatePage() {
                     <Sparkles className="w-3.5 h-3.5" />
                     {busy === "review" ? "生成中..." : "生成交叉评测 ($0.001)"}
                   </button>
+                  <Link
+                    href={`/studio?productId=${selectedProd.id}&mode=single`}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-orange-600 text-white text-xs font-medium hover:bg-orange-700"
+                  >
+                    <Zap className="w-3.5 h-3.5" />
+                    一键单品深测
+                  </Link>
                 </div>
               </div>
 
@@ -1076,6 +1111,38 @@ export default function AffiliatePage() {
                     >
                       打开产品页 <ExternalLink className="w-3.5 h-3.5" />
                     </a>
+                  )}
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-xs font-medium text-gray-600 shrink-0">
+                    产品实拍图 URL：
+                  </span>
+                  <input
+                    value={selectedProd.image_url || ""}
+                    onChange={(e) =>
+                      setSelectedProd({
+                        ...selectedProd,
+                        image_url: e.target.value,
+                      })
+                    }
+                    placeholder="粘贴产品真实图片链接，生成独立站评测时会自动插入..."
+                    className="flex-1 min-w-[200px] px-2.5 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-mono text-gray-700"
+                  />
+                  <button
+                    disabled={busy !== null}
+                    onClick={() => handleFetchProductImage(selectedProd)}
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-medium hover:bg-amber-700 disabled:opacity-50 cursor-pointer"
+                  >
+                    <ImageIcon className="w-3.5 h-3.5" />
+                    {busy === "image" ? "抓图中..." : "自动抓官网图"}
+                  </button>
+                  {selectedProd.image_url && (
+                    <img
+                      src={selectedProd.image_url}
+                      alt={selectedProd.name_en}
+                      className="h-8 w-8 rounded border border-gray-200 object-cover bg-white"
+                    />
                   )}
                 </div>
 
