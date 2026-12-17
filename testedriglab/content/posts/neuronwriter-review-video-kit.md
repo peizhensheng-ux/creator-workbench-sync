@@ -112,4 +112,3 @@ AppSumo offers one-time purchase tiers for NeuronWriter that grant ongoing acces
 
 If you are tired of watching expensive monthly subscriptions eat away at your affiliate earnings before your site even ranks, NeuronWriter offers a pragmatic, high-value escape hatch. 
 
-http://googleusercontent.com/lmdx_content/KrEmIpHXpQgQsHSUXcqhBhuaIXgGAfbPinpIDhNXwODIPOFVqmDRctfGdCxJwpRrzdpwBRCavGYPEfIRLHadFKPYHKSEUVwcbKtbTsrkaYZjFllBRSogiPUyTPzTjjoewgT153477

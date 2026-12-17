@@ -28,7 +28,6 @@ videoEmbedUrl: ""
 
 Si vous publiez régulièrement des vidéos courtes, passer trois heures à monter un clip de 45 secondes est le moyen le plus rapide de saturer. Vous voulez des sous-titres automatiques rapides, des détourages propres et une vitesse adaptée à une publication quotidienne — sans vous faire ponctionner à chaque fois qu'une fonction passe discrètement derrière un abonnement payant.
 
-http://googleusercontent.com/lmdx_content/DZmQjuTKdIdBsiKLAvYskzImiAVVhEVVYJZHXDMmXDVABkJmpTQHZJDmHRccgGcqKSIgwqBugswlypIhJZeDsNSHjunxkXFMbMmZUeUSGVgRUUkPTDgiBIJhWgbtiNudlHNczEAbbPHmKeIcFNRDWtlUnJcKxLZHvUqoFjWlQQawvUGjvi116084
 
 ## Quick Picks Winner Box
 

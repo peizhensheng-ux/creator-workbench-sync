@@ -24,7 +24,6 @@ coverImage: "/assets/covers/dji-osmo-pocket-3-review-video-kit.jpg"
 
 Acheter une caméra de vlogging dédiée alors que votre téléphone filmez déjà en 4K est un pari difficile — surtout lorsqu'on prend en compte la dépense de 519 $ (ou la recherche de Creator Combos en rupture de stock) pour finir par transporter un gadget de plus. Pourtant, après avoir recoupé les rapports de propriétaires à long terme, les journaux de terrain de plusieurs mois et les plaintes d'acheteurs de 1 à 3 étoiles de 2025 et 2026, le **DJI Osmo Pocket 3** résout toujours deux problèmes avec lesquels les téléphones peinent : une véritable stabilisation mécanique sur trois axes en marchant et une vidéo en faible luminosité nettement plus propre grâce à un capteur de 1 pouce. Le hic est de savoir *avant* de passer à la caisse où le cardan fragile de la caméra et l'absence totale d'étanchéité peuvent vous piéger.
 
-http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIcgKdaddAUvKTUVRSuYBAjbICfnRapoXXLeSsIiHZiLEnftUzdFHrUZxinSTbLkEKlIEHSNLMCwgtzMOOQpRaNPYXQufdUORSfkNdyGrSqS59407
 
 ---
 
@@ -76,7 +75,6 @@ Pour juger si le DJI Osmo Pocket 3 mérite sa place dans le sac d'un acheteur en
 
 ### DJI Osmo Pocket 3
 
-http://googleusercontent.com/lmdx_content/MejpfqhAubrWgSnZdwhMpeLNKloDpYcEDHmHMfLjJkLYhQxcijClNIPChKiziytrKLuLLqWIcIrqnskqoygWSaEFDixaMKjkYdHIdDCbGQmcyLAURJTSZqrcaPchSeMRHYRTCfjlb59408
 
 #### Déballage, positionnement et caractéristiques principales
 Le DJI Osmo Pocket 3 est une caméra de la taille d'une paume montée directement sur une tête de cardan motorisée à trois axes dotée d'un écran tactile rabattable qui met l'appareil sous tension lorsqu'on le fait pivoter. Son association matérielle phare — un capteur CMOS de 1 pouce et une stabilisation mécanique — lui confère un net avantage sur les minuscules caméras d'action dans les restaurants sombres, les marchés de nuit et les rues ombragées, tout en gardant votre téléphone principal libre pour les plans, les SMS et les appels. Les propriétaires soulignent également à quel point il est discret pour les prises de vue à la taille ou les marches décontractées par rapport à tenir un grand téléphone ou un rig sans miroir ([Discussion de créateurs sur Reddit](https://www.reddit.com/r/dji/comments/1qnd2da/worth_365_on_dji_osmo_pocket_3_as_a_shy_beginner/)).

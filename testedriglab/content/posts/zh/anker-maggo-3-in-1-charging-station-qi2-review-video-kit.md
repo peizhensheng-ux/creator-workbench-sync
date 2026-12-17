@@ -20,7 +20,6 @@ videoEmbedUrl: ""
 
 缠绕在一起的酒店数据线和三个独立的充电头，会让短短两天的行程变成每晚的解谜游戏。**Anker MagGo 3-in-1 Charging Station (Qi2)**（售价 $109.99）承诺可以折叠成大约 AirPods 充电盒大小的紧凑方块，同时为 iPhone、Apple Watch 和无线耳机供电。在花超过 $100 购买旅行充电底座之前，我们先来看看它在哪些方面确实能节省空间，以及买家会在哪些地方遇到麻烦。
 
-http://googleusercontent.com/lmdx_content/GpoBpTzcVLXitUkuQjrkygsZONYplVfRJHlmDAXdiizsdTkRIDhOUXhtVtFRcFmmxgDORvdCQKlOCTuVjigzlZvOvKaCOqcUJLmHulfCquGYHbWwrQaUlSAqILDYpKZfJbokTdIKeDRuUxQLqGPrX349092
 
 ---
 

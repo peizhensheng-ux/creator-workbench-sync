@@ -31,7 +31,6 @@ videoEmbedUrl: ""
 | **最佳性价比替代** | **Shokz OpenRun (Standard / Mini)** | 机身更轻盈（Mini 约 26g，Pro 2 约 29g–30g），价格更低；如果你主要听播客或短距离跑步，它是更划算的选择。 | [在 Amazon 对比开放式耳机](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 | **最佳高阶 / 双机搭配方案** | **Shokz OpenRun Pro 2 + Mini Fit Check** | 适合马拉松跑者、骑行者和日常健走人群，兼顾全天候续航与更贴合较小头围的佩戴感，值回 $179.95 原价。 | [在 Amazon 查看 Shokz OpenRun Pro 2](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 
-http://googleusercontent.com/lmdx_content/TOSwWbQAFDmsukMcaLWurLVtsibxvkZBlYLlnxxLOqaFehbmaDfTaaZiCIAsMOywpYAPBLPQxRWXCNKjNKgLLaVOCIatZjmlIOstoELWkVlBnrbUsaGXWkBIPxMPEE366609
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 

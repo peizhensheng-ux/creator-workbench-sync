@@ -20,7 +20,6 @@ videoEmbedUrl: ""
 
 絡まったホテルのケーブルと3つの別々の電源アダプタは、2日間の旅行を毎晩のパズルに変えてしまいます。**Anker MagGo 3-in-1 Charging Station (Qi2)**（$109.99）は、AirPodsケースほどのコンパクトなブロックに折りたためながら、iPhone、Apple Watch、ワイヤレスイヤホンを同時に充電できると謳っています。トラベルドックに$100以上を投じる前に、実際に省スペースにつながるポイントと、購入者がつまずきやすいポイントを整理します。
 
-http://googleusercontent.com/lmdx_content/GpoBpTzcVLXitUkuQjrkygsZONYplVfRJHlmDAXdiizsdTkRIDhOUXhtVtFRcFmmxgDORvdCQKlOCTuVjigzlZvOvKaCOqcUJLmHulfCquGYHbWwrQaUlSAqILDYpKZfJbokTdIKeDRuUxQLqGPrX349092
 
 ---
 

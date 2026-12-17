@@ -71,7 +71,6 @@ videoEmbedUrl: ""
 
 ### JBL Go 4（50 美元便携蓝牙音箱）
 
-http://googleusercontent.com/lmdx_content/ymXqzGNOqRlYzYgsWAUSwZdvvtpotZcMiyKfQhlgyyAOOVMdASgzvtNsRfyGDTihsISqWgiHOkNVOJHonaCykmLEqNEEfBTklskJnxgDsAhwSUrdpGXGpXoxUSAcTULBttEoCJrRPLOfFQ310272
 
 为了让这篇评测扎实且准确，我们交叉核对了独立技术测试数据（包括 RTINGS 和 SoundGuys）、官方参数，以及 Reddit 和音频论坛上近期的真实用户反馈，而不是把它吹成能替代家用音响的设备。
 

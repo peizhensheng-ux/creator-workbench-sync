@@ -28,7 +28,6 @@ videoEmbedUrl: ""
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 
-http://googleusercontent.com/lmdx_content/FqNCYLiEgMyLQUrjGLTcvofavkZxEBNVddAFHQEzDFEORVqsXnKojqBZtvQHFVOlOtqQrhZdTtmeRCYJYxAkbCXRdpsdgphTnoyzKEcsCKGEHcgJqpWDnWLVysuEqYtzSoJFnMDMWtnTvplqDHvSUZoBgWiGhHrbLhMyokxNmFnKgRCLhOMjpervUfSLhsxTHfNgC44363
 
 ---
 
@@ -87,7 +86,6 @@ BandwagonHostは、派手なマーケティングのオマケをつけるので�
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 
-http://googleusercontent.com/lmdx_content/FqNCYLiEgMyLQUrjGLTcvofavkZxEBNVddAFHQEzDFEORVqsXnKojqBZtvQHFVOlOtqQrhZdTtmeRCYJYxAkbCXRdpsdgphTnoyzKEcsCKGEHcgJqpWDnWLVysuEqYtzSoJFnMDMWtnTvplqDHvSUZoBgWiGhHrbLhMyokxNmFnKgRCLhOMjpervUfSLhsxTHfNgC44363
 
 ---
 

@@ -165,7 +165,12 @@ export async function POST(req: NextRequest) {
   const settings = getSettings();
 
   const title = String(body.title || "Untitled Review").trim();
-  const markdown = String(body.article_md || "").trim().replace(/yourtag-20/g, "testedriglab-20");
+  const markdown = String(body.article_md || "")
+    .trim()
+    .replace(/yourtag-20/g, "testedriglab-20")
+    .replace(/\[([^\]]+)\]\(https?:\/\/googleusercontent\.com\/lmdx_content\/[^\s)]+\)/g, "$1")
+    .replace(/^[ \t]*https?:\/\/googleusercontent\.com\/lmdx_content\/\S+[ \t]*\n?/gm, "")
+    .replace(/https?:\/\/googleusercontent\.com\/lmdx_content\/\S+/g, "");
   const videoScript = String(body.video_script || "");
   const socialSnippets = String(body.social_snippets || "");
 

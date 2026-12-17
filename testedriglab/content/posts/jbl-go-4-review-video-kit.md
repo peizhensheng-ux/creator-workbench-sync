@@ -71,7 +71,6 @@ Skip the JBL Go 4—and save your $50—if you expect a pocket-sized box to fill
 
 ### JBL Go 4 ($50 Portable Bluetooth Speaker)
 
-http://googleusercontent.com/lmdx_content/ymXqzGNOqRlYzYgsWAUSwZdvvtpotZcMiyKfQhlgyyAOOVMdASgzvtNsRfyGDTihsISqWgiHOkNVOJHonaCykmLEqNEEfBTklskJnxgDsAhwSUrdpGXGpXoxUSAcTULBttEoCJrRPLOfFQ310272
 
 To keep this review grounded and accurate, we cross-checked independent technical measurements (including RTINGS and SoundGuys), official specs, and recent owner reports across Reddit and audio forums rather than pretending it replaces a home stereo.
 

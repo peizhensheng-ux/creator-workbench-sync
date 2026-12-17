@@ -20,7 +20,6 @@ videoEmbedUrl: ""
 
 Los cables enredados de hotel y tres adaptadores de corriente separados convierten un viaje de dos días en un rompecabezas nocturno. La **Estación de Carga Anker MagGo 3 en 1 (Qi2)** ($109.99) promete plegarse en un bloque compacto del tamaño aproximado de un estuche de AirPods mientras carga un iPhone, un Apple Watch y auriculares inalámbricos al mismo tiempo. Antes de gastar más de $100 en una base de viaje, aquí te mostramos dónde ahorra espacio de verdad y dónde los compradores encuentran resistencia.
 
-http://googleusercontent.com/lmdx_content/GpoBpTzcVLXitUkuQjrkygsZONYplVfRJHlmDAXdiizsdTkRIDhOUXhtVtFRcFmmxgDORvdCQKlOCTuVjigzlZvOvKaCOqcUJLmHulfCquGYHbWwrQaUlSAqILDYpKZfJbokTdIKeDRuUxQLqGPrX349092
 
 ---
 

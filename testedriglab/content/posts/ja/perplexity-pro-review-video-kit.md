@@ -21,7 +21,6 @@ videoEmbedUrl: ""
 
 ほとんどのAIチャットボットは、統計データを捏造したり情報源を隠したりしていても、堂々とした口調で回答します。スペックの比較、価格の確認、ファクトチェックの多い資料の作成において、推測に頼ることは何時間もの無駄を生みます。Perplexity Pro（月額20ドル）は、ライブのウェブ引用を前面に押し出しているため、主張の根拠となった情報源を辿ることができます。ただし、すべての人手放しでおすすめできるわけではない、実際の死角もまだ存在します。
 
-http://googleusercontent.com/lmdx_content/hQBjjbEtMdNdcPwCIYGLXjCMdavRSqPJSaaEUvDWoQGZjJQWHAaDToobLkxYBfqSXxUzWwqkZOvrGqbeWnqYqPBhtSbahAGaMumLvVKCUaUQSktesSsZGtCwsRmjefAUWDswWsVyowBpOAQwsowoENEtxLYQlnYmMQbdevsPeferxAVTvyqw41272
 
 ---
 

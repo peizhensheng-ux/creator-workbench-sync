@@ -71,7 +71,6 @@ $50クラスのミニBluetoothスピーカーを買うときは、シャカシ�
 
 ### JBL Go 4（$50 ポータブルBluetoothスピーカー）
 
-http://googleusercontent.com/lmdx_content/ymXqzGNOqRlYzYgsWAUSwZdvvtpotZcMiyKfQhlgyyAOOVMdASgzvtNsRfyGDTihsISqWgiHOkNVOJHonaCykmLEqNEEfBTklskJnxgDsAhwSUrdpGXGpXoxUSAcTULBttEoCJrRPLOfFQ310272
 
 このレビューを地に足のついた正確なものにするため、ホームステレオの代わりになるかのように装うのではなく、独立した技術測定データ（RTINGSやSoundGuysなど）、公式スペック、さらにRedditやオーディオフォーラムにおける最近のオーナーレポートをクロスチェックしました。
 

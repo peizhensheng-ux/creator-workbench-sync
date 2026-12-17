@@ -31,7 +31,6 @@ videoEmbedUrl: ""
 | **コスパ重視の代替機** | **Shokz OpenRun (Standard / Mini)** | より軽量なフレーム（Mini は約26g、Pro 2 は29g〜30g前後）で価格も抑えめ。ポッドキャスト中心や短距離ラン向き。 | [Amazon でオープンイヤー機種を比較](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 | **贅沢・デュアルキット構成** | **Shokz OpenRun Pro 2 + Mini Fit Check** | フルマラソンやサイクリング、毎日のウォーキングで丸一日使えるスタミナと、小さめの頭にも合うフィット感を求めるなら $179.95 の価値あり。 | [Amazon で Shokz OpenRun Pro 2 を見る](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 
-http://googleusercontent.com/lmdx_content/TOSwWbQAFDmsukMcaLWurLVtsibxvkZBlYLlnxxLOqaFehbmaDfTaaZiCIAsMOywpYAPBLPQxRWXCNKjNKgLLaVOCIatZjmlIOstoELWkVlBnrbUsaGXWkBIPxMPEE366609
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 

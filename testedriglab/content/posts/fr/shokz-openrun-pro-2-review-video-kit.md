@@ -31,7 +31,6 @@ Les écouteurs classiques compriment le conduit auditif jusqu'à faire mal lors 
 | **Meilleure alternative rapport qualité/prix** | **Shokz OpenRun (Standard / Mini)** | Des modèles plus légers (environ 26 g pour le Mini contre 29 g–30 g pour le Pro 2) à un tarif inférieur si vous écoutez surtout des podcasts ou courez sur de courtes distances. | [Comparer les modèles à oreilles libres sur Amazon](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 | **Meilleur choix haut de gamme / double kit** | **Shokz OpenRun Pro 2 + vérification de l'ajustement Mini** | Justifie pleinement les 179,95 $ pour les marathoniens, cyclistes et marcheurs quotidiens qui veulent une endurance sur toute la journée et un maintien ajusté aux têtes plus fines. | [Voir le Shokz OpenRun Pro 2 sur Amazon](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 
-http://googleusercontent.com/lmdx_content/TOSwWbQAFDmsukMcaLWurLVtsibxvkZBlYLlnxxLOqaFehbmaDfTaaZiCIAsMOywpYAPBLPQxRWXCNKjNKgLLaVOCIatZjmlIOstoELWkVlBnrbUsaGXWkBIPxMPEE366609
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 

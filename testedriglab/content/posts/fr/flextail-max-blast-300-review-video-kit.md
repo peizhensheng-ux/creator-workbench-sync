@@ -73,7 +73,6 @@ Pour juger si un souffleur sans fil surpasse vraiment les bombes jetables — et
 
 ### FLEXTAIL MAX BLAST 300
 
-http://googleusercontent.com/lmdx_content/UAzyHyNPmgCbdwjgKTstosxcsFIuePrZFqSmaiBbdNwhUaBSzTnVgSFGMEauLsFEmWAAzmxhIBLJjSCaKMRRRelpnPlWLCdhffqDREapydZGQwjJXRjnXeMQfbGbxtUOCheBUtioiaGDdEdfyuQdSLqGJqOQL55528
 
 Plutôt que de publier un comparatif multi-produits, cet essai approfondi se concentre strictement sur le **FLEXTAIL MAX BLAST 300** : son positionnement, la traduction de ses caractéristiques sur le terrain, les critiques récurrentes des acheteurs et son duel face aux alternatives courantes.
 

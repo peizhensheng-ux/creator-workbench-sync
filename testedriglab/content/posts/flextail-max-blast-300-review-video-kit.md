@@ -73,7 +73,6 @@ To judge whether a cordless blower actually beats disposable cans—and earns a 
 
 ### FLEXTAIL MAX BLAST 300
 
-http://googleusercontent.com/lmdx_content/UAzyHyNPmgCbdwjgKTstosxcsFIuePrZFqSmaiBbdNwhUaBSzTnVgSFGMEauLsFEmWAAzmxhIBLJjSCaKMRRRelpnPlWLCdhffqDREapydZGQwjJXRjnXeMQfbGbxtUOCheBUtioiaGDdEdfyuQdSLqGJqOQL55528
 
 Rather than writing a multi-product roundup, this deep dive focuses strictly on the **FLEXTAIL MAX BLAST 300**—breaking down how it positions itself, how its specs translate in real-world use, where buyers report pushback, and how it stacks up against common alternatives.
 

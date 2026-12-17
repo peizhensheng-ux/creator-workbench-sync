@@ -26,7 +26,6 @@ Title: DJI Osmo Pocket 3 Review & Video Kit
 
 当您的手机已经可以拍摄 4K 视频时，再购买一台专门的 Vlog 相机是一件很难说服自己的事——尤其是考虑到需要花费 519 美元（或者到处搜寻缺货的 Creator Combo 全能套装），结果却只是多带了一个小物件。然而，经过交叉比对 2025 年和 2026 年的长期机主报告、多月实地记录以及 1 到 3 星的买家投诉后，**DJI Osmo Pocket 3** 依然解决了手机在两方面力不从心的痛点：走路时真正的三轴机械防抖，以及由 1 英寸传感器带来的明显更干净的弱光视频。唯一的门槛在于，在您下单前，必须清楚这款相机的脆弱云台和零防水性能会在哪些地方给您带来麻烦。
 
-http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIcgKdaddAUvKTUVRSuYBAjbICfnRapoXXLeSsIiHZiLEnftUzdFHrUZxinSTbLkEKlIEHSNLMCwgtzMOOQpRaNPYXQufdUORSfkNdyGrZvSqS59407
 
 ---
 
@@ -78,7 +77,6 @@ http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIc
 
 ### DJI Osmo Pocket 3
 
-http://googleusercontent.com/lmdx_content/MejpfqhAubrWgSnZdwhMpeLNKloDpYcEDHmHMfLjJkLYhQxcijClNIPChKiziytrKLuLLqWIcIrqnskqoygWSaEFDixaMKjkYdHIdDCbGQmcyLAURJTSZqrcaPchSeMRHYRTCfjlb59407
 
 #### 开箱、定位与核心规格
 DJI Osmo Pocket 3 是一款手掌大小的相机，直接安装在电动三轴云台上，配有可旋转开机的翻转触摸屏。其主打的硬件组合——1 英寸 CMOS 传感器和机械防抖——使其在昏暗的餐厅、夜市和阴暗的街道上比微型运动相机具有明显的优势，同时可以让您的主力手机解放出来用于导航、发短信和通话。机主们还强调，与举着大手机或无反相机设备相比，它在腰部高度或日常走路拍摄时显得非常低调（[Reddit 创作者讨论](https://www.reddit.com/r/dji/comments/1qnd2da/worth_365_on_dji_osmo_pocket_3_as_a_shy_beginner/)）。

@@ -62,7 +62,6 @@ videoEmbedUrl: ""
 
 ### Insta360 GO 3S ($399.99)
 
-http://googleusercontent.com/lmdx_content/tvcCbCUIafVcTKwyDkCZdApPXjFWFFJuOEKWUQIKpbDiuuCSsIeQypIYNukdhwQQXHjKbnjWjZpjSfCEgImNKzeczHIPifpfHHcpvJTMeIwzkxUhAAGoEyf304257
 
 **开箱与定位：** GO 3S 围绕一个核心理念打造：将 4K 相机浓缩进拇指大小的独立机舱中，通过磁吸和紧凑配件几乎随处可挂，并搭配可上翻的 Action Pod 拓展舱用于取景和充电。从 [Tom's Guide](https://www.tomsguide.com/cameras-photography/gopro-action-cameras/insta360-go-3s-review)、[PCMag](https://www.pcmag.com/reviews/insta360-go-3s)、[Stuff](https://www.stuff.tv/review/insta360-go-3s-review/) 和 [Red Shark News](https://www.redsharknews.com/insta360-go-3s-review-worth-the-upgrade-to-4k) 等独立媒体评测，到 [Arekore Shop 的 2026 评测](https://arekoreshop.com/lp/en/blog/insta360-go-3s-review-2026/) 等近期 2026 选购指南，都重点肯定了它从 GO 3 的 2.7K 跃升至 4K 的核心进步，以及防水性能和手机 App 的成熟度。
 

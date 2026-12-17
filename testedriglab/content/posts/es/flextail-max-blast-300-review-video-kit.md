@@ -73,7 +73,6 @@ Para determinar si un soplador inalámbrico supera de verdad a las latas desecha
 
 ### FLEXTAIL MAX BLAST 300
 
-http://googleusercontent.com/lmdx_content/UAzyHyNPmgCbdwjgKTstosxcsFIuePrZFqSmaiBbdNwhUaBSzTnVgSFGMEauLsFEmWAAzmxhIBLJjSCaKMRRRelpnPlWLCdhffqDREapydZGQwjJXRjnXeMQfbGbxtUOCheBUtioiaGDdEdfyuQdSLqGJqOQL55528
 
 En lugar de redactar un repaso multiproducto, este análisis a fondo se centra estrictamente en el **FLEXTAIL MAX BLAST 300**, desglosando cómo se posiciona, cómo se traducen sus especificaciones en el uso real, dónde reportan fricciones los compradores y cómo se compara con alternativas habituales.
 

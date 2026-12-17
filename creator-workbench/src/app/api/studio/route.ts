@@ -326,7 +326,11 @@ export async function POST(req: NextRequest) {
       return m ? m[1].trim() : "";
     };
 
-    let articleMd = (pick("===ARTICLE_START===", "===ARTICLE_END===") || raw).replace(/yourtag-20/g, "testedriglab-20");
+    let articleMd = (pick("===ARTICLE_START===", "===ARTICLE_END===") || raw)
+      .replace(/yourtag-20/g, "testedriglab-20")
+      .replace(/\[([^\]]+)\]\(https?:\/\/googleusercontent\.com\/lmdx_content\/[^\s)]+\)/g, "$1")
+      .replace(/^[ \t]*https?:\/\/googleusercontent\.com\/lmdx_content\/\S+[ \t]*\n?/gm, "")
+      .replace(/https?:\/\/googleusercontent\.com\/lmdx_content\/\S+/g, "");
     // Ensure single-product review includes its product image if provided and missing
     if (products.length === 1 && products[0].image_url && !articleMd.includes(products[0].image_url)) {
       const imgMd = `\n\n![${products[0].name_en}](${products[0].image_url})\n`;

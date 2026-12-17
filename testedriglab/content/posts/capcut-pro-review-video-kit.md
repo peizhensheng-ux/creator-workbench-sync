@@ -21,7 +21,6 @@ videoEmbedUrl: ""
 
 If you post short-form video consistently, spending three hours editing a 45-second clip is the fastest way to burn out. You want fast auto-captions, clean cutouts, and speed that matches daily publishing—without getting nickel-and-dimed every time a feature quietly moves behind a paid tier.
 
-http://googleusercontent.com/lmdx_content/DZmQjuTKdIdBsiKLAvYskzImiAVVhEVVYJZHXDMmXDVABkJmpTQHZJDmHRccgGcqKSIgwqBugswlypIhJZeDsNSHjunxkXFMbMmZUeUSGVgRUUkPTDgiBIJhWgbtiNudlHNczEAbbPHmKeIcFNRDWtlUnJcKxLZHvUqoFjWlQQawvUGjvi116084
 
 ## Quick Picks Winner Box
 

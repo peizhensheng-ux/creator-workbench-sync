@@ -24,7 +24,6 @@ coverImage: "/assets/covers/dji-osmo-pocket-3-review-video-kit.jpg"
 
 Buying a dedicated vlogging camera when your phone already shoots 4K is a hard sell—especially once you factor in spending $519 (or chasing out-of-stock Creator Combos) only to carry one more gadget. Yet after cross-checking long-term owner reports, multi-month field logs, and 1-to-3-star buyer complaints from 2025 and 2026, the **DJI Osmo Pocket 3** still solves two headaches phones struggle with: true three-axis mechanical stabilization while walking and noticeably cleaner low-light video from a 1-inch sensor. The catch is knowing *before* you check out where the camera's fragile gimbal and zero weather sealing can trip you up.
 
-http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIcgKdaddAUvKTUVRSuYBAjbICfnRapoXXLeSsIiHZiLEnftUzdFHrUZxinSTbLkEKlIEHSNLMCwgtzMOOQpRaNPYXQufdUORSfkNdyGrZvSqS59406
 
 ---
 
@@ -76,7 +75,6 @@ To judge whether the DJI Osmo Pocket 3 earns space in a buyer's bag in December 
 
 ### DJI Osmo Pocket 3
 
-http://googleusercontent.com/lmdx_content/MejpfqhAubrWgSnZdwhMpeLNKloDpYcEDHmHMfLjJkLYhQxcijClNIPChKiziytrKLuLLqWIcIrqnskqoygWSaEFDixaMKjkYdHIdDCbGQmcyLAURJTSZqrcaPchSeMRHYRTCfjlb59407
 
 #### Unboxing, Positioning & Core Specs
 The DJI Osmo Pocket 3 is a palm-sized camera mounted directly onto a motorized three-axis gimbal head with a flip-out touchscreen that powers the unit on when rotated. Its headline hardware pairing—a 1-inch CMOS sensor and mechanical stabilization—gives it a clear advantage over tiny action cams in dim restaurants, night markets, and shaded streets, while keeping your main phone free for maps, texts, and calls. Owners also highlight how discreet it feels for waist-level or casual walking shots compared to holding up a large phone or mirrorless rig ([Reddit creator discussion](https://www.reddit.com/r/dji/comments/1qnd2da/worth_365_on_dji_osmo_pocket_3_as_a_shy_beginner/)).

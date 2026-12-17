@@ -73,7 +73,6 @@ videoEmbedUrl: ""
 
 ### FLEXTAIL MAX BLAST 300
 
-http://googleusercontent.com/lmdx_content/UAzyHyNPmgCbdwjgKTstosxcsFIuePrZFqSmaiBbdNwhUaBSzTnVgSFGMEauLsFEmWAAzmxhIBLJjSCaKMRRRelpnPlWLCdhffqDREapydZGQwjJXRjnXeMQfbGbxtUOCheBUtioiaGDdEdfyuQdSLqGJqOQL55528
 
 複数製品をまとめた記事ではなく、本ディープダイブは**FLEXTAIL MAX BLAST 300**のみに焦点を当て、製品の位置づけ、スペックと実使用のギャップ、購入者から報告されている不満点、そして一般的な代替品との比較を掘り下げます。
 

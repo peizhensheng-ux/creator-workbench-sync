@@ -24,7 +24,6 @@ coverImage: "/assets/covers/dji-osmo-pocket-3-review-video-kit.jpg"
 
 すでに4K撮影ができるスマートフォンを持っている状態で、専用のVlogカメラを購入するのはハードルが高いものです。特に519ドルを投じたり（あるいは品薄のクリエイターコンボを探し回ったり）、さらに1台ガジェットを持ち歩くことになるとなおさらです。しかし、2025年および2026年の長期使用者によるレポート、数か月にわたるフィールドログ、1〜3つ星の購入者からの不満の声を再検証した結果、**DJI Osmo Pocket 3**は、スマートフォンが苦手とする2つの問題（歩行時の本格的な3軸メカニカル手ブレ補正と、1インチセンサーによる圧倒的にクリアな暗所撮影）を今なお解決してくれます。注意点として、購入前にカメラの繊細なジンバルや防水性能がない点を知っておく必要があります。
 
-http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIcgKdaddAUvKTUVRSuYBAjbICfnRapoXXLeSsIiHZiLEnftUzdFHrUZxinSTbLkEKlIEHSNLMCwgtzMOOQpRaNPYXQufdUORSfkNdyGrZvSqS59407
 
 ---
 
@@ -76,7 +75,6 @@ http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIc
 
 ### DJI Osmo Pocket 3
 
-http://googleusercontent.com/lmdx_content/MejpfqhAubrWgSnZdwhMpeLNKloDpYcEDHmHMfLjJkLYhQxcijClNIPChKiziytrKLuLLqWIcIrqnskqoygWSaEFDixaMKjkYdHIdDCbGQmcyLAURJTSZqrcaPchSeMRHYRTCfjlb59407
 
 #### 開封、位置づけ、主要スペック
 DJI Osmo Pocket 3は、電動3軸ジンバルヘッドに直接マウントされた手のひらサイズのカメラで、回転させると電源が入るフリップ式のタッチスクリーンを備えています。最大の特長である「1インチCMOSセンサー」と「メカニカル手ブレ補正」の組み合わせにより、薄暗いレストラン、ナイトマーケット、日陰の通りなどで、小型アクションカメラを圧倒する明確なアドバンテージを発揮します。同時に、メインのスマートフォンを地図、テキストメッセージ、通話用に自由に残しておけます。また所有者からは、大型のスマートフォンやミラーレスのリグを掲げるのに比べて、腰の高さやカジュアルな歩行撮影において目立たず自然に撮影できる点が評価されています（[Redditクリエイターディスカッション](https://www.reddit.com/r/dji/comments/1qnd2da/worth_365_on_dji_osmo_pocket_3_as_a_shy_beginner/)）。

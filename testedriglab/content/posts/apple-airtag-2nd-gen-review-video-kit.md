@@ -76,7 +76,6 @@ We evaluate smart item trackers against three practical standards:
 
 ### Apple AirTag (2nd Gen)
 
-http://googleusercontent.com/lmdx_content/msvcLmIMsxYcGXGeUviIKgrLwxDHgOShpxCdaFaJxQIqqJLvaZBEYilgnJvfzBGonAgmJKaIvqwHoUgtyfBlBuffYDyHZiyqbboPKVmMlcritAeiyeJEzBvfUJxvcJ377139
 
 #### Unboxing & Positioning
 At $29, the Apple AirTag (2nd Gen) looks nearly identical to the original coin-sized puck on the outside. Instead of chasing a radical redesign, Apple treats it as an under-the-hood refinement for people who already rely on iPhone and Find My to keep tabs on everyday gear.

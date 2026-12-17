@@ -31,7 +31,6 @@ Los auriculares tradicionales o aprietan el canal auditivo hasta que duelen las 
 | **Mejor alternativa económica** | **Shokz OpenRun (Standard / Mini)** | Opciones de montura más ligera (alrededor de 26 g en el Mini frente a 29 g–30 g en el Pro 2) a un precio menor si escuchas sobre todo pódcasts o corres distancias cortas. | [Comparar opciones open-ear en Amazon](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 | **Mejor opción de lujo / kit doble** | **Shokz OpenRun Pro 2 + revisión de ajuste Mini** | Vale los $179.95 completos para maratonistas, ciclistas y caminantes diarios que buscan autonomía para todo el día y un ajuste firme para cabezas más pequeñas. | [Ver Shokz OpenRun Pro 2 en Amazon](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 
-http://googleusercontent.com/lmdx_content/TOSwWbQAFDmsukMcaLWurLVtsibxvkZBlYLlnxxLOqaFehbmaDfTaaZiCIAsMOywpYAPBLPQxRWXCNKjNKgLLaVOCIatZjmlIOstoELWkVlBnrbUsaGXWkBIPxMPEE366609
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 

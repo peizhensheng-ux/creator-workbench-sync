@@ -20,7 +20,6 @@ videoEmbedUrl: ""
 
 Tangled hotel cables and three separate power bricks turn a two-day trip into a nightly puzzle. The **Anker MagGo 3-in-1 Charging Station (Qi2)** ($109.99) promises to fold into a compact block roughly the size of an AirPods case while powering an iPhone, Apple Watch, and wireless earbuds at once. Before you spend over $100 on a travel dock, here is where it genuinely saves space—and where buyers run into friction.
 
-http://googleusercontent.com/lmdx_content/GpoBpTzcVLXitUkuQjrkygsZONYplVfRJHlmDAXdiizsdTkRIDhOUXhtVtFRcFmmxgDORvdCQKlOCTuVjigzlZvOvKaCOqcUJLmHulfCquGYHbWwrQaUlSAqILDYpKZfJbokTdIKeDRuUxQLqGPrX349092
 
 ---
 

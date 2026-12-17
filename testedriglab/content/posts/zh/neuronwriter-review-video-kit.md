@@ -112,4 +112,3 @@ AppSumo 为 NeuronWriter 提供一次性买断档位，可长期使用核心编�
 
 如果你厌倦了在网站还没排上名次之前，高昂的月费订阅就先一步吞噬你的联盟佣金，NeuronWriter 提供了一个务实且高性价比的破局选择。
 
-http://googleusercontent.com/lmdx_content/KrEmIpHXpQgQsHSUXcqhBhuaIXgGAfbPinpIDhNXwODIPOFVqmDRctfGdCxJwpRrzdpwBRCavGYPEfIRLHadFKPYHKSEUVwcbKtbTsrkaYZjFllBRSogiPUyTPzTjjoewgT153477

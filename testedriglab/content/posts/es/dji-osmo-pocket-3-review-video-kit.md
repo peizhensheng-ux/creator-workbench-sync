@@ -24,7 +24,6 @@ coverImage: "/assets/covers/dji-osmo-pocket-3-review-video-kit.jpg"
 
 Comprar una cámara dedicada para vlogging cuando tu teléfono ya graba en 4K es difícil de justificar, sobre todo si sumas gastar $519 (o perseguir Creator Combos sin stock) solo para cargar con un dispositivo más. Sin embargo, tras contrastar informes de uso a largo plazo, registros de campo de varios meses y quejas de compradores de 1 a 3 estrellas de 2025 y 2026, el **DJI Osmo Pocket 3** sigue resolviendo dos problemas en los que los teléfonos flaquean: una estabilización mecánica real de tres ejes al caminar y un video con poca luz notablemente más limpio gracias a su sensor de 1 pulgada. El truco está en saber *antes* de pagar en qué puntos el frágil gimbal de la cámara y la falta de sellado climático pueden jugarte una mala pasada.
 
-http://googleusercontent.com/lmdx_content/SsjQLahsODNwyfVkreLZMLmFWwQRskgbHureIcgKdaddAUvKTUVRSuYBAjbICfnRapoXXLeSsIiHZiLEnftUzdFHrUZxinSTbLkEKlIEHSNLMCwgtzMOOQpRaNPYXQufdUORSfkNdyGrZvSqS59406
 
 ---
 
@@ -76,7 +75,6 @@ Para evaluar si el DJI Osmo Pocket 3 merece un hueco en la mochila de un comprad
 
 ### DJI Osmo Pocket 3
 
-http://googleusercontent.com/lmdx_content/MejpfqhAubrWgSnZdwhMpeLNKloDpYcEDHmHMfLjJkLYhQxcijClNIPChKiziytrKLuLLqWIcIrqnskqoygWSaEFDixaMKjkYdHIdDCbGQmcyLAURJTSZqrcaPchSeMRHYRTCfjlb59407
 
 #### Unboxing, posicionamiento y especificaciones clave
 El DJI Osmo Pocket 3 es una cámara del tamaño de la palma de la mano montada directamente sobre un cabezal de gimbal motorizado de tres ejes con una pantalla táctil abatible que enciende el equipo al girarla. Su combinación estrella —un sensor CMOS de 1 pulgada y estabilización mecánica— le da una clara ventaja sobre las cámaras de acción diminutas en restaurantes tenues, mercados nocturnos y calles a la sombra, mientras deja libre tu teléfono principal para mapas, mensajes y llamadas. Los propietarios también destacan lo discreto que resulta para tomas a la altura de la cintura o caminatas casuales frente a sostener un teléfono grande o un equipo sin espejo ([debate de creadores en Reddit](https://www.reddit.com/r/dji/comments/1qnd2da/worth_365_on_dji_osmo_pocket_3_as_a_shy_beginner/)).

@@ -577,7 +577,15 @@ def render_card(loc: dict, article: dict) -> str:
         else (
             f"/assets/covers/{article['slug']}.jpg"
             if (COVERS_DIR / f"{article['slug']}.jpg").exists()
-            else "/assets/covers/best-75-percent-mechanical-keyboards.jpg"
+            else (
+                "/assets/covers/best-vps-hosting-for-creators-and-indie-builders-2026.jpg"
+                if article.get("category") == "ai-tools" and re.search(r"vps|hosting|bandwagon|server", article.get("slug", ""), re.I)
+                else (
+                    "/assets/covers/best-ai-tools-for-creators-2026.jpg"
+                    if article.get("category") == "ai-tools"
+                    else "/assets/covers/best-75-percent-mechanical-keyboards.jpg"
+                )
+            )
         )
     )
     return f"""

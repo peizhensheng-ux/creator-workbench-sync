@@ -20,7 +20,6 @@ videoEmbedUrl: ""
 
 Les câbles emmêlés à l'hôtel et trois blocs d'alimentation distincts transforment un séjour de deux jours en casse-tête chaque soir. La **Anker MagGo 3-in-1 Charging Station (Qi2)** (109,99 $) promet de se replier en un bloc compact à peu près de la taille d'un boîtier d'AirPods tout en alimentant simultanément un iPhone, une Apple Watch et des écouteurs sans fil. Avant de dépenser plus de 100 $ pour une station de charge nomade, voici là où elle fait vraiment gagner de la place — et là où les acheteurs rencontrent des limites.
 
-http://googleusercontent.com/lmdx_content/GpoBpTzcVLXitUkuQjrkygsZONYplVfRJHlmDAXdiizsdTkRIDhOUXhtVtFRcFmmxgDORvdCQKlOCTuVjigzlZvOvKaCOqcUJLmHulfCquGYHbWwrQaUlSAqILDYpKZfJbokTdIKeDRuUxQLqGPrX349092
 
 ---
 

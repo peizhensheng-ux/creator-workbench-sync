@@ -31,7 +31,6 @@ Traditional earbuds either jam your ear canal until your ears ache on long runs 
 | **Best Value Alternative** | **Shokz OpenRun (Standard / Mini)** | Lighter frame options (around 26g on Mini vs. 29g–30g on Pro 2) at a lower price point if you mainly listen to podcasts or run short distances. | [Compare Open-Ear Options on Amazon](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 | **Best Splurge / Dual-Kit Setup** | **Shokz OpenRun Pro 2 + Mini Fit Check** | Worth the full $179.95 for marathoners, cyclists, and daily walkers who want full-day stamina plus a snug fit tailored to smaller heads. | [View Shokz OpenRun Pro 2 on Amazon](https://amazon.com/dp/B0D6G57J4S?tag=testedriglab-20) |
 
-http://googleusercontent.com/lmdx_content/TOSwWbQAFDmsukMcaLWurLVtsibxvkZBlYLlnxxLOqaFehbmaDfTaaZiCIAsMOywpYAPBLPQxRWXCNKjNKgLLaVOCIatZjmlIOstoELWkVlBnrbUsaGXWkBIPxMPEE366609
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 

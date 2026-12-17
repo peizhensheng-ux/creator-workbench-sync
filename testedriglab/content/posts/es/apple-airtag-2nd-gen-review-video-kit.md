@@ -76,7 +76,6 @@ Evaluamos los localizadores inteligentes de objetos según tres estándares prá
 
 ### Apple AirTag (2nd Gen)
 
-http://googleusercontent.com/lmdx_content/msvcLmIMsxYcGXGeUviIKgrLwxDHgOShpxCdaFaJxQIqqJLvaZBEYilgnJvfzBGonAgmJKaIvqwHoUgtyfBlBuffYDyHZiyqbboPKVmMlcritAeiyeJEzBvfUJxvcJ377139
 
 #### Desembalaje y posicionamiento
 A $29, el Apple AirTag (2nd Gen) se ve por fuera casi idéntico al disco original del tamaño de una moneda. En lugar de buscar un rediseño radical, Apple lo trata como un refinamiento interno para quienes ya dependen del iPhone y de Find My para controlar su equipo cotidiano.

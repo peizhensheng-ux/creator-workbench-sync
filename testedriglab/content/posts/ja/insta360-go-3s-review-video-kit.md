@@ -62,7 +62,6 @@ videoEmbedUrl: ""
 
 ### Insta360 GO 3S（399.99ドル）
 
-http://googleusercontent.com/lmdx_content/tvcCbCUIafVcTKwyDkCZdApPXjFWFFJuOEKWUQIKpbDiuuCSsIeQypIYNukdhwQQXHjKbnjWjZpjSfCEgImNKzeczHIPifpfHHcpvJTMeIwzkxUhAAGoEyf304257
 
 **開封と位置づけ:** GO 3Sは1つの中心的なアイデアに基づいて構築されています。それは、4Kカメラをマグネットやコンパクトなアクセサリでほぼどこにでも装着できる親指サイズのポッドに縮小し、フレーミングと充電用のフリップアップ式Action Podドックとペアリングすることです。[Tom's Guide](https://www.tomsguide.com/cameras-photography/gopro-action-cameras/insta360-go-3s-review)、[PCMag](https://www.pcmag.com/reviews/insta360-go-3s)、[Stuff](https://www.stuff.tv/review/insta360-go-3s-review/)、[Red Shark News](https://www.redsharknews.com/insta360-go-3s-review-worth-the-upgrade-to-4k)などのメディアや、[Arekore Shopの2026年レビュー](https://arekoreshop.com/lp/en/blog/insta360-go-3s-review-2026/)などの最近の2026年購入ガイドからの独立した報道は、GO 3の2.7Kから4Kへのジャンプを最大の前面に出た前進としてハイライトし、防水性とスマートフォンアプリの洗練度がそれに伴っていることを強調しています。
 

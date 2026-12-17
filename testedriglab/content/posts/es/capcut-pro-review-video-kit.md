@@ -21,7 +21,6 @@ videoEmbedUrl: ""
 
 Si publicas videos cortos de forma constante, pasar tres horas editando un clip de 45 segundos es la forma más rápida de agotarte. Quieres subtítulos automáticos rápidos, recortes limpios y una velocidad que siga el ritmo de las publicaciones diarias, sin que te cobren de más cada vez que una función pasa discretamente a un plan de pago.
 
-http://googleusercontent.com/lmdx_content/DZmQjuTKdIdBsiKLAvYskzImiAVVhEVVYJZHXDMmXDVABkJmpTQHZJDmHRccgGcqKSIgwqBugswlypIhJZeDsNSHjunxkXFMbMmZUeUSGVgRUUkPTDgiBIJhWgbtiNudlHNczEAbbPHmKeIcFNRDWtlUnJcKxLZHvUqoFjWlQQawvUGjvi116084
 
 ## Ganadores rápidos
 
