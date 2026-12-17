@@ -145,6 +145,13 @@ export const PLATFORM_SPECS: Record<Platform, MonidEndpointSpec> = {
     isFree: false,
     label: "Pinterest Pin 搜索 ($0.00188)",
   },
+  google_trends: {
+    provider: "google_trends",
+    endpoint: "/rss/trending",
+    priceUsd: 0,
+    isFree: true,
+    label: "Google Trends 热搜 (免费)",
+  },
 };
 
 export interface MonidRunResult<T = unknown> {
