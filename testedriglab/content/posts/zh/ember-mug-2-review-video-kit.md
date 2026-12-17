@@ -8,7 +8,7 @@ readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
 videoEmbedUrl: ""
-coverImage: "/assets/covers/ember-mug-2-review-video-kit.jpg"
+coverImage: "https://cdn.shopify.com/s/files/1/1080/6594/files/ember_CM1910_00-black.jpg?v=1762439501"
 ---
 # Ember Mug 2 评测：长期使用后，这款售价 130 美元的智能马克杯到底值不值得买？
 

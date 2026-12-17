@@ -7,11 +7,11 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A110BH11_Rich_image_TD01_US_V1_fd7235fe-c983-4463-871f-24f54e89b930.png?v=1764751349"
 videoEmbedUrl: ""
 ---
 
-![Anker Prime Power Bank (20K, 220W) Black Myth](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/20250625-105940.png?v=1750820407)
+![Anker Prime Power Bank (20K, 220W) Black Myth](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A110BH11_Rich_image_TD01_US_V1_fd7235fe-c983-4463-871f-24f54e89b930.png?v=1764751349)
 
 ## Test de la Anker Prime Power Bank (20K, 220W) Black Myth: Wukong Edition : puissance poids lourd, attrait de collection et compromis au quotidien
 

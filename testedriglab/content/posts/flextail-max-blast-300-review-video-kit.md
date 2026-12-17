@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min read"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0257/2304/3945/files/Frame_1171277199.png?v=1793243105"
 videoEmbedUrl: ""
 ---
 **FTC Affiliate Disclosure:** TestedRigLab is reader-supported. When you buy through links on this page, we may earn an affiliate commission (10%–20% on Flextail's direct affiliate program, plus potential commissions on alternative picks) at no extra cost to you. Our reviews reflect cross-checked buyer feedback, published specs, and honest trade-offs—never paid placements.

@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min read"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A83B31A1_Rich_image_TD01_no_copy_V1.png?v=1762926683"
 videoEmbedUrl: ""
 ---
 ## Anker Prime Charging Docking Station (14-in-1, 160W) Review: The Ultimate Desk Command Center or Desk Overkill?
@@ -70,7 +70,7 @@ If your workspace looks like a charging cable graveyard with your MacBook, table
 
 #### Anker Prime Charging Docking Station (14-in-1, 160W)
 
-![Anker Prime Charging Docking Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/20250625-105940.png?v=1750820407)
+![Anker Prime Charging Docking Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A83B31A1_Rich_image_TD01_no_copy_V1.png?v=1762926683)
 
 The Anker Prime 14-in-1 is designed to act as the absolute anchor of a modern desk setup. Out of the box, it replaces a tangle of wall bricks by channeling power through a single connection to your laptop while driving dual monitors and powering accessories simultaneously. 
 

@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B25N1J11_Richimage_ND01.2_US_V2.png?v=1783408173"
 videoEmbedUrl: ""
 ---
 Title: Anker MagStand Charging Station Review & Video Kit
@@ -22,7 +22,7 @@ Title: Anker MagStand Charging Station Review & Video Kit
 ---
 
 
-![Anker MagStand Charging Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/20250625-105940.png?v=1750820407)
+![Anker MagStand Charging Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B25N1J11_Richimage_ND01.2_US_V2.png?v=1783408173)
 
 ## はじめに
 

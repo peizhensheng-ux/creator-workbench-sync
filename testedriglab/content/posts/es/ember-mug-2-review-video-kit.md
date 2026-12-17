@@ -8,7 +8,7 @@ readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
 videoEmbedUrl: ""
-coverImage: "/assets/covers/ember-mug-2-review-video-kit.jpg"
+coverImage: "https://cdn.shopify.com/s/files/1/1080/6594/files/ember_CM1910_00-black.jpg?v=1762439501"
 ---
 # Reseña del Ember Mug 2: ¿Realmente vale la pena esta taza inteligente de $130 tras un uso prolongado?
 

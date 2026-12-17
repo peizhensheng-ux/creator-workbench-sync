@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: "/assets/covers/shokz-openrun-pro-2-review-video-kit.jpg"
+coverImage: "https://cdn.shopify.com/s/files/1/0857/5574/files/LunarWhiteStandard_1.webp?v=1783562552"
 videoEmbedUrl: ""
 ---
 **FTC 联盟营销披露：** TestedRigLab 由读者支持提供运营资金。当您通过本页链接购买商品时，我们可能会在您无需支付任何额外费用的情况下获得少量佣金——通常通过 Amazon Associates 获得约 4% 的佣金，具体视商品类别规则而定。我们的推荐基于交叉核对的买家反馈与真实使用权衡，绝非付费广告位。

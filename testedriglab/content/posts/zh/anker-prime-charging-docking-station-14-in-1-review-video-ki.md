@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A83B31A1_Rich_image_TD01_no_copy_V1.png?v=1762926683"
 videoEmbedUrl: ""
 ---
 ## Anker Prime Charging Docking Station (14-in-1, 160W) 评测：终极桌面指挥中心，还是性能过剩？
@@ -70,7 +70,7 @@ videoEmbedUrl: ""
 
 #### Anker Prime Charging Docking Station (14-in-1, 160W)
 
-![Anker Prime Charging Docking Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/20250625-105940.png?v=1750820407)
+![Anker Prime Charging Docking Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A83B31A1_Rich_image_TD01_no_copy_V1.png?v=1762926683)
 
 Anker Prime 14-in-1 旨在成为现代桌面配置的核心支点。开箱即可通过单根线缆为笔记本电脑供电，同时驱动双显示器并为配件供电，从而替代杂乱的充电头群。
 

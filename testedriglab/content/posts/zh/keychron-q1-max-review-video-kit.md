@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: "/assets/covers/keychron-q1-max-review-video-kit.jpg"
+coverImage: "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Q1-Max-Iconic-Features.jpg?v=1754276986"
 videoEmbedUrl: ""
 ---
 ## FTC 联盟营销披露

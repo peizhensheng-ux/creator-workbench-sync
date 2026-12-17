@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0785/4181/6027/files/03274869af9b724ef322499da38cc3e9.png?v=1762321997"
 videoEmbedUrl: ""
 ---
 Failed to parse response body. No valid data found.

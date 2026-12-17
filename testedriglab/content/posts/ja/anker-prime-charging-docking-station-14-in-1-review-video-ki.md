@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A83B31A1_Rich_image_TD01_no_copy_V1.png?v=1762926683"
 videoEmbedUrl: ""
 ---
 ## Anker Prime Charging Docking Station (14-in-1, 160W) レビュー：究極のデスク司令塔か、それともオーバースペックか？
@@ -70,7 +70,7 @@ MacBookやタブレット、スマートフォンがコンセントのアダプ�
 
 #### Anker Prime Charging Docking Station (14-in-1, 160W)
 
-![Anker Prime Charging Docking Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/20250625-105940.png?v=1750820407)
+![Anker Prime Charging Docking Station](https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A83B31A1_Rich_image_TD01_no_copy_V1.png?v=1762926683)
 
 Anker Prime 14-in-1は、モダンなデスク環境の絶対的な要として機能するように設計されています。箱から出してすぐ、ノートPCへの単一接続を通じて電力を供給しながら、デュアルモニターを出力し、周辺機器へ同時に給電することで、絡み合う電源アダプター群を置き換えます。
 

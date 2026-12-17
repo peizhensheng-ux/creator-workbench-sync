@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min read"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/image5382_1d5f0347-cce6-4e84-930f-b087ba681d2e.png?v=1783410141"
 videoEmbedUrl: ""
 ---
 **FTC Affiliate Disclosure:** TestedRigLab is reader-supported. When you buy through links on this page, we may earn an affiliate commission (such as 4% via Amazon Associates or higher rates through direct partner programs) at no extra cost to you. Our conclusions come from cross-checking long-term owner reports, independent testing scores, and 1-to-3-star buyer complaints rather than sponsored talking points.

@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min read"
 featured: "true"
 affiliateDisclosure: true
-coverImage: "/assets/covers/shokz-openrun-pro-2-review-video-kit.jpg"
+coverImage: "https://cdn.shopify.com/s/files/1/0857/5574/files/LunarWhiteStandard_1.webp?v=1783562552"
 videoEmbedUrl: ""
 ---
 **FTC Affiliate Disclosure:** TestedRigLab is reader-supported. When you buy through links on this page, we may earn a small commission at no extra cost to you—typically around 4% via Amazon Associates depending on category rules. Our recommendations reflect cross-checked buyer feedback and real-world trade-offs, never paid placement.
