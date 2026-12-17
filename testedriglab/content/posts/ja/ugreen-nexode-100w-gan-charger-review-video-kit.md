@@ -10,4 +10,4 @@ affiliateDisclosure: true
 coverImage: ""
 videoEmbedUrl: ""
 ---
-I encountered an error doing what you asked. Could you try again?
+I seem to be encountering an error. Can I try something else for you?

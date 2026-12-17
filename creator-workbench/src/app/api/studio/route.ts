@@ -312,10 +312,10 @@ export async function POST(req: NextRequest) {
         : `Top ${totalItemCount} Picks (${allNames.slice(0, 4).map((n) => n.split(" ")[0]).join(" vs ")})`);
 
     const aiRes = await generateWithAi(prompt, `一键生成评测图文+视频: ${defaultTitle.slice(0, 28)}`);
-    if (!aiRes.ok || !aiRes.text) {
+    if (!aiRes.ok || !aiRes.text || /Network error:|Failed to perform, curl:/i.test(aiRes.text)) {
       return NextResponse.json({
         ok: false,
-        error: aiRes.error || "生成失败，请稍后重试",
+        error: aiRes.error || "生成时网络波动，请稍后重试",
       });
     }
 

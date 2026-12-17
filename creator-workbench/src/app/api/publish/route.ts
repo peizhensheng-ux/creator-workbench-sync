@@ -287,8 +287,11 @@ export async function POST(req: NextRequest) {
           "",
           markdown.slice(0, 12000),
         ].join("\n");
-        const tRes = await generateWithAi(tPrompt, `同步翻译(${loc.code}): ${title.slice(0, 20)}`);
-        if (!tRes.ok || !tRes.text) return;
+        let tRes = await generateWithAi(tPrompt, `同步翻译(${loc.code}): ${title.slice(0, 20)}`);
+        if (!tRes.ok || !tRes.text || /Network error:|Failed to perform, curl:/i.test(tRes.text)) {
+          tRes = await generateWithAi(tPrompt, `重试翻译(${loc.code}): ${title.slice(0, 20)}`);
+        }
+        if (!tRes.ok || !tRes.text || /Network error:|Failed to perform, curl:/i.test(tRes.text)) return;
         const m = tRes.text.match(/===TITLE===([\s\S]*?)===BODY===([\s\S]*)/);
         const locTitle = m ? m[1].trim() : title;
         const locBodyRaw = (m ? m[2].trim() : tRes.text.trim()).replace(/yourtag-20/g, "testedriglab-20");
