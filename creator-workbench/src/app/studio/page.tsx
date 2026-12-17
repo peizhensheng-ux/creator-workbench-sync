@@ -14,8 +14,22 @@ import {
   Send,
   ExternalLink,
   Globe,
+  Archive,
+  Search,
+  X,
 } from "lucide-react";
 import type { AffiliateProduct, KnowledgeItem } from "@/lib/types";
+
+interface HistoryArticle {
+  id: string;
+  source: "published" | "archived";
+  filename: string;
+  slug: string;
+  title: string;
+  category: string;
+  updatedAt: string;
+  content: string;
+}
 
 interface StudioRecord {
   id: number;
@@ -73,6 +87,11 @@ export default function StudioPage() {
   const [prodDateFilter, setProdDateFilter] = useState<string>("all");
   const [kbItems, setKbItems] = useState<KnowledgeItem[]>([]);
   const [studios, setStudios] = useState<StudioRecord[]>([]);
+  const [historyArticles, setHistoryArticles] = useState<HistoryArticle[]>([]);
+  const [viewMode, setViewMode] = useState<"workspace" | "history">("workspace");
+  const [historyFilter, setHistoryFilter] = useState<"all" | "studios" | "published" | "archived">("all");
+  const [historySearch, setHistorySearch] = useState("");
+  const [previewHistory, setPreviewHistory] = useState<HistoryArticle | null>(null);
   const [active, setActive] = useState<StudioRecord | null>(null);
 
   // Generator controls
@@ -115,6 +134,7 @@ export default function StudioPage() {
     setAvailableDates(aJson.dates || []);
     setKbItems(kbs);
     setStudios(list);
+    setHistoryArticles(sJson.historyArticles || []);
 
     const params = new URLSearchParams(window.location.search);
     const paramProdId = Number(params.get("productId") || 0);
@@ -135,22 +155,6 @@ export default function StudioPage() {
     }
     if (paramMode === "single") {
       setReviewMode("single");
-    }
-    if (selectedKbIds.length === 0 && kbs.length > 0) {
-      const templateIds = kbs
-        .filter((k) => k.title.includes("终极融合") || k.title.includes("视频爆款模板") || k.title.includes("Top 1%"))
-        .map((k) => k.id);
-      if (templateIds.length > 0) {
-        setSelectedKbIds(templateIds);
-      } else {
-        const fallback = kbs.filter((k) => k.title.includes("爆款模板")).map((k) => k.id);
-        if (fallback.length > 0) setSelectedKbIds(fallback);
-      }
-    }
-    if (!active && list.length > 0) {
-      setActive(list[0]);
-      const matchingProds = prods.filter((p) => list[0].product_ids?.includes(String(p.id)));
-      setSiteCategory(inferSiteCategory(matchingProds, list[0].title || list[0].occasion || ""));
     }
   }
 
@@ -322,6 +326,267 @@ export default function StudioPage() {
         )}
       </div>
 
+      {/* Top View Switcher: Active Workspace vs Dedicated Historical Reviews Space */}
+      <div className="flex flex-wrap items-center gap-2 border-b border-gray-200 pb-3">
+        <button
+          onClick={() => setViewMode("workspace")}
+          className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer transition ${
+            viewMode === "workspace"
+              ? "bg-indigo-600 text-white shadow-sm"
+              : "bg-white border border-gray-200 text-gray-700 hover:bg-gray-50"
+          }`}
+        >
+          <Sparkles className="w-3.5 h-3.5" />
+          评测生成工作区
+        </button>
+        <button
+          onClick={() => setViewMode("history")}
+          className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer transition ${
+            viewMode === "history"
+              ? "bg-teal-700 text-white shadow-sm"
+              : "bg-white border border-gray-200 text-gray-700 hover:bg-gray-50"
+          }`}
+        >
+          <Archive className="w-3.5 h-3.5" />
+          历史测评文章库（{studios.length + historyArticles.length} 篇）
+        </button>
+      </div>
+
+      {viewMode === "history" ? (
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">
+          {/* Left: Filter + Historical Articles List (5 cols) */}
+          <div className="xl:col-span-5 bg-white rounded-2xl border border-gray-200 p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="text-sm font-semibold text-gray-900 flex items-center gap-1.5">
+                <Archive className="w-4 h-4 text-teal-700" />
+                历史测评文章专属空间
+              </div>
+              <span className="text-[11px] text-gray-400">
+                共 {studios.length} 份套装 + {historyArticles.length} 篇独立站文章
+              </span>
+            </div>
+
+            <div className="relative">
+              <Search className="w-3.5 h-3.5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                value={historySearch}
+                onChange={(e) => setHistorySearch(e.target.value)}
+                placeholder="搜索历史测评标题、栏目或文件名..."
+                className="w-full pl-8 pr-3 py-2 rounded-xl border border-gray-200 text-xs focus:outline-none focus:border-teal-600"
+              />
+            </div>
+
+            <div className="flex flex-wrap gap-1.5">
+              {[
+                { key: "all", label: `全部 (${studios.length + historyArticles.length})` },
+                { key: "studios", label: `工作台生成套装 (${studios.length})` },
+                {
+                  key: "published",
+                  label: `独立站已发布 (${historyArticles.filter((a) => a.source === "published").length})`,
+                },
+                {
+                  key: "archived",
+                  label: `已归档旧文 (${historyArticles.filter((a) => a.source === "archived").length})`,
+                },
+              ].map((tab) => (
+                <button
+                  key={tab.key}
+                  onClick={() =>
+                    setHistoryFilter(tab.key as "all" | "studios" | "published" | "archived")
+                  }
+                  className={`px-2.5 py-1 rounded-lg text-[11px] font-medium cursor-pointer ${
+                    historyFilter === tab.key
+                      ? "bg-teal-700 text-white"
+                      : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="space-y-2 max-h-[600px] overflow-y-auto pr-1">
+              {(historyFilter === "all" || historyFilter === "studios") &&
+                studios
+                  .filter((s) =>
+                    !historySearch.trim()
+                      ? true
+                      : s.title.toLowerCase().includes(historySearch.toLowerCase())
+                  )
+                  .map((s) => (
+                    <div
+                      key={`studio-${s.id}`}
+                      onClick={() => {
+                        setPreviewHistory(null);
+                        setActive(s);
+                        setViewMode("workspace");
+                        const matchingProds = products.filter((p) =>
+                          s.product_ids?.includes(String(p.id))
+                        );
+                        setSiteCategory(
+                          inferSiteCategory(matchingProds, s.title || s.occasion || "")
+                        );
+                      }}
+                      className="p-3 rounded-xl border border-gray-100 hover:border-indigo-300 hover:bg-indigo-50/30 cursor-pointer flex items-center justify-between gap-2"
+                    >
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1.5 mb-0.5">
+                          <span className="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 text-[10px] font-medium">
+                            生成套装 · {s.mode === "single" ? "单品" : "对比"}
+                          </span>
+                          <span className="text-[10px] text-gray-400">{s.created_at}</span>
+                        </div>
+                        <div className="text-xs font-semibold text-gray-900 truncate">
+                          {s.title}
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-1 shrink-0">
+                        <span className="text-[11px] text-indigo-600 font-medium px-2 py-1 rounded bg-indigo-50">
+                          打开编辑
+                        </span>
+                        <button
+                          onClick={async (e) => {
+                            e.stopPropagation();
+                            await fetch("/api/studio", {
+                              method: "POST",
+                              headers: { "Content-Type": "application/json" },
+                              body: JSON.stringify({ action: "delete", id: s.id }),
+                            });
+                            if (active?.id === s.id) setActive(null);
+                            notify("已删除该历史套装");
+                            await loadAll();
+                          }}
+                          className="text-gray-300 hover:text-red-500 p-1 cursor-pointer"
+                          title="删除"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+
+              {(historyFilter === "all" ||
+                historyFilter === "published" ||
+                historyFilter === "archived") &&
+                historyArticles
+                  .filter((a) =>
+                    historyFilter === "all" ? true : a.source === historyFilter
+                  )
+                  .filter((a) =>
+                    !historySearch.trim()
+                      ? true
+                      : `${a.title} ${a.category} ${a.filename}`
+                          .toLowerCase()
+                          .includes(historySearch.toLowerCase())
+                  )
+                  .map((a) => (
+                    <div
+                      key={a.id}
+                      onClick={() => setPreviewHistory(a)}
+                      className={`p-3 rounded-xl border cursor-pointer flex items-center justify-between gap-2 ${
+                        previewHistory?.id === a.id
+                          ? "border-teal-600 bg-teal-50/40"
+                          : "border-gray-100 hover:bg-gray-50"
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1.5 mb-0.5">
+                          <span
+                            className={`px-1.5 py-0.5 rounded text-[10px] font-medium ${
+                              a.source === "published"
+                                ? "bg-emerald-50 text-emerald-700"
+                                : "bg-amber-50 text-amber-700"
+                            }`}
+                          >
+                            {a.source === "published" ? "独立站已发布" : "已归档旧文"}
+                          </span>
+                          <span className="text-[10px] text-gray-400">
+                            {a.category} · {a.updatedAt}
+                          </span>
+                        </div>
+                        <div className="text-xs font-semibold text-gray-900 truncate">
+                          {a.title}
+                        </div>
+                        <div className="text-[10px] text-gray-400 truncate">{a.filename}</div>
+                      </div>
+                      <button
+                        onClick={async (e) => {
+                          e.stopPropagation();
+                          if (!confirm(`确定删除历史文章「${a.title}」(${a.filename}) 吗？`)) {
+                            return;
+                          }
+                          await fetch("/api/studio", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({
+                              action: "delete_history",
+                              source: a.source,
+                              filename: a.filename,
+                            }),
+                          });
+                          if (previewHistory?.id === a.id) setPreviewHistory(null);
+                          notify("已删除历史文章");
+                          await loadAll();
+                        }}
+                        className="text-gray-300 hover:text-red-500 p-1 cursor-pointer shrink-0"
+                        title="删除文件"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                  ))}
+            </div>
+          </div>
+
+          {/* Right: Historical Article Reader (7 cols) */}
+          <div className="xl:col-span-7">
+            {!previewHistory ? (
+              <div className="bg-white rounded-2xl border border-gray-200 p-16 text-center space-y-2">
+                <div className="text-base font-semibold text-gray-700">
+                  在左侧点击任意历史测评文章即可预览全文
+                </div>
+                <p className="text-xs text-gray-400">
+                  「工作台生成套装」可直接打开到工作区继续编辑和同步；「独立站已发布 / 已归档旧文」可在此预览、复制或清理。
+                </p>
+              </div>
+            ) : (
+              <div className="bg-white rounded-2xl border border-gray-200 p-5 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-gray-100">
+                  <div className="min-w-0">
+                    <div className="text-sm font-bold text-gray-900">{previewHistory.title}</div>
+                    <div className="text-[11px] text-gray-400">
+                      {previewHistory.filename} · {previewHistory.category} · {previewHistory.updatedAt}
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <button
+                      onClick={() => {
+                        navigator.clipboard.writeText(previewHistory.content);
+                        notify("已复制历史测评全文");
+                      }}
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gray-100 text-xs text-gray-700 font-medium cursor-pointer hover:bg-gray-200"
+                    >
+                      <Copy className="w-3.5 h-3.5" /> 复制全文
+                    </button>
+                    <button
+                      onClick={() => setPreviewHistory(null)}
+                      className="p-1.5 rounded-lg text-gray-400 hover:text-gray-600 hover:bg-gray-100 cursor-pointer"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+                </div>
+                <textarea
+                  readOnly
+                  rows={26}
+                  value={previewHistory.content}
+                  className="w-full p-3 rounded-xl border border-gray-100 bg-gray-50/70 text-xs font-mono leading-relaxed text-gray-800"
+                />
+              </div>
+            )}
+          </div>
+        </div>
+      ) : (
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">
         {/* Left: Generator Config + History (3 cols) */}
         <div className="xl:col-span-3 space-y-4">
@@ -489,44 +754,12 @@ export default function StudioPage() {
                     onChange={(e) => setVideoFormat(e.target.value as "both" | "long" | "short")}
                     className="w-full px-2 py-1.5 rounded-lg border border-gray-200 text-xs"
                   >
-                    <option value="both">长视频+短视频</option>
-                    <option value="long">YouTube 长测</option>
-                    <option value="short">60s 短视频</option>
+                    <option value="both">短视频 + 长视频（全套）</option>
+                    <option value="long">仅 YouTube 长测</option>
+                    <option value="short">仅 60s 短视频</option>
                   </select>
                 </div>
               </div>
-
-              {kbItems.length > 0 && (
-                <div>
-                  <label className="block text-[11px] font-medium text-gray-600 mb-1">
-                    3. 挂载知识库爆款模板（已选 {selectedKbIds.length}）
-                  </label>
-                  <div className="flex flex-wrap gap-1 max-h-24 overflow-y-auto">
-                    {kbItems.map((k) => {
-                      const checked = selectedKbIds.includes(k.id);
-                      return (
-                        <button
-                          key={k.id}
-                          onClick={() =>
-                            setSelectedKbIds(
-                              checked
-                                ? selectedKbIds.filter((x) => x !== k.id)
-                                : [...selectedKbIds, k.id]
-                            )
-                          }
-                          className={`px-2 py-0.5 rounded text-[11px] border cursor-pointer ${
-                            checked
-                              ? "bg-indigo-600 text-white border-indigo-600"
-                              : "bg-white text-gray-600 border-gray-200"
-                          }`}
-                        >
-                          {k.title.slice(0, 16)}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
 
               <button
                 disabled={busy}
@@ -534,59 +767,29 @@ export default function StudioPage() {
                 className="w-full mt-2 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 disabled:opacity-50 cursor-pointer shadow-sm"
               >
                 <Sparkles className="w-4 h-4" />
-                {busy ? "正在同步生成文字 + 视频..." : "⚡ 一键生成文字评测 + 视频脚本 ($0.001)"}
+                {busy
+                  ? "正在同步生成深度评测 + 长短视频..."
+                  : "⚡ 一键生成深度测评 + 长短视频 ($0.001)"}
               </button>
             </div>
           </div>
 
-          {/* History list */}
-          <div className="bg-white rounded-2xl border border-gray-200 p-4 space-y-2">
-            <div className="text-xs font-semibold text-gray-800">
-              历史生成归档（{studios.length} 份）
+          {/* Quick link to dedicated History Space */}
+          <div className="bg-white rounded-2xl border border-gray-200 p-4 flex items-center justify-between gap-2">
+            <div>
+              <div className="text-xs font-semibold text-gray-800">
+                历史测评文章库
+              </div>
+              <div className="text-[11px] text-gray-400">
+                {studios.length} 份套装 · {historyArticles.length} 篇独立站文章
+              </div>
             </div>
-            {studios.length === 0 ? (
-              <div className="text-xs text-gray-400 py-4 text-center">
-                点击上方按钮生成你的第一份「图文 + 视频」评测套装
-              </div>
-            ) : (
-              <div className="space-y-1.5 max-h-64 overflow-y-auto pr-1">
-                {studios.map((s) => (
-                  <div
-                    key={s.id}
-                    onClick={() => setActive(s)}
-                    className={`p-2.5 rounded-xl border cursor-pointer flex items-center justify-between gap-2 ${
-                      active?.id === s.id
-                        ? "border-indigo-500 bg-indigo-50/40"
-                        : "border-gray-100 hover:bg-gray-50"
-                    }`}
-                  >
-                    <div className="min-w-0">
-                      <div className="text-xs font-medium text-gray-900 truncate">
-                        {s.title}
-                      </div>
-                      <div className="text-[10px] text-gray-400">
-                        {s.created_at} · {s.language}
-                      </div>
-                    </div>
-                    <button
-                      onClick={async (e) => {
-                        e.stopPropagation();
-                        await fetch("/api/studio", {
-                          method: "POST",
-                          headers: { "Content-Type": "application/json" },
-                          body: JSON.stringify({ action: "delete", id: s.id }),
-                        });
-                        if (active?.id === s.id) setActive(null);
-                        await loadAll();
-                      }}
-                      className="text-gray-300 hover:text-red-500 p-1 cursor-pointer"
-                    >
-                      <Trash2 className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                ))}
-              </div>
-            )}
+            <button
+              onClick={() => setViewMode("history")}
+              className="px-3 py-1.5 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-xs font-medium hover:bg-teal-100 cursor-pointer"
+            >
+              进入查看 →
+            </button>
           </div>
         </div>
 
@@ -663,6 +866,13 @@ export default function StudioPage() {
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 text-white text-xs font-medium hover:bg-teal-800 cursor-pointer"
                   >
                     <Save className="w-3.5 h-3.5" /> 保存
+                  </button>
+                  <button
+                    onClick={() => setActive(null)}
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-gray-100 text-gray-600 text-xs font-medium hover:bg-gray-200 cursor-pointer"
+                    title="清空当前右侧预览"
+                  >
+                    <X className="w-3.5 h-3.5" /> 收起
                   </button>
                 </div>
               </div>
@@ -784,6 +994,7 @@ export default function StudioPage() {
           )}
         </div>
       </div>
+      )}
     </div>
   );
 }

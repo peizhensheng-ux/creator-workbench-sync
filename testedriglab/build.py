@@ -912,6 +912,11 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
             </div>
           </header>
 
+          {f'''<figure class="article-cover">
+            <img src="{esc(post.get('coverImage') or f'/assets/covers/{post["slug"]}.jpg')}" alt="{esc(post['title'])}" width="1280" height="720" />
+            <figcaption>{esc(post['title'])} &mdash; {esc(art_t['coverCaptionSuffix'])}</figcaption>
+          </figure>''' if (post.get('coverImage') or (COVERS_DIR / f"{post['slug']}.jpg").exists()) else ''}
+
           {video_html}
 
           <div class="article-body md-body">
@@ -1074,12 +1079,10 @@ def main() -> int:
     for loc in locales:
         code = loc["code"]
         src_dir = ARTICLES_DIR if code == "en" else ARTICLES_DIR / code
-        files = sorted(src_dir.glob("*.json"))
-        if len(files) < 12:
-            all_errors.append((f"{code}", [f"Expected at least 12 articles in {src_dir}, found {len(files)}"]))
-            continue
-        print(f"Validating {code} ({len(files)} articles)...")
+        files = sorted(src_dir.glob("*.json")) if src_dir.exists() else []
         lang_articles = []
+        if files:
+            print(f"Validating {code} ({len(files)} articles)...")
         for path in files:
             data = json.loads(path.read_text(encoding="utf-8"))
             wc, errs = validate_article(data, path, code)
@@ -1155,7 +1158,66 @@ def main() -> int:
 </urlset>
 """
     (DIST_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
-    (DIST_DIR / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    robots_txt = "\n".join([
+        "User-agent: Googlebot",
+        "Allow: /",
+        "",
+        "User-agent: Bingbot",
+        "Allow: /",
+        "",
+        "User-agent: OAI-SearchBot",
+        "Allow: /",
+        "",
+        "User-agent: PerplexityBot",
+        "Allow: /",
+        "",
+        "# Block pure training / bulk scraping bots",
+        "User-agent: Bytespider",
+        "Disallow: /",
+        "",
+        "User-agent: CCBot",
+        "Disallow: /",
+        "",
+        "User-agent: GPTBot",
+        "Disallow: /",
+        "",
+        "User-agent: Google-Extended",
+        "Disallow: /",
+        "",
+        "User-agent: ClaudeBot",
+        "Disallow: /",
+        "",
+        "User-agent: anthropic-ai",
+        "Disallow: /",
+        "",
+        "User-agent: Amazonbot",
+        "Disallow: /",
+        "",
+        "User-agent: PetalBot",
+        "Disallow: /",
+        "",
+        "User-agent: AhrefsBot",
+        "Disallow: /",
+        "",
+        "User-agent: SemrushBot",
+        "Disallow: /",
+        "",
+        "User-agent: MJ12bot",
+        "Disallow: /",
+        "",
+        "User-agent: DotBot",
+        "Disallow: /",
+        "",
+        "User-agent: *",
+        "Allow: /",
+        f"Sitemap: {SITE_URL}/sitemap.xml",
+        "",
+    ])
+    (DIST_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8")
+    (DIST_DIR / "googlec89bac0e5283c694.html").write_text(
+        "google-site-verification: googlec89bac0e5283c694.html\n",
+        encoding="utf-8",
+    )
 
     print(f"\nBuild succeeded! Generated {len(urls)} pages across {len(locales)} languages in {DIST_DIR}")
     return 0

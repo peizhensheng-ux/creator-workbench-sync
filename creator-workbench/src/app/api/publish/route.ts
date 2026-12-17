@@ -101,6 +101,55 @@ function extractMetaDescription(md: string, fallback: string): string {
   return m?.[1]?.trim() || fallback;
 }
 
+function ensureCoverImage(
+  siteRoot: string,
+  slug: string,
+  category: string,
+  customCover?: string
+): string {
+  if (customCover && customCover.trim()) return customCover.trim();
+  const coversDir = path.join(siteRoot, "assets", "covers");
+  const targetFile = path.join(coversDir, `${slug}.jpg`);
+  const publicUrl = `/assets/covers/${slug}.jpg`;
+  if (fs.existsSync(targetFile)) return publicUrl;
+
+  const fallbackByCategory: Record<string, string> = {
+    "studio-audio-mics": "sony-wh-1000xm5-review-video-kit.jpg",
+    "keyboards-mice": "logitech-mx-master-3s-review-video-kit.jpg",
+    "monitors-displays": "best-27-inch-1440p-gaming-monitors.jpg",
+    "pc-components-cooling": "best-nvme-ssds-for-creators.jpg",
+    "holiday-gifts": "dji-osmo-pocket-3-review-video-kit.jpg",
+    "ai-tools": "best-75-percent-mechanical-keyboards.jpg",
+  };
+
+  fs.mkdirSync(coversDir, { recursive: true });
+  const candidate = path.join(
+    coversDir,
+    fallbackByCategory[category] || "best-75-percent-mechanical-keyboards.jpg"
+  );
+  if (fs.existsSync(candidate)) {
+    fs.copyFileSync(candidate, targetFile);
+    return publicUrl;
+  }
+  return "";
+}
+
+function injectInlineImage(md: string, title: string, coverUrl: string): string {
+  if (!coverUrl || /!\[[^\]]*\]\([^)]+\)/.test(md)) return md;
+  const lines = md.split("\n");
+  let h2Count = 0;
+  for (let i = 0; i < lines.length; i++) {
+    if (/^##\s+/.test(lines[i])) {
+      h2Count += 1;
+      if (h2Count === 2) {
+        lines.splice(i, 0, `![${title}](${coverUrl})`, "");
+        return lines.join("\n");
+      }
+    }
+  }
+  return `${md.trimEnd()}\n\n![${title}](${coverUrl})\n`;
+}
+
 function makeSlug(title: string): string {
   return (
     title
@@ -196,6 +245,14 @@ export async function POST(req: NextRequest) {
         ? requestedCat
         : inferSiteCategory(title, markdown);
       const enDesc = extractMetaDescription(markdown, title);
+      const siteRootForAssets = path.resolve(settings.local_posts_dir, "..", "..");
+      const coverImageUrl = ensureCoverImage(
+        siteRootForAssets,
+        slug,
+        targetCategory,
+        typeof body.coverImage === "string" ? body.coverImage : ""
+      );
+      const enBodyWithImage = injectInlineImage(markdown, title, coverImageUrl);
       const frontmatter = [
         "---",
         `title: ${JSON.stringify(title)}`,
@@ -206,11 +263,12 @@ export async function POST(req: NextRequest) {
         `readTime: "6 min read"`,
         `featured: "true"`,
         `affiliateDisclosure: true`,
+        `coverImage: ${JSON.stringify(coverImageUrl)}`,
         `videoEmbedUrl: ""`,
         "---",
         "",
       ].join("\n");
-      fs.writeFileSync(filePath, frontmatter + markdown + "\n", "utf8");
+      fs.writeFileSync(filePath, frontmatter + enBodyWithImage + "\n", "utf8");
 
       // Auto-translate into zh / fr / es / ja in parallel so all 5 languages switch 100% cleanly!
       let translatedCount = 0;
@@ -228,7 +286,8 @@ export async function POST(req: NextRequest) {
         if (!tRes.ok || !tRes.text) return;
         const m = tRes.text.match(/===TITLE===([\s\S]*?)===BODY===([\s\S]*)/);
         const locTitle = m ? m[1].trim() : title;
-        const locBody = (m ? m[2].trim() : tRes.text.trim()).replace(/yourtag-20/g, "testedriglab-20");
+        const locBodyRaw = (m ? m[2].trim() : tRes.text.trim()).replace(/yourtag-20/g, "testedriglab-20");
+        const locBody = injectInlineImage(locBodyRaw, locTitle, coverImageUrl);
         const locDesc = extractMetaDescription(locBody, locTitle);
         const locDir = path.join(settings.local_posts_dir, loc.code);
         fs.mkdirSync(locDir, { recursive: true });
@@ -242,6 +301,7 @@ export async function POST(req: NextRequest) {
           `readTime: "6 min"`,
           `featured: "true"`,
           `affiliateDisclosure: true`,
+          `coverImage: ${JSON.stringify(coverImageUrl)}`,
           `videoEmbedUrl: ""`,
           "---",
           "",

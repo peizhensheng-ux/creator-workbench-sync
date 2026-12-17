@@ -26,6 +26,7 @@ const PLATFORM_LABELS: Record<Platform, string> = {
   instagram: "Instagram",
   threads: "Threads",
   pinterest: "Pinterest",
+  google_trends: "Google Trends (免费)",
 };
 
 const COMMENT_CAT_LABELS: Record<string, { label: string; color: string }> = {
@@ -263,6 +264,26 @@ export default function TrendsPage() {
     await loadAll();
   }
 
+  async function handleSyncGoogleTrends() {
+    setBusy("gt");
+    try {
+      const res = await fetch("/api/trends", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "sync_google_trends", geo: "US" }),
+      });
+      const json = await res.json();
+      if (json.ok) {
+        notify(`已免费抓取 Google Trends (${json.geo}) ${json.inserted} 条飙升热词！`);
+        await loadAll();
+      } else {
+        notify(json.error || "Google Trends 抓取失败");
+      }
+    } finally {
+      setBusy(null);
+    }
+  }
+
   async function handleFetchDetail(t: TrendItem) {
     setBusy("detail");
     try {
@@ -335,6 +356,14 @@ export default function TrendsPage() {
           >
             <RefreshCw className={`w-4 h-4 ${busy === "sync" ? "animate-spin" : ""}`} />
             {busy === "sync" ? "并行抓取中..." : "立即同步"}
+          </button>
+          <button
+            disabled={busy !== null}
+            onClick={handleSyncGoogleTrends}
+            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-amber-600 text-white text-sm font-medium hover:bg-amber-700 disabled:opacity-50 cursor-pointer"
+          >
+            <Flame className="w-4 h-4" />
+            {busy === "gt" ? "抓取中..." : "Google Trends 热榜 (免费)"}
           </button>
           <button
             disabled={busy !== null}

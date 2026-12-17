@@ -13,6 +13,8 @@ function resolveMonidBin(): string {
   if (process.platform === "win32") {
     const siblingCmd = path.join(path.dirname(process.execPath), "monid.cmd");
     if (fs.existsSync(siblingCmd)) return siblingCmd;
+    const appDataCmd = path.join(process.env.APPDATA || "", "npm", "monid.cmd");
+    if (fs.existsSync(appDataCmd)) return appDataCmd;
     return "monid.cmd";
   }
   const siblingBin = path.join(path.dirname(process.execPath), "monid");
@@ -24,12 +26,32 @@ function resolveMonidBin(): string {
   return "monid";
 }
 
+function resolveMonidJs(): string | null {
+  if (process.platform !== "win32") return null;
+  const candidates = [
+    path.join(process.env.APPDATA || "", "npm", "node_modules", "@monid-ai", "cli", "dist", "index.js"),
+    path.join(path.dirname(process.execPath), "node_modules", "@monid-ai", "cli", "dist", "index.js"),
+  ];
+  for (const c of candidates) {
+    if (fs.existsSync(c)) return c;
+  }
+  return null;
+}
+
+const MONID_JS = resolveMonidJs();
 const MONID_BIN = resolveMonidBin();
 
 function execMonid(
   args: string[],
   options: { timeout: number; maxBuffer?: number }
 ) {
+  if (MONID_JS) {
+    return execFileAsync(process.execPath, [MONID_JS, ...args], {
+      ...options,
+      shell: false,
+      env: { ...process.env, NO_COLOR: "1" },
+    });
+  }
   return execFileAsync(MONID_BIN, args, {
     ...options,
     shell: process.platform === "win32",

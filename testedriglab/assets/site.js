@@ -43,4 +43,18 @@
       }
     });
   }
+
+  // Append source attribution when copying > 100 chars of article text
+  document.addEventListener('copy', (e) => {
+    const sel = window.getSelection();
+    if (!sel) return;
+    const text = sel.toString();
+    if (text.length > 100 && e.clipboardData) {
+      e.preventDefault();
+      e.clipboardData.setData(
+        'text/plain',
+        `${text}\n\nSource: TestedRigLab (${window.location.href})`
+      );
+    }
+  });
 })();

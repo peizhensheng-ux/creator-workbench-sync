@@ -11,7 +11,8 @@ export type Platform =
   | "youtube"
   | "x"
   | "reddit"
-  | "pinterest";
+  | "pinterest"
+  | "google_trends";
 
 export type WatchlistType = "keyword" | "account" | "subreddit";
 export type TrackType = "taoism_cn" | "taoist_meditation_en" | "affiliate_ai" | "affiliate_tech";

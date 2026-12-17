@@ -1,15 +1,136 @@
 import { NextRequest, NextResponse } from "next/server";
+import fs from "fs";
+import path from "path";
 import { getDb } from "@/lib/db";
 import { generateWithAi } from "@/lib/monid";
 import { runLiveComparisonResearch } from "@/lib/research";
 import type { AffiliateProduct, KnowledgeItem } from "@/lib/types";
+
+interface HistoryArticle {
+  id: string;
+  source: "published" | "archived";
+  filename: string;
+  slug: string;
+  title: string;
+  category: string;
+  updatedAt: string;
+  content: string;
+}
+
+function getPostsDirs(db: ReturnType<typeof getDb>) {
+  const row = db
+    .prepare("SELECT value FROM settings WHERE key = 'local_posts_dir'")
+    .get() as { value: string } | undefined;
+  const postsDir =
+    row?.value ||
+    path.resolve(process.cwd(), "..", "testedriglab", "content", "posts");
+  const archivedDir = path.resolve(postsDir, "..", "_archived_articles");
+  return { postsDir, archivedDir };
+}
+
+function parseFrontmatter(raw: string): {
+  title?: string;
+  category?: string;
+  updatedAt?: string;
+  body: string;
+} {
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+  if (!match) return { body: raw };
+  const fm = match[1];
+  const body = match[2];
+  const getField = (name: string) => {
+    const m = fm.match(new RegExp(`^${name}:\\s*(.+)$`, "m"));
+    if (!m) return undefined;
+    return m[1].trim().replace(/^["']|["']$/g, "");
+  };
+  return {
+    title: getField("title"),
+    category: getField("category"),
+    updatedAt: getField("updatedAt") || getField("date"),
+    body,
+  };
+}
+
+function readHistoryArticles(db: ReturnType<typeof getDb>): HistoryArticle[] {
+  const { postsDir, archivedDir } = getPostsDirs(db);
+  const items: HistoryArticle[] = [];
+
+  if (fs.existsSync(postsDir)) {
+    for (const file of fs.readdirSync(postsDir)) {
+      if (!file.endsWith(".md")) continue;
+      const fullPath = path.join(postsDir, file);
+      const raw = fs.readFileSync(fullPath, "utf-8");
+      const stat = fs.statSync(fullPath);
+      const parsed = parseFrontmatter(raw);
+      const slug = file.replace(/\.md$/i, "");
+      items.push({
+        id: `published:${file}`,
+        source: "published",
+        filename: file,
+        slug,
+        title: parsed.title || slug,
+        category: parsed.category || "guides",
+        updatedAt: parsed.updatedAt || stat.mtime.toISOString().slice(0, 10),
+        content: raw,
+      });
+    }
+  }
+
+  if (fs.existsSync(archivedDir)) {
+    for (const file of fs.readdirSync(archivedDir)) {
+      if (!file.endsWith(".json")) continue;
+      const fullPath = path.join(archivedDir, file);
+      const raw = fs.readFileSync(fullPath, "utf-8");
+      const stat = fs.statSync(fullPath);
+      const slug = file.replace(/\.json$/i, "");
+      try {
+        const data = JSON.parse(raw);
+        const sectionsText = Array.isArray(data.sections)
+          ? data.sections
+              .map(
+                (s: { heading?: string; body?: string }) =>
+                  `## ${s.heading || ""}\n\n${s.body || ""}`
+              )
+              .join("\n\n")
+          : "";
+        const mdContent = `# ${data.title || slug}\n\n${data.summary ? `> ${data.summary}\n\n` : ""}${sectionsText}`;
+        items.push({
+          id: `archived:${file}`,
+          source: "archived",
+          filename: file,
+          slug: data.slug || slug,
+          title: data.title || slug,
+          category: data.category || "archived",
+          updatedAt:
+            data.updatedAt || data.publishedAt || stat.mtime.toISOString().slice(0, 10),
+          content: mdContent,
+        });
+      } catch {
+        items.push({
+          id: `archived:${file}`,
+          source: "archived",
+          filename: file,
+          slug,
+          title: slug,
+          category: "archived",
+          updatedAt: stat.mtime.toISOString().slice(0, 10),
+          content: raw,
+        });
+      }
+    }
+  }
+
+  items.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  return items;
+}
 
 export async function GET() {
   const db = getDb();
   const studios = db
     .prepare("SELECT * FROM review_studios ORDER BY updated_at DESC, id DESC LIMIT 30")
     .all();
-  return NextResponse.json({ studios });
+  const historyArticles = readHistoryArticles(db);
+  return NextResponse.json({ studios, historyArticles });
 }
 
 export async function POST(req: NextRequest) {
@@ -18,6 +139,17 @@ export async function POST(req: NextRequest) {
 
   if (body.action === "delete" && body.id) {
     db.prepare("DELETE FROM review_studios WHERE id = ?").run(Number(body.id));
+    return NextResponse.json({ ok: true });
+  }
+
+  if (body.action === "delete_history" && body.filename && body.source) {
+    const safeName = path.basename(String(body.filename));
+    const { postsDir, archivedDir } = getPostsDirs(db);
+    const targetDir = body.source === "archived" ? archivedDir : postsDir;
+    const targetPath = path.join(targetDir, safeName);
+    if (fs.existsSync(targetPath)) {
+      fs.unlinkSync(targetPath);
+    }
     return NextResponse.json({ ok: true });
   }
 

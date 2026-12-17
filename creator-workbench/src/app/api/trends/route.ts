@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { classifyTrendTrack } from "@/lib/classify";
 import { getDb } from "@/lib/db";
+import { syncGoogleTrendsRss } from "@/lib/google-trends";
 import { generateWithAi, runMonidEndpoint } from "@/lib/monid";
 import { runWatchlistSync } from "@/lib/scheduler";
 import type { TrackType, TrendItem } from "@/lib/types";
@@ -73,6 +74,19 @@ export async function POST(req: NextRequest) {
       watchlistIds: Array.isArray(body.watchlistIds) ? body.watchlistIds : undefined,
     });
     return NextResponse.json({ ok: true, ...result });
+  }
+
+  if (body.action === "sync_google_trends") {
+    try {
+      const geo = String(body.geo || "US");
+      const result = await syncGoogleTrendsRss(geo);
+      return NextResponse.json({ ok: true, ...result });
+    } catch (err) {
+      return NextResponse.json(
+        { ok: false, error: err instanceof Error ? err.message : String(err) },
+        { status: 500 }
+      );
+    }
   }
 
   // Action 2: Top 5 YouTube videos -> 20 top comments each (sft free) -> classify into 提问/抱怨/求推荐/想要更多
