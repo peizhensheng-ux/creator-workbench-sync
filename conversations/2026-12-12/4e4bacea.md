@@ -2,8 +2,8 @@
 
 - **Conversation ID**: `4e4bacea-5530-4b80-b587-c6d522e19998`
 - **日期**: 2026-12-12
-- **最近更新**: 2026-12-17 22:27:56
-- **轮次**: 335 条消息
+- **最近更新**: 2026-12-17 22:30:35
+- **轮次**: 337 条消息
 
 ---
 
@@ -4180,5 +4180,35 @@ http://localhost:3100/studio 这个好像不是最新的
 ### 🧑 **User** (2026-12-17 22:27:56)
 
 第一个图是链接太长了全写出来，第二个图是ai工具能用应对的app图纸吗，或者别的什么图纸，
+
+---
+
+### 🤖 **Assistant** (2026-12-17 22:29:34)
+
+两个问题都**不仅修好了当前网页，还从工作台源头彻底根治了**，并且已经同步推上 GitHub（`d0a1638`）：
+
+### 1. 图 1 超长乱码链接 (`googleusercontent.com/lmdx_content/...`) 已全部清除
+- **原因**：联网调研接口偶尔会把 Google 内部临时跳转链接带进正文里。
+- **已修复**：
+  - 清除了现有 **47 篇**文章里的全部 `googleusercontent.com/lmdx_content/...` 乱码链接；
+  - 在工作台 [studio/route.ts](file:///Users/sean/.gemini/antigravity/scratch/creator-workbench/src/app/api/studio/route.ts#L329-L333) 和 [publish/route.ts](file:///Users/sean/.gemini/antigravity/scratch/creator-workbench/src/app/api/publish/route.ts#L167-L173) 加上源头自动过滤规则，以后再生成也不会出现。
+
+### 2. 图 2 的 AI 工具 & VPS 封面已告别“机械键盘”
+- **原因**：之前批量生成了 10 张机械键盘图的副本文件覆盖了软件卡片封面。
+- **已修复**：
+  - 删除了那 10 张假冒机械键盘封面副本；
+  - 升级了 [build.py](file:///Users/sean/.gemini/antigravity/scratch/testedriglab/build.py#L577-L586)：现在优先显示各软件从官网抓到的**真实产品/App 主图**（AppSumo、ElevenLabs、HeyGen、Notion、CapCut、NeuronWriter、Memoket 等），暂时没抓到官网图的 VPS 和 AI 工具也会自动匹配**双屏主机代码图 / 笔记本软件界面图**，绝不再用机械键盘。
+
+---
+
+现在你刷新本地预览站 👉 **http://127.0.0.1:3210/** 再看一眼图 1 和图 2 对应的位置，是不是干净又舒服了？
+
+确认满意的话跟我说一声，我直接把这 **265 个最新页面**一键部署上线到正式站 `https://testedriglab.com/`！
+
+---
+
+### 🧑 **User** (2026-12-17 22:30:35)
+
+这又咋了
 
 ---

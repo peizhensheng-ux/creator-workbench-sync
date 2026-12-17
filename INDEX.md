@@ -1,10 +1,10 @@
 # 对话同步索引（Office Windows ↔ GitHub ↔ Home Mac）
 
-最后同步时间：2026-12-17 22:29:30
+最后同步时间：2026-12-17 22:31:16
 
 | 日期 | 对话 ID | 首句摘要 | 消息数 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-12 | `4e4bacea` | Set up https://monid.ai/SKILL.md, and then use Mon | 335 | [4e4bacea.md](conversations/2026-12-12/4e4bacea.md) |
+| 2026-12-12 | `4e4bacea` | Set up https://monid.ai/SKILL.md, and then use Mon | 337 | [4e4bacea.md](conversations/2026-12-12/4e4bacea.md) |
 | 2026-12-17 | `0f9764d1` | 0f9764d1 | 1 | [0f9764d1.md](conversations/2026-12-17/0f9764d1.md) |
 | 2026-12-17 | `a64f7248` | a64f7248 | 1 | [a64f7248.md](conversations/2026-12-17/a64f7248.md) |
 | 2026-12-17 | `fbceff9b` | fbceff9b | 1 | [fbceff9b.md](conversations/2026-12-17/fbceff9b.md) |

@@ -312,6 +312,8 @@ def load_markdown_posts_for_lang(lang_code: str) -> list[dict]:
                     break
         updated = meta.get("updatedAt") or meta.get("date") or "2026-12-13"
         cover_img = meta.get("coverImage") or ""
+        if cover_img.startswith("/") and not (ROOT / cover_img.lstrip("/")).exists():
+            cover_img = ""
         if not cover_img and not (COVERS_DIR / f"{slug}.jpg").exists():
             m_first_img = re.search(r"!\[[^\]]*\]\((https?://[^)]+)\)", body)
             if m_first_img:
@@ -573,7 +575,7 @@ def render_card(loc: dict, article: dict) -> str:
     cat_name = loc["categories"][article["category"]]["name"]
     cover_src = (
         article.get("coverImage")
-        if article.get("isMarkdown") and article.get("coverImage")
+        if article.get("isMarkdown") and article.get("coverImage") and (not article["coverImage"].startswith("/") or (ROOT / article["coverImage"].lstrip("/")).exists())
         else (
             f"/assets/covers/{article['slug']}.jpg"
             if (COVERS_DIR / f"{article['slug']}.jpg").exists()
