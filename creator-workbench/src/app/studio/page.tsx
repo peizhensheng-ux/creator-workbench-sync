@@ -72,7 +72,7 @@ function inferSiteCategory(selectedProds: AffiliateProduct[], occasionText: stri
   if (/headphone|earbud|mic|microphone|audio|dac|amp|shokz|sony wh|speaker|耳机|麦克风|音箱/i.test(sample)) {
     return "studio-audio-mics";
   }
-  if (/monitor|display|ultrawide|oled|1440p|4k|显示器/i.test(sample)) {
+  if (/\b(monitor|display|ultrawide|oled|1440p|4k|rayneo|ar)\b|眼镜|显示器/i.test(sample)) {
     return "monitors-displays";
   }
   if (/charger|gan|power|ssd|nvme|cooler|psu|dock|3d printer|bambu|oura|insta360|camera|充电|电源|相机|打印机|戒指/i.test(sample)) {

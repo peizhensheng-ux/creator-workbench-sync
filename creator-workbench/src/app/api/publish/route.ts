@@ -85,7 +85,7 @@ function inferSiteCategory(title: string, body: string): string {
   if (/headphone|earbud|mic|microphone|audio|dac|amp|shokz|sony wh|speaker|podcast/i.test(sample)) {
     return "studio-audio-mics";
   }
-  if (/monitor|display|ultrawide|oled|1440p|4k/i.test(sample)) {
+  if (/\b(monitor|display|ultrawide|oled|1440p|4k|rayneo|ar)\b|眼镜|显示器/i.test(sample)) {
     return "monitors-displays";
   }
   if (/charger|gan|power|ssd|nvme|cooler|psu|dock|3d printer|bambu|oura|insta360|camera/i.test(sample)) {

@@ -311,6 +311,11 @@ def load_markdown_posts_for_lang(lang_code: str) -> list[dict]:
                     subtitle = plain[:125].rstrip() + ("..." if len(plain) > 125 else "")
                     break
         updated = meta.get("updatedAt") or meta.get("date") or "2026-12-13"
+        cover_img = meta.get("coverImage") or ""
+        if not cover_img and not (COVERS_DIR / f"{slug}.jpg").exists():
+            m_first_img = re.search(r"!\[[^\]]*\]\((https?://[^)]+)\)", body)
+            if m_first_img:
+                cover_img = m_first_img.group(1).strip()
         posts.append({
             "isMarkdown": True,
             "slug": slug,
@@ -321,7 +326,7 @@ def load_markdown_posts_for_lang(lang_code: str) -> list[dict]:
             "author": meta.get("author") or "TestedRigLab Editorial Desk",
             "updatedDate": updated,
             "readTime": meta.get("readTime") or "6 min read",
-            "coverImage": meta.get("coverImage") or "",
+            "coverImage": cover_img,
             "coverAlt": title,
             "videoEmbedUrl": meta.get("videoEmbedUrl") or "",
             "topPickName": meta.get("topPickName") or "",
