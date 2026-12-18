@@ -44,6 +44,32 @@
     });
   }
 
+  // Track outbound affiliate link clicks (GA4 + local diagnostics)
+  document.addEventListener('click', (e) => {
+    const link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    const rel = (link.getAttribute('rel') || '').toLowerCase();
+    const isAffiliate =
+      rel.includes('sponsored') ||
+      /amazon\.|amzn\.to|appsumo\.com|bandwagonhost\.com|bwh81\.net|sjv\.io|pxf\.io|impact\.com/i.test(href);
+    if (!isAffiliate) return;
+
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'affiliate_outbound_click', {
+        link_url: href,
+        link_text: (link.textContent || '').trim().slice(0, 80),
+        page_path: window.location.pathname,
+      });
+    }
+    try {
+      const key = 'trl_outbound_clicks';
+      const raw = localStorage.getItem(key);
+      const count = (raw ? parseInt(raw, 10) : 0) + 1;
+      localStorage.setItem(key, String(count));
+    } catch (_) {}
+  });
+
   // Append source attribution when copying > 100 chars of article text
   document.addEventListener('copy', (e) => {
     const sel = window.getSelection();

@@ -484,14 +484,21 @@ def render_layout(
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="{esc(canonical)}" />
   {" ".join(hreflang_links)}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/assets/style.css?v=20261213a" />
   <meta property="og:site_name" content="{SITE_NAME}" />
+  <meta property="og:type" content="{'article' if '/guides/' in rel_path else 'website'}" />
   <meta property="og:title" content="{esc(title)}" />
   <meta property="og:description" content="{esc(description)}" />
   <meta property="og:url" content="{esc(canonical)}" />
+  {'<meta property="og:image" content="' + SITE_URL + '/assets/covers/dji-osmo-pocket-3-review-video-kit.jpg" />' if 'og:image' not in extra_head else ''}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(title)}" />
+  <meta name="twitter:description" content="{esc(description)}" />
+  {'<meta name="twitter:image" content="' + SITE_URL + '/assets/covers/dji-osmo-pocket-3-review-video-kit.jpg" />' if 'twitter:image' not in extra_head else ''}
   {analytics_html}
   {extra_head}
 </head>
@@ -949,6 +956,50 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
     </main>
     """
 
+    cover_path = post.get("coverImage") or (
+        f"/assets/covers/{post['slug']}.jpg"
+        if (COVERS_DIR / f"{post['slug']}.jpg").exists()
+        else "/assets/covers/best-75-percent-mechanical-keyboards.jpg"
+    )
+    cover_abs = cover_path if cover_path.startswith("http") else f"{SITE_URL}{cover_path}"
+    slug_val = post["slug"]
+    cat_val = post["category"]
+    page_url = f"{SITE_URL}{loc_path(prefix, f'/guides/{slug_val}/')}"
+    cat_url = f"{SITE_URL}{loc_path(prefix, f'/category/{cat_val}/')}"
+    home_url = f"{SITE_URL}{loc_path(prefix, '/')}"
+    article_ld = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": post["title"],
+        "description": post["metaDescription"],
+        "image": [cover_abs],
+        "datePublished": post["updatedDate"],
+        "dateModified": post["updatedDate"],
+        "inLanguage": loc["htmlLang"],
+        "author": {"@type": "Organization", "name": post["author"]},
+        "publisher": {
+            "@type": "Organization",
+            "name": SITE_NAME,
+            "url": SITE_URL,
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": page_url},
+    }
+    breadcrumb_ld = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": art_t["home"], "item": home_url},
+            {"@type": "ListItem", "position": 2, "name": cat_name, "item": cat_url},
+            {"@type": "ListItem", "position": 3, "name": post["title"], "item": page_url},
+        ],
+    }
+    extra_head = (
+        f'<meta property="og:image" content="{esc(cover_abs)}" />\n  '
+        f'<meta name="twitter:image" content="{esc(cover_abs)}" />\n  '
+        f'<script type="application/ld+json">{json.dumps(article_ld, ensure_ascii=False)}</script>\n  '
+        f'<script type="application/ld+json">{json.dumps(breadcrumb_ld, ensure_ascii=False)}</script>'
+    )
+
     return render_layout(
         loc=loc,
         all_locales=all_locales,
@@ -957,6 +1008,7 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
         description=post["metaDescription"],
         body_html=body,
         active_nav=post["category"],
+        extra_head=extra_head,
     )
 
 
@@ -1015,6 +1067,19 @@ def render_homepage(loc: dict, all_locales: list[dict], articles: list[dict]) ->
       </section>
     </main>
     """
+    home_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": SITE_NAME,
+        "url": f"{SITE_URL}{loc_path(prefix, '/')}",
+        "inLanguage": loc["htmlLang"],
+        "description": hm["description"],
+        "publisher": {
+            "@type": "Organization",
+            "name": SITE_NAME,
+            "url": SITE_URL,
+        },
+    }
     return render_layout(
         loc=loc,
         all_locales=all_locales,
@@ -1023,6 +1088,7 @@ def render_homepage(loc: dict, all_locales: list[dict], articles: list[dict]) ->
         description=hm["description"],
         body_html=body,
         active_nav="home",
+        extra_head=f'<script type="application/ld+json">{json.dumps(home_ld, ensure_ascii=False)}</script>',
     )
 
 
