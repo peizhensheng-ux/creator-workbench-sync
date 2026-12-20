@@ -1,14 +1,15 @@
 # 对话同步索引（Office Windows ↔ GitHub ↔ Home Mac）
 
-最后同步时间：2026-12-20 17:50:01
+最后同步时间：2026-12-20 21:10:40
 
 | 日期 | 对话 ID | 首句摘要 | 消息数 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-18 | `55cea8c0` | 你导出的这份 Awin 目录非常有价值！我帮你把里面 895 个商家按 **`testedrigla | 37 | [55cea8c0.md](conversations/2026-12-18/55cea8c0.md) |
+| 2026-12-20 | `a8386ce5` | 把这两天的所有对话都上传吧 | 3 | [a8386ce5.md](conversations/2026-12-20/a8386ce5.md) |
+| 2026-12-19 | `69cb7852` | 你看看我的测评网站要有更多的浏览量还要怎么优化 | 166 | [69cb7852.md](conversations/2026-12-19/69cb7852.md) |
+| 2026-12-20 | `5130654f` | https://x.com/eladgil/status/2133665154470683001?s | 4 | [5130654f.md](conversations/2026-12-20/5130654f.md) |
+| 2026-12-19 | `74012c5e` | 我现在有这么多需要运营的自媒体，主要是发布视频和图文，宣传道家冥想，积攒粉丝，售卖课程 | 123 | [74012c5e.md](conversations/2026-12-19/74012c5e.md) |
 | 2026-12-20 | `cb6117e1` | cb6117e1 | 3 | [cb6117e1.md](conversations/2026-12-20/cb6117e1.md) |
 | 2026-12-20 | `a9795875` | a9795875 | 5 | [a9795875.md](conversations/2026-12-20/a9795875.md) |
-| 2026-12-18 | `40e580cf` | 这会是不是要填写支付信息 | 93 | [40e580cf.md](conversations/2026-12-18/40e580cf.md) |
-| 2026-12-14 | `c2554141` | 这是什么情况，你能修复一下吗 | 317 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
 | 2026-12-20 | `9cc241c7` | 9cc241c7 | 1 | [9cc241c7.md](conversations/2026-12-20/9cc241c7.md) |
 | 2026-12-20 | `54a37966` | 54a37966 | 2 | [54a37966.md](conversations/2026-12-20/54a37966.md) |
 | 2026-12-20 | `0f9764d1` | 0f9764d1 | 1 | [0f9764d1.md](conversations/2026-12-20/0f9764d1.md) |
@@ -19,6 +20,12 @@
 | 2026-12-20 | `e2e4ab90` | e2e4ab90 | 1 | [e2e4ab90.md](conversations/2026-12-20/e2e4ab90.md) |
 | 2026-12-20 | `eb4677dd` | eb4677dd | 1 | [eb4677dd.md](conversations/2026-12-20/eb4677dd.md) |
 | 2026-12-20 | `38d361cd` | 38d361cd | 1 | [38d361cd.md](conversations/2026-12-20/38d361cd.md) |
+| 2026-12-20 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-20/ab2d4dd2.md) |
+| 2026-12-19 | `43d5564c` | bytebot 你看看github上有没有这个应用，是一个能全自动控制电脑的 | 20 | [43d5564c.md](conversations/2026-12-19/43d5564c.md) |
+| 2026-12-19 | `913414a7` | 你从仓库更新一下对话看看昨天做到哪里了 | 44 | [913414a7.md](conversations/2026-12-19/913414a7.md) |
+| 2026-12-12 | `4e4bacea` | Set up https://monid.ai/SKILL.md, and then use Mon | 347 | [4e4bacea.md](conversations/2026-12-12/4e4bacea.md) |
+| 2026-12-18 | `55cea8c0` | 你导出的这份 Awin 目录非常有价值！我帮你把里面 895 个商家按 **`testedrigla | 37 | [55cea8c0.md](conversations/2026-12-18/55cea8c0.md) |
+| 2026-12-18 | `40e580cf` | 这会是不是要填写支付信息 | 93 | [40e580cf.md](conversations/2026-12-18/40e580cf.md) |
 | 2026-12-17 | `b662e34e` | apple链接上无线充电器后为啥隔一段时间就有提示音 | 2 | [b662e34e.md](conversations/2026-12-17/b662e34e.md) |
 | 2026-12-17 | `c5b6da86` | 请用 Hostinger Connector 把 C:\Users\Lenovo\.gemini\a | 4 | [c5b6da86.md](conversations/2026-12-17/c5b6da86.md) |
 | 2026-12-17 | `d481a21b` | d481a21b | 1 | [d481a21b.md](conversations/2026-12-17/d481a21b.md) |
@@ -49,10 +56,9 @@
 | 2026-12-16 | `907e83db` | https://itoolab.com/unlock-iphone/ 你看看我用这个可以解锁不 | 7 | [907e83db.md](conversations/2026-12-16/907e83db.md) |
 | 2026-12-16 | `f5052f66` | Antigravity is now available to Google Workspace a | 2 | [f5052f66.md](conversations/2026-12-16/f5052f66.md) |
 | 2026-12-15 | `06f582e7` | https://x.com/KobeissiLetter/status/21321427219932 | 13 | [06f582e7.md](conversations/2026-12-15/06f582e7.md) |
-| 2026-12-20 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-20/ab2d4dd2.md) |
 | 2026-12-15 | `778e2367` | 按照这个视频来部署我自己的 | 42 | [778e2367.md](conversations/2026-12-15/778e2367.md) |
+| 2026-12-14 | `c2554141` | 这是什么情况，你能修复一下吗 | 317 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
 | 2026-12-14 | `21aee88f` | 你怎么没有汉化 | 4 | [21aee88f.md](conversations/2026-12-14/21aee88f.md) |
-| 2026-11-19 | `17581b2c` | 你帮我下载安装google gmini | 5 | [17581b2c.md](conversations/2026-11-19/17581b2c.md) |
-| 2026-12-12 | `4e4bacea` | Set up https://monid.ai/SKILL.md, and then use Mon | 345 | [4e4bacea.md](conversations/2026-12-12/4e4bacea.md) |
 | 2026-12-12 | `93c67041` | 你把我刚注册的域名联系邮箱放进网页里面editorcontact@testedriglab.com | 6 | [93c67041.md](conversations/2026-12-12/93c67041.md) |
 | 2026-12-11 | `f167c809` | https://hpanel.hostinger.com/websites?websiteType= | 63 | [f167c809.md](conversations/2026-12-11/f167c809.md) |
+| 2026-11-19 | `17581b2c` | 你帮我下载安装google gmini | 5 | [17581b2c.md](conversations/2026-11-19/17581b2c.md) |
