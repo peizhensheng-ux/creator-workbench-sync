@@ -1,7 +1,47 @@
 import { NextRequest, NextResponse } from "next/server";
+import fs from "fs";
+import path from "path";
 import { getDb } from "@/lib/db";
 import { generateWithAi } from "@/lib/monid";
 import type { KnowledgeItem } from "@/lib/types";
+
+const MEDITATION_INBOX_DIR =
+  process.env.MEDITATION_INBOX_DIR || "/Users/sean/自动化自媒体运营/inbox";
+
+function exportToMeditationInbox(body: Record<string, unknown>): string | null {
+  try {
+    fs.mkdirSync(MEDITATION_INBOX_DIR, { recursive: true });
+    const rawTitle = String(body.title || "untitled_meditation_topic").trim();
+    const safeTitle = rawTitle
+      .replace(/[\\/:*?"<>|\r\n]+/g, "_")
+      .replace(/\s+/g, "_")
+      .slice(0, 48);
+    const dateStr = new Date().toISOString().slice(0, 10);
+    const suffix = String(Date.now()).slice(-4);
+    const filename = `radar_${dateStr}_${safeTitle || "topic"}_${suffix}.txt`;
+    const filePath = path.join(MEDITATION_INBOX_DIR, filename);
+
+    const lines = [
+      `Topic / Title: ${rawTitle}`,
+      `Market: ${String(body.market || "overseas")} | Language: ${String(body.language || "en")}`,
+      `Imported From: Creator Workbench Trend Radar (${dateStr})`,
+      "",
+      "--- Source Reference & Notes ---",
+      String(body.reference_notes || ""),
+    ];
+    if (body.hook) {
+      lines.push("", "--- Opening Hook ---", String(body.hook));
+    }
+    if (body.body) {
+      lines.push("", "--- Draft / Body ---", String(body.body));
+    }
+
+    fs.writeFileSync(filePath, lines.join("\n"), "utf-8");
+    return filename;
+  } catch {
+    return null;
+  }
+}
 
 export async function GET() {
   const db = getDb();
@@ -63,7 +103,8 @@ export async function POST(req: NextRequest) {
         body.tags || "",
         body.scheduled_date || ""
       );
-    return NextResponse.json({ ok: true, id: Number(res.lastInsertRowid) });
+    const inboxFile = exportToMeditationInbox(body);
+    return NextResponse.json({ ok: true, id: Number(res.lastInsertRowid), inboxFile });
   }
 
   if (body.action === "update_post" && body.id) {

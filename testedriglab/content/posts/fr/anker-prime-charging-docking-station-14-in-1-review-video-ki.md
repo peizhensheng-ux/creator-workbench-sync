@@ -12,7 +12,7 @@ videoEmbedUrl: ""
 ---
 ## Anker Prime Charging Docking Station (14-in-1, 160W) Review : le poste de commande ultime ou un luxe excessif sur le bureau ?
 
-* **Divulgation d'affiliation FTC :** *TestedRigLab est financé par ses lecteurs. Lorsque vous achetez via des liens présents sur notre site, nous pouvons percevoir une commission d'affiliation sans frais supplémentaires pour vous. [En savoir plus](https://www.anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w)*
+* **Divulgation d'affiliation FTC :** *TestedRigLab est financé par ses lecteurs. Lorsque vous achetez via des liens présents sur notre site, nous pouvons percevoir une commission d'affiliation sans frais supplémentaires pour vous. [En savoir plus](/fr/disclosure/)*
 * **Mis à jour en décembre 2026**
 * **Titre SEO :** Anker Prime 160W Docking Station Review (2026) : le prix des fêtes vaut-il le coup ?
 * **Méta-description :** Un test honnête et appuyé par des données sur l'Anker Prime 14-in-1 Charging Docking Station. Nous passons au crible les performances sur double écran, la puissance de 160W, les vrais retours d'acheteurs et les promos des fêtes.
@@ -28,7 +28,7 @@ Si votre espace de travail ressemble à un cimetière de câbles de charge où v
 ### Sélection express : le grand gagnant
 
 * **Meilleur hub d'alimentation et de connectique global :** Anker Prime Charging Docking Station (14-in-1)
-  * **Prix :** $174.99 (au lieu de $269.99 pendant les promos des fêtes via [Anker Impact](https://www.anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w))
+  * **Prix :** $174.99 (au lieu de $269.99 pendant les promos des fêtes via [Anker Impact](https://anker.pxf.io/NGrgYq))
   * **Idéal pour :** Les créateurs multi-appareils, les pros en télétravail et les adeptes d'un bureau épuré qui veulent remplacer plusieurs blocs d'alimentation.
   * **Point fort majeur :** Délivre une puissance totale massive de 160W avec une solide prise en charge du double écran et des ports de données à 10Gbps.
   * **Défaut assumé :** Un peu encombrant pour les petites configurations nomades ; excessif si vous ne chargez qu'un seul téléphone et un ordinateur portable.

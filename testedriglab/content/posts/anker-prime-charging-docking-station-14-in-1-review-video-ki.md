@@ -12,7 +12,7 @@ videoEmbedUrl: ""
 ---
 ## Anker Prime Charging Docking Station (14-in-1, 160W) Review: The Ultimate Desk Command Center or Desk Overkill?
 
-* **FTC Affiliate Disclosure:** *TestedRigLab is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you. [Learn more](https://www.anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w)*
+* **FTC Affiliate Disclosure:** *TestedRigLab is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you. [Learn more](/disclosure/)*
 * **Updated December 2026**
 * **SEO Title:** Anker Prime 160W Docking Station Review (2026): Worth the Holiday Price?
 * **Meta Description:** An honest, data-backed review of the Anker Prime 14-in-1 Charging Docking Station. We break down the dual-display performance, 160W power output, real buyer complaints, and holiday discounts.
@@ -28,7 +28,7 @@ If your workspace looks like a charging cable graveyard with your MacBook, table
 ### Quick Picks Winner Box
 
 * **Best Overall Power & Port Hub:** Anker Prime Charging Docking Station (14-in-1)
-  * **Price:** $174.99 (Reg. $269.99 during holiday deals via [Anker Impact](https://www.anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w))
+  * **Price:** $174.99 (Reg. $269.99 during holiday deals via [Anker Impact](https://anker.pxf.io/NGrgYq))
   * **Best For:** Multi-device creators, remote professionals, and clean-desk minimalists looking to replace multiple power bricks.
   * **Key Strength:** Delivers a massive 160W total output with robust dual-display support and 10Gbps data ports.
   * **Honest Flaw:** Physically bulky for small travel setups; overkill if you only charge a single phone and laptop.

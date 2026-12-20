@@ -55,7 +55,7 @@ videoEmbedUrl: ""
 | Product | Price (Dec 2026) | Best For | Key Strength | Honest Flaw | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Anker MagGo 3-in-1 Charging Station Qi2** | $109.99 | 旅行＆Apple環境 | 15W Qi2対応のコンパクトな折りたたみ3-in-1設計 | 基本的なスタンドの約2倍の価格。マグネット非対応の厚手ケースでは保持力が弱い | [Amazon Link](https://amazon.com/dp/B0CF56WHV4?tag=testedriglab-20) |
-| **Anker MagStand Charging Station** | $120.00 | すっきりしたデスク＆発熱が気になる人 | 高速マグネットワイヤレス充電、アクティブ冷却、巻き取り式USB-Cケーブル、内蔵ディスプレイ | 複数デバイスへの出力配分や機種ごとの表示仕様に制限を感じることがある | [Anker Store](https://www.anker.com) |
+| **Anker MagStand Charging Station** | $120.00 | すっきりしたデスク＆発熱が気になる人 | 高速マグネットワイヤレス充電、アクティブ冷却、巻き取り式USB-Cケーブル、内蔵ディスプレイ | 複数デバイスへの出力配分や機種ごとの表示仕様に制限を感じることがある | [Anker Store](https://anker.pxf.io/vD7Xg3) |
 | **Anker Prime Charger (250W, 6 Ports, GaNPrime)** | $99.99 ($50 off) | 複数デバイスのデスク＆クリエイター | 大幅なホリデー割引に加え、6ポートとリアルタイム出力表示を搭載 | 折りたたみ式プラグではなくデスク用電源コードを使用 | [Amazon Link](https://www.amazon.com/dp/B0CYLL8Y89?tag=testedriglab-20) |
 | **Anker Prime Charging Docking Station (14-in-1)** | $174.99 ($95 off) | デュアルモニターのワークステーション | デュアルディスプレイ対応と高出力デスク給電を1ハブに統合 | 1画面のみの環境ではオーバースペック | [Amazon Link](https://www.amazon.com/s?k=Anker+Prime+Charging+Docking+Station+14-in-1+A83B6&tag=testedriglab-20) |
 | **Anker Prime Power Bank (20K, 220W) Black Myth** | $129.99 ($70 off) | ノートPCでの移動＆ギフト需要 | 20,000mAh容量で220Wの高出力を実現し、Black Mythギフトパッケージ付き（$70オフ） | ポケットサイズの10,000mAhモデルより明確に重い | [Amazon Link](https://www.amazon.com/dp/B0FKNC153X?tag=testedriglab-20) |

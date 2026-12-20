@@ -16,9 +16,9 @@ videoEmbedUrl: ""
 
 | Producto | Precio | Ahorro | Claves y limitaciones | Amazon | Anker |
 | --- | --- | --- | --- | --- | --- |
-| **Anker Prime 14-in-1 Dock (A83B6)** | **$174.99** | **-$95** | 160W, doble HDMI, SD/TF ; depende de DP Alt Mode | [Amazon](https://www.amazon.com/s?k=Anker+Prime+Charging+Docking+Station+14-in-1+A83B6&tag=testedriglab-20) | [Anker](https://www.anker.com/deals) |
-| **Anker Prime 20K 220W Black Myth (A110B)** | **$129.99** | **-$70** | 72.36Wh apto avión, 140W/puerto ; 510g | [Amazon](https://www.amazon.com/dp/B0FKNC153X?tag=testedriglab-20) | [Anker](https://www.anker.com/deals) |
-| **Anker Prime 250W 6 Puertos (A2345)** | **$99.99** | **-$50** | Pantalla LCD + dial, 140W PD 3.1 ; uso escritorio | [Amazon](https://www.amazon.com/dp/B0CYLL8Y89?tag=testedriglab-20) | [Anker](https://www.anker.com/deals) |
-| **Anker MagGo 3-in-1 (A2557)** | **$80.47** | **-$35** | Qi2 15W, adaptador 40W incluido ; solo Apple | [Amazon](https://www.amazon.com/dp/B0CF54FWFL?tag=testedriglab-20) | [Anker](https://www.anker.com/deals) |
-| **Anker 140W 4 Puertos PD 3.1 (A2697)** | **$59.99** | **-$30** | Compacto con pantalla ; 70W+70W en dos portátiles | [Amazon](https://www.amazon.com/dp/B0DFCH3C4W?tag=testedriglab-20) | [Anker](https://www.anker.com/deals) |
-| **Anker Nano 35W Retráctil (A2658)** | **$51.98** | **-$28** | Cable retráctil 70cm ; insuficiente para portátil | [Amazon](https://www.amazon.com/s?k=Anker+Nano+Charger+35W+Retractable+A2658&tag=testedriglab-20) | [Anker](https://www.anker.com/deals) |
+| **Anker Prime 14-in-1 Dock (A83B6)** | **$174.99** | **-$95** | 160W, doble HDMI, SD/TF ; depende de DP Alt Mode | [Amazon](https://www.amazon.com/s?k=Anker+Prime+Charging+Docking+Station+14-in-1+A83B6&tag=testedriglab-20) | [Anker](https://anker.pxf.io/dymxqW) |
+| **Anker Prime 20K 220W Black Myth (A110B)** | **$129.99** | **-$70** | 72.36Wh apto avión, 140W/puerto ; 510g | [Amazon](https://www.amazon.com/dp/B0FKNC153X?tag=testedriglab-20) | [Anker](https://anker.pxf.io/dymxqW) |
+| **Anker Prime 250W 6 Puertos (A2345)** | **$99.99** | **-$50** | Pantalla LCD + dial, 140W PD 3.1 ; uso escritorio | [Amazon](https://www.amazon.com/dp/B0CYLL8Y89?tag=testedriglab-20) | [Anker](https://anker.pxf.io/dymxqW) |
+| **Anker MagGo 3-in-1 (A2557)** | **$80.47** | **-$35** | Qi2 15W, adaptador 40W incluido ; solo Apple | [Amazon](https://www.amazon.com/dp/B0CF54FWFL?tag=testedriglab-20) | [Anker](https://anker.pxf.io/dymxqW) |
+| **Anker 140W 4 Puertos PD 3.1 (A2697)** | **$59.99** | **-$30** | Compacto con pantalla ; 70W+70W en dos portátiles | [Amazon](https://www.amazon.com/dp/B0DFCH3C4W?tag=testedriglab-20) | [Anker](https://anker.pxf.io/dymxqW) |
+| **Anker Nano 35W Retráctil (A2658)** | **$51.98** | **-$28** | Cable retráctil 70cm ; insuficiente para portátil | [Amazon](https://www.amazon.com/s?k=Anker+Nano+Charger+35W+Retractable+A2658&tag=testedriglab-20) | [Anker](https://anker.pxf.io/dymxqW) |

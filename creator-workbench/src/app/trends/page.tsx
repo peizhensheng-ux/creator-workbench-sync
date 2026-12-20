@@ -207,7 +207,7 @@ export default function TrendsPage() {
   }
 
   async function handleSendToMeditation(t: TrendItem) {
-    await fetch("/api/meditation", {
+    const res = await fetch("/api/meditation", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -223,9 +223,15 @@ export default function TrendsPage() {
             : ["tiktok", "youtube", "instagram", "threads"],
         source_trend_id: t.id,
         reference_notes: `来源：${t.platform} | 作者：${t.author} | 播放：${t.views} | 赞：${t.likes}\n链接：${t.url}\n摘要：${t.summary}`,
+        hook: t.opening_hook || "",
       }),
     });
-    notify("已一键送入「修道冥想运营台」灵感池");
+    const json = await res.json().catch(() => ({}));
+    if (json.inboxFile) {
+      notify(`已投递到 8765 道家冥想工厂 inbox（${json.inboxFile}），可直接去 127.0.0.1:8765 生成 6 平台内容包与卡片！`);
+    } else {
+      notify("已一键送入「修道冥想运营台」灵感池");
+    }
   }
 
   async function handleReclassifyAll() {

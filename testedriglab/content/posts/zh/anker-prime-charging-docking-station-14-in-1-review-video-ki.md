@@ -12,7 +12,7 @@ videoEmbedUrl: ""
 ---
 ## Anker Prime Charging Docking Station (14-in-1, 160W) 评测：终极桌面指挥中心，还是性能过剩？
 
-* **FTC 联盟披露：** *TestedRigLab 由读者支持。当您通过我们网站上的链接购买商品时，我们可能会赚取联盟佣金，且不会增加您的额外费用。[了解更多](https://www.anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w)*
+* **FTC 联盟披露：** *TestedRigLab 由读者支持。当您通过我们网站上的链接购买商品时，我们可能会赚取联盟佣金，且不会增加您的额外费用。[了解更多](/zh/disclosure/)*
 * **更新于 2026 年 12 月**
 * **SEO 标题：** Anker Prime 160W Docking Station 评测（2026）：值得趁节日优惠入手吗？
 * **Meta 描述：** 针对 Anker Prime 14-in-1 Charging Docking Station 的真实、数据驱动型评测。深入拆解双屏显示表现、160W 功率输出、真实买家槽点以及节日折扣力度。
@@ -28,7 +28,7 @@ videoEmbedUrl: ""
 ### 快速精选优胜推荐
 
 * **最佳综合供电与接口枢纽：** Anker Prime Charging Docking Station (14-in-1)
-  * **价格：** $174.99（节日促销期间原价 $269.99，通过 [Anker Impact](https://www.anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w) 购买）
+  * **价格：** $174.99（节日促销期间原价 $269.99，通过 [Anker Impact](https://anker.pxf.io/NGrgYq) 购买）
   * **最适合人群：** 多设备创作者、远程办公专业人士，以及希望用单根线缆取代多个充电头的极简桌面用户。
   * **核心优势：** 提供高达 160W 的总输出功率，支持稳定的双屏显示以及 10Gbps 数据接口。
   * **坦率缺点：** 机身偏大，不适合小型差旅场景；如果只充一部手机和一台笔记本电脑，则有些大材小用。
