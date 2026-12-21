@@ -19,7 +19,36 @@ DIST_DIR = ROOT / "dist"
 
 SITE_NAME = "TestedRigLab"
 SITE_URL = "https://testedriglab.com"
+ORG_ID = f"{SITE_URL}/#organization"
+WEBSITE_ID = f"{SITE_URL}/#website"
 CONTACT_EMAIL = "editorcontact@testedriglab.com"
+
+# Official social profile URLs for Organization sameAs (only add official homepages, never article URLs)
+SOCIAL_SAME_AS: list[str] = []
+
+
+def build_org_entity() -> dict:
+    org: dict = {
+        "@type": "Organization",
+        "@id": ORG_ID,
+        "name": SITE_NAME,
+        "url": SITE_URL,
+        "email": CONTACT_EMAIL,
+        "logo": {
+            "@type": "ImageObject",
+            "url": f"{SITE_URL}/assets/favicon.svg",
+        },
+        "publishingPrinciples": f"{SITE_URL}/editorial-policy/",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "editorial",
+            "email": CONTACT_EMAIL,
+            "url": f"{SITE_URL}/contact/",
+        },
+    }
+    if SOCIAL_SAME_AS:
+        org["sameAs"] = SOCIAL_SAME_AS
+    return org
 
 # Optional verification & analytics (set when IDs/tokens are available)
 IMPACT_SITE_VERIFICATION = "6d4f8a95-21c2-45a8-addc-d7539ec25cd9"
@@ -1073,18 +1102,16 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
     article_ld = {
         "@context": "https://schema.org",
         "@type": "Article",
+        "@id": f"{page_url}#article",
         "headline": post["title"],
         "description": post["metaDescription"],
         "image": [cover_abs],
         "datePublished": post["updatedDate"],
         "dateModified": post["updatedDate"],
         "inLanguage": loc["htmlLang"],
-        "author": {"@type": "Organization", "name": post["author"]},
-        "publisher": {
-            "@type": "Organization",
-            "name": SITE_NAME,
-            "url": SITE_URL,
-        },
+        "author": {"@id": ORG_ID, "@type": "Organization", "name": post["author"], "url": f"{SITE_URL}/about/"},
+        "publisher": {"@id": ORG_ID},
+        "isPartOf": {"@id": WEBSITE_ID},
         "mainEntityOfPage": {"@type": "WebPage", "@id": page_url},
     }
     breadcrumb_ld = {
@@ -1188,16 +1215,18 @@ def render_homepage(loc: dict, all_locales: list[dict], articles: list[dict]) ->
     """
     home_ld = {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": SITE_NAME,
-        "url": f"{SITE_URL}{loc_path(prefix, '/')}",
-        "inLanguage": loc["htmlLang"],
-        "description": hm["description"],
-        "publisher": {
-            "@type": "Organization",
-            "name": SITE_NAME,
-            "url": SITE_URL,
-        },
+        "@graph": [
+            build_org_entity(),
+            {
+                "@type": "WebSite",
+                "@id": WEBSITE_ID,
+                "name": SITE_NAME,
+                "url": f"{SITE_URL}{loc_path(prefix, '/')}",
+                "inLanguage": loc["htmlLang"],
+                "description": hm["description"],
+                "publisher": {"@id": ORG_ID},
+            },
+        ],
     }
     return render_layout(
         loc=loc,
