@@ -38,3 +38,7 @@
 
 ## 三、 交接日志（每次换电脑/换账号必看）
 - **2026-12-21 09:45（Office Windows）**：正式建立 `SWARM_STATE.md`、`swarm/` 6 大 Agent 剧本与 `swarm/daily_prep.py`；确定「单位 Windows 专攻联盟+SEO、家里 Mac 固定 IP/设备专发自媒体防风控」的物理隔离架构。
+- **2026-12-21 20:47（Home Mac）**：
+  - 合并单位端 25 条站内互链，完成 `testedriglab/build.py` 的 SEO/AEO/GEO 升级（新增 `llms.txt`、放行 AI 检索爬虫、126 页自动生成 `FAQPage` JSON-LD、`404.html`、`.htaccess`、动态 `sitemap.xml`、修复 377 项断链/坏图/占位符）并新增零额度巡检脚本 `testedriglab/audit_site.py`（0 issues）。
+  - 已通过 Hostinger MCP 部署上线到 `https://testedriglab.com/`。
+  - 新增修道线细化剧本 `swarm/taoist-content-script.md` 与 `swarm/taoist-compliance-guard.md`，并重新拉起本机道家工作台 `http://127.0.0.1:8765`。

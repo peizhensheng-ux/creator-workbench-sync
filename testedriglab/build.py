@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+from __future__ import annotations
+
 import html
 import json
 import re
@@ -100,19 +102,109 @@ def parse_frontmatter(raw: str) -> tuple[dict, str]:
     return meta, parts[2].strip()
 
 
-def md_inline(text: str) -> str:
+ARCHIVED_LINK_FALLBACKS = {
+    "best-75-percent-mechanical-keyboards": "/category/keyboards-mice/",
+    "best-ergonomic-mice-long-sessions": "/category/keyboards-mice/",
+    "best-34-inch-ultrawide-monitors": "/category/monitors-displays/",
+    "affiliate-disclosure": "/disclosure/",
+}
+
+
+def resolve_internal_guide_path(raw_path: str, prefix: str, valid_slugs: set[str] | None = None) -> str | None:
+    clean = raw_path.strip()
+    if clean.startswith("/guides/"):
+        slug = clean.strip("/").split("/")[-1]
+        if valid_slugs is not None and slug not in valid_slugs:
+            fallback = ARCHIVED_LINK_FALLBACKS.get(slug)
+            return loc_path(prefix, fallback) if fallback else None
+    return loc_path(prefix, clean) if clean.startswith("/") else clean
+
+
+def md_inline(text: str, prefix: str = "", valid_slugs: set[str] | None = None) -> str:
     s = esc(text)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
+    # External links (affiliate/reference)
     s = re.sub(
         r"\[([^\]]+)\]\((https?://[^)]+)\)",
         r'<a href="\2" target="_blank" rel="sponsored noopener noreferrer">\1</a>',
         s,
     )
+    # Internal markdown links
+    def _internal_md_link(m: re.Match) -> str:
+        label, raw_path = m.group(1), m.group(2)
+        target = resolve_internal_guide_path(raw_path, prefix, valid_slugs)
+        if not target:
+            return label
+        return f'<a href="{esc(target)}">{label}</a>'
+
+    s = re.sub(r"\[([^\]]+)\]\((/[^)]+)\)", _internal_md_link, s)
+
+    # Convert backticked internal guide paths like `/guides/slug/` into real internal links
+    def _backtick_guide_link(m: re.Match) -> str:
+        raw_path = m.group(1)
+        slug = raw_path.strip("/").split("/")[-1]
+        label = slug.replace("-", " ").title()
+        target = resolve_internal_guide_path(raw_path, prefix, valid_slugs)
+        if not target:
+            return esc(label)
+        return f'<a href="{esc(target)}">{esc(label)}</a>'
+
+    s = re.sub(r"`(/guides/[a-z0-9-]+/?)`", _backtick_guide_link, s)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     return s
 
 
-def render_markdown_with_toc(md_text: str) -> tuple[str, list[tuple[str, str]]]:
+def extract_faqs_from_markdown(md_text: str) -> list[dict]:
+    """Extract Q&A pairs from FAQ sections in Markdown posts for AEO FAQPage JSON-LD."""
+    lines = md_text.splitlines()
+    in_faq = False
+    faqs: list[dict] = []
+    cur_q = ""
+    cur_a: list[str] = []
+
+    def flush():
+        nonlocal cur_q, cur_a
+        if cur_q and cur_a:
+            ans = " ".join(cur_a).strip()
+            ans = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", ans)
+            ans = re.sub(r"[*_`]", "", ans).strip()
+            if ans:
+                faqs.append({"question": cur_q, "answer": ans})
+        cur_q = ""
+        cur_a = []
+
+    for raw in lines:
+        s = raw.strip()
+        if s.startswith("## "):
+            heading = s[3:].strip()
+            if re.search(r"(FAQ|Frequently Asked|常见问题|Questions fréquentes|Preguntas frecuentes|よくある質問)", heading, re.I):
+                in_faq = True
+                continue
+            elif in_faq:
+                flush()
+                break
+        if not in_faq:
+            continue
+        if not s or s == "---":
+            continue
+        m_h3 = re.match(r"^###\s+(.+)$", s)
+        m_bold_q = re.match(r"^\*\*(?:Q?\d+[\.\):]?\s*)?(.+?[?？])\*\*\s*(.*)$", s)
+        if m_h3:
+            flush()
+            cur_q = re.sub(r"[*_`]", "", m_h3.group(1)).strip()
+        elif m_bold_q:
+            flush()
+            cur_q = m_bold_q.group(1).strip()
+            if m_bold_q.group(2).strip():
+                cur_a.append(m_bold_q.group(2).strip())
+        elif cur_q:
+            cur_a.append(s)
+    flush()
+    return faqs
+
+
+def render_markdown_with_toc(md_text: str, prefix: str = "", valid_slugs: set[str] | None = None) -> tuple[str, list[tuple[str, str]]]:
     lines = md_text.splitlines()
     out: list[str] = []
     toc: list[tuple[str, str]] = []
@@ -135,10 +227,10 @@ def render_markdown_with_toc(md_text: str) -> tuple[str, list[tuple[str, str]]]:
             return
         header = table_rows[0]
         body = [r for r in table_rows[1:] if not all(re.match(r"^:?-{2,}:?$", c.strip()) for c in r)]
-        th = "".join(f"<th>{md_inline(c.strip())}</th>" for c in header)
+        th = "".join(f"<th>{md_inline(c.strip(), prefix, valid_slugs)}</th>" for c in header)
         trs = []
         for r in body:
-            tds = "".join(f"<td>{md_inline(c.strip())}</td>" for c in r)
+            tds = "".join(f"<td>{md_inline(c.strip(), prefix, valid_slugs)}</td>" for c in r)
             trs.append(f"<tr>{tds}</tr>")
         out.append(f'<div class="table-wrap"><table class="spec-table"><thead><tr>{th}</tr></thead><tbody>{"".join(trs)}</tbody></table></div>')
         in_table = False
@@ -160,7 +252,7 @@ def render_markdown_with_toc(md_text: str) -> tuple[str, list[tuple[str, str]]]:
                 out.append("<ul>")
                 in_ul = True
             li_text = re.sub(r"^[-*]\s+", "", line)
-            out.append(f"<li>{md_inline(li_text)}</li>")
+            out.append(f"<li>{md_inline(li_text, prefix, valid_slugs)}</li>")
             continue
         else:
             flush_ul()
@@ -171,25 +263,31 @@ def render_markdown_with_toc(md_text: str) -> tuple[str, list[tuple[str, str]]]:
         elif re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line.strip()):
             m_img = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line.strip())
             alt_t = esc(m_img.group(1))
-            src_u = esc(m_img.group(2))
+            src_u = m_img.group(2).strip()
+            # Skip broken internal agent placeholder tags or missing local files
+            if src_u.startswith("image_agent_tag_") or (not src_u.startswith(("http://", "https://", "/"))):
+                continue
+            if src_u.startswith("/") and not (ROOT / src_u.lstrip("/")).exists():
+                continue
+            src_esc = esc(src_u)
             cap = f"<figcaption>{alt_t}</figcaption>" if alt_t else ""
-            out.append(f'<figure class="md-figure" style="margin:20px 0;text-align:center;"><img src="{src_u}" alt="{alt_t}" loading="lazy" style="max-width:100%;border-radius:12px;border:1px solid #e5e5e0;" />{cap}</figure>')
+            out.append(f'<figure class="md-figure" style="margin:20px 0;text-align:center;"><img src="{src_esc}" alt="{alt_t}" loading="lazy" style="max-width:100%;border-radius:12px;border:1px solid #e5e5e0;" />{cap}</figure>')
         elif line.startswith("## "):
             sec_idx += 1
             heading = line[3:].strip()
             anchor = f"sec-{sec_idx}"
             toc.append((anchor, heading))
-            out.append(f'<h2 id="{anchor}">{md_inline(heading)}</h2>')
+            out.append(f'<h2 id="{anchor}">{md_inline(heading, prefix, valid_slugs)}</h2>')
         elif line.startswith("### "):
-            out.append(f"<h3>{md_inline(line[4:].strip())}</h3>")
+            out.append(f"<h3>{md_inline(line[4:].strip(), prefix, valid_slugs)}</h3>")
         elif line.startswith("> "):
-            out.append(f"<blockquote>{md_inline(line[2:].strip())}</blockquote>")
+            out.append(f"<blockquote>{md_inline(line[2:].strip(), prefix, valid_slugs)}</blockquote>")
         elif line.strip() == "---":
             out.append("<hr />")
         elif line.strip() == "":
             continue
         else:
-            out.append(f"<p>{md_inline(line)}</p>")
+            out.append(f"<p>{md_inline(line, prefix, valid_slugs)}</p>")
 
     flush_ul()
     flush_table()
@@ -269,7 +367,11 @@ def clean_studio_markdown(md_text: str) -> tuple[str, str, str]:
         if m_desc:
             meta_desc = m_desc.group(1).strip()
             continue
-        if re.match(r"^>\s*\*?(?:FTC Affiliate Disclosure|FTC\s*联盟披露)[:：]", s, re.I):
+        if re.match(r"^(?:>\s*)?(?:\*\*|\*)?(?:FTC Affiliate Disclosure|FTC\s*联盟披露)[:：]", s, re.I):
+            continue
+        if "[VIDEO EMBED:" in s or "[VIDEO_EMBED:" in s:
+            continue
+        if re.match(r"^\*\*Updated\s+[A-Za-z]+\s+\d{4}\*\*$", s, re.I):
             continue
         if re.match(r"^##\s*SEO Title\s*&\s*Meta Description", s, re.I):
             continue
@@ -484,7 +586,7 @@ def render_layout(
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="{esc(canonical)}" />
   {" ".join(hreflang_links)}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -618,13 +720,13 @@ def render_card(loc: dict, article: dict) -> str:
     """
 
 
-def render_article_page(loc: dict, all_locales: list[dict], article: dict, related: list[dict], product_urls: dict[str, str]) -> str:
+def render_article_page(loc: dict, all_locales: list[dict], article: dict, related: list[dict], product_urls: dict[str, str], valid_slugs: set[str] | None = None) -> str:
     prefix = loc["prefix"]
     art_t = loc["article"]
     cat_name = loc["categories"][article["category"]]["name"]
 
     if article.get("isMarkdown"):
-        return render_markdown_post_page(loc, all_locales, article, related)
+        return render_markdown_post_page(loc, all_locales, article, related, valid_slugs=valid_slugs)
 
     verdict = article["quickVerdict"]
 
@@ -780,7 +882,7 @@ def render_article_page(loc: dict, all_locales: list[dict], article: dict, relat
           </header>
 
           <figure class="article-cover">
-            <img src="/assets/covers/{esc(article['slug'])}.jpg" alt="{esc(article['coverAlt'])}" width="1280" height="720" />
+            <img src="/assets/covers/{esc(article['slug'])}.jpg" alt="{esc(article['coverAlt'])}" width="1280" height="720" fetchpriority="high" />
             <figcaption>{esc(article['title'])} &mdash; {esc(art_t['coverCaptionSuffix'])}</figcaption>
           </figure>
 
@@ -865,13 +967,14 @@ def render_article_page(loc: dict, all_locales: list[dict], article: dict, relat
     )
 
 
-def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, related: list[dict]) -> str:
+def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, related: list[dict], valid_slugs: set[str] | None = None) -> str:
     prefix = loc["prefix"]
     art_t = loc["article"]
     ui = get_ui(loc)
     cat_name = loc["categories"][post["category"]]["name"]
-    body_html_md, toc_items = render_markdown_with_toc(post["markdownBody"])
+    body_html_md, toc_items = render_markdown_with_toc(post["markdownBody"], prefix=prefix, valid_slugs=valid_slugs)
     toc_html = "".join(f'<li><a href="#{esc(aid)}">{esc(label)}</a></li>' for aid, label in toc_items)
+    extracted_faqs = extract_faqs_from_markdown(post["markdownBody"])
 
     embed_src = to_youtube_embed(post.get("videoEmbedUrl", ""))
     video_html = (
@@ -935,7 +1038,7 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
           </header>
 
           {f'''<figure class="article-cover">
-            <img src="{esc(post.get('coverImage') or f'/assets/covers/{post["slug"]}.jpg')}" alt="{esc(post['title'])}" width="1280" height="720" />
+            <img src="{esc(post.get('coverImage') or f'/assets/covers/{post["slug"]}.jpg')}" alt="{esc(post['title'])}" width="1280" height="720" fetchpriority="high" />
             <figcaption>{esc(post['title'])} &mdash; {esc(art_t['coverCaptionSuffix'])}</figcaption>
           </figure>''' if (post.get('coverImage') or (COVERS_DIR / f"{post['slug']}.jpg").exists()) else ''}
 
@@ -993,11 +1096,27 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
             {"@type": "ListItem", "position": 3, "name": post["title"], "item": page_url},
         ],
     }
+    faq_script = ""
+    if extracted_faqs:
+        faq_ld = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": f["question"],
+                    "acceptedAnswer": {"@type": "Answer", "text": f["answer"]},
+                }
+                for f in extracted_faqs
+            ],
+        }
+        faq_script = f'\n  <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>'
     extra_head = (
         f'<meta property="og:image" content="{esc(cover_abs)}" />\n  '
         f'<meta name="twitter:image" content="{esc(cover_abs)}" />\n  '
         f'<script type="application/ld+json">{json.dumps(article_ld, ensure_ascii=False)}</script>\n  '
         f'<script type="application/ld+json">{json.dumps(breadcrumb_ld, ensure_ascii=False)}</script>'
+        f'{faq_script}'
     )
 
     return render_layout(
@@ -1109,6 +1228,35 @@ def render_category_page(loc: dict, all_locales: list[dict], cat_slug: str, arti
       <div class="guides-grid" style="margin-top: 32px;">{cards}</div>
     </main>
     """
+    home_url = f"{SITE_URL}{loc_path(prefix, '/')}"
+    cat_url = f"{SITE_URL}{loc_path(prefix, f'/category/{cat_slug}/')}"
+    breadcrumb_ld = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": loc["article"]["home"], "item": home_url},
+            {"@type": "ListItem", "position": 2, "name": cat["name"], "item": cat_url},
+        ],
+    }
+    itemlist_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": cat["name"],
+        "description": cat["description"],
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "name": a["title"],
+                "url": f"{SITE_URL}{loc_path(prefix, '/guides/' + a['slug'] + '/')}",
+            }
+            for idx, a in enumerate(articles, start=1)
+        ],
+    }
+    extra_head = (
+        f'<script type="application/ld+json">{json.dumps(breadcrumb_ld, ensure_ascii=False)}</script>\n  '
+        f'<script type="application/ld+json">{json.dumps(itemlist_ld, ensure_ascii=False)}</script>'
+    )
     return render_layout(
         loc=loc,
         all_locales=all_locales,
@@ -1117,7 +1265,64 @@ def render_category_page(loc: dict, all_locales: list[dict], cat_slug: str, arti
         description=cat["description"],
         body_html=body,
         active_nav=cat_slug,
+        extra_head=extra_head,
     )
+
+
+def render_404_page(loc: dict, all_locales: list[dict]) -> str:
+    prefix = loc["prefix"]
+    cat_links = "".join(
+        f'<a class="pill" href="{esc(loc_path(prefix, f"/category/{slug}/"))}">{esc(loc["categories"][slug]["name"])}</a>'
+        for slug in CATEGORY_SLUGS
+    )
+    body = f"""
+    <main class="container" style="padding: 72px 0; text-align: center; max-width: 720px;">
+      <div class="eyebrow">404 &mdash; Page Not Found</div>
+      <h1 style="margin: 12px 0 16px;">We couldn't find that buying guide.</h1>
+      <p class="lead" style="margin: 0 auto 28px;">The page may have moved or been updated. Explore our latest independent reviews and comparisons below.</p>
+      <div style="margin-bottom: 28px;">
+        <a class="ref-btn" href="{esc(loc_path(prefix, '/'))}">Back to TestedRigLab Home &rarr;</a>
+      </div>
+      <div class="category-pills" style="justify-content: center;">{cat_links}</div>
+    </main>
+    """
+    return render_layout(
+        loc=loc,
+        all_locales=all_locales,
+        rel_path="/404.html",
+        title=f"Page Not Found (404) | {SITE_NAME}",
+        description="The requested guide could not be found. Browse all independent hardware and AI tool reviews on TestedRigLab.",
+        body_html=body,
+        active_nav="",
+        extra_head='<meta name="robots" content="noindex, follow" />',
+    )
+
+
+def generate_llms_txt(en_loc: dict, en_articles: list[dict]) -> str:
+    lines = [
+        f"# {SITE_NAME}",
+        "",
+        f"> Independent hardware, creator gear, and AI tool reviews with real buyer flaws, comparison tables, and transparent recommendations ({SITE_URL}).",
+        "",
+        "## Core Pages",
+        f"- [Home]({SITE_URL}/): Browse all independent buying guides and comparisons.",
+        f"- [About TestedRigLab]({SITE_URL}/about/): Who we are and how we evaluate hardware and creator tools.",
+        f"- [Editorial Policy]({SITE_URL}/editorial-policy/): Methodology, testing standards, and update policy.",
+        f"- [Affiliate Disclosure]({SITE_URL}/disclosure/): Reader-supported FTC disclosure.",
+        f"- [Contact]({SITE_URL}/contact/): Editorial contact ({CONTACT_EMAIL}).",
+        "",
+        "## Categories",
+    ]
+    for slug in CATEGORY_SLUGS:
+        cat = en_loc["categories"][slug]
+        lines.append(f"- [{cat['name']}]({SITE_URL}/category/{slug}/): {cat['description']}")
+    lines.append("")
+    lines.append("## Buying Guides & Reviews")
+    for art in en_articles:
+        desc = (art.get("metaDescription") or art.get("subtitle") or "").replace("\n", " ").strip()
+        lines.append(f"- [{art['title']}]({SITE_URL}/guides/{art['slug']}/) (Updated {art['updatedDate']}): {desc}")
+    lines.append("")
+    return "\n".join(lines)
 
 
 def render_static_pages(loc: dict, all_locales: list[dict]) -> list[tuple[str, str]]:
@@ -1196,43 +1401,78 @@ def main() -> int:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ASSETS_DIR, DIST_DIR / "assets")
 
-    urls = []
+    urls: list[tuple[str, str]] = []
     for loc in locales:
         code = loc["code"]
         prefix = loc["prefix"]
         out_root = DIST_DIR if not prefix else DIST_DIR / prefix
         out_root.mkdir(parents=True, exist_ok=True)
         articles = articles_by_lang[code]
+        latest_site_date = max((a.get("updatedDate", "2026-12-12") for a in articles), default="2026-12-12")
 
         # Homepage
         (out_root / "index.html").write_text(render_homepage(loc, locales, articles), encoding="utf-8")
-        urls.append(f"{SITE_URL}{loc_path(prefix, '/')}")
+        urls.append((f"{SITE_URL}{loc_path(prefix, '/')}", latest_site_date))
 
         # Articles
+        valid_slugs = {a["slug"] for a in articles}
         for art in articles:
             related = [a for a in articles if a["category"] == art["category"] and a["slug"] != art["slug"]]
             out_dir = out_root / "guides" / art["slug"]
             out_dir.mkdir(parents=True, exist_ok=True)
-            (out_dir / "index.html").write_text(render_article_page(loc, locales, art, related, product_urls), encoding="utf-8")
+            (out_dir / "index.html").write_text(render_article_page(loc, locales, art, related, product_urls, valid_slugs=valid_slugs), encoding="utf-8")
             slug = art["slug"]
-            urls.append(f"{SITE_URL}{loc_path(prefix, f'/guides/{slug}/')}")
+            urls.append((f"{SITE_URL}{loc_path(prefix, f'/guides/{slug}/')}", art.get("updatedDate", latest_site_date)))
 
         # Categories
         for cat_slug in CATEGORY_SLUGS:
             cat_articles = [a for a in articles if a["category"] == cat_slug]
+            cat_latest = max((a.get("updatedDate", latest_site_date) for a in cat_articles), default=latest_site_date)
             out_dir = out_root / "category" / cat_slug
             out_dir.mkdir(parents=True, exist_ok=True)
             (out_dir / "index.html").write_text(render_category_page(loc, locales, cat_slug, cat_articles), encoding="utf-8")
-            urls.append(f"{SITE_URL}{loc_path(prefix, f'/category/{cat_slug}/')}")
+            urls.append((f"{SITE_URL}{loc_path(prefix, f'/category/{cat_slug}/')}", cat_latest))
 
         # Static trust pages
         for slug, page_html in render_static_pages(loc, locales):
             out_dir = out_root / slug
             out_dir.mkdir(parents=True, exist_ok=True)
             (out_dir / "index.html").write_text(page_html, encoding="utf-8")
-            urls.append(f"{SITE_URL}{loc_path(prefix, f'/{slug}/')}")
+            urls.append((f"{SITE_URL}{loc_path(prefix, f'/{slug}/')}", latest_site_date))
 
-    sitemap_items = "\n".join(f"  <url><loc>{u}</loc><lastmod>2026-12-12</lastmod></url>" for u in urls)
+    # Custom 404 page (Technical SEO)
+    en_loc = locales[0]
+    (DIST_DIR / "404.html").write_text(render_404_page(en_loc, locales), encoding="utf-8")
+
+    # GEO llms.txt index for AI search engines
+    (DIST_DIR / "llms.txt").write_text(generate_llms_txt(en_loc, articles_by_lang["en"]), encoding="utf-8")
+
+    # Apache / LiteSpeed .htaccess for Hostinger (HTTPS, Compression, Caching, Custom 404)
+    htaccess = """ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+"""
+    (DIST_DIR / ".htaccess").write_text(htaccess, encoding="utf-8")
+
+    sitemap_items = "\n".join(f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in urls)
     sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {sitemap_items}
@@ -1240,41 +1480,39 @@ def main() -> int:
 """
     (DIST_DIR / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     robots_txt = "\n".join([
+        "# Search engines & AI answer/citation crawlers (SEO + AEO + GEO)",
         "User-agent: Googlebot",
         "Allow: /",
         "",
         "User-agent: Bingbot",
         "Allow: /",
         "",
+        "User-agent: Applebot",
+        "Allow: /",
+        "",
         "User-agent: OAI-SearchBot",
+        "Allow: /",
+        "",
+        "User-agent: ChatGPT-User",
         "Allow: /",
         "",
         "User-agent: PerplexityBot",
         "Allow: /",
         "",
-        "# Block pure training / bulk scraping bots",
+        "User-agent: Perplexity-User",
+        "Allow: /",
+        "",
+        "User-agent: Claude-SearchBot",
+        "Allow: /",
+        "",
+        "User-agent: Claude-User",
+        "Allow: /",
+        "",
+        "# Block pure bulk scraping / third-party SEO crawlers",
         "User-agent: Bytespider",
         "Disallow: /",
         "",
         "User-agent: CCBot",
-        "Disallow: /",
-        "",
-        "User-agent: GPTBot",
-        "Disallow: /",
-        "",
-        "User-agent: Google-Extended",
-        "Disallow: /",
-        "",
-        "User-agent: ClaudeBot",
-        "Disallow: /",
-        "",
-        "User-agent: anthropic-ai",
-        "Disallow: /",
-        "",
-        "User-agent: Amazonbot",
-        "Disallow: /",
-        "",
-        "User-agent: PetalBot",
         "Disallow: /",
         "",
         "User-agent: AhrefsBot",
@@ -1292,6 +1530,7 @@ def main() -> int:
         "User-agent: *",
         "Allow: /",
         f"Sitemap: {SITE_URL}/sitemap.xml",
+        f"# AI Index: {SITE_URL}/llms.txt",
         "",
     ])
     (DIST_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8")
