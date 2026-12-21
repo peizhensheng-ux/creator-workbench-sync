@@ -20,9 +20,9 @@ videoEmbedUrl: ""
 
 ## クイックピック：2026年クリスマスのおすすめガジェットギフト
 
-* **総合ベスト:** **Logitech MX Master 3S ($99.99)** — macOSとWindowsの両方で仕事やスプレッドシート、編集作業に活躍し、静音クリックで共有スペースも穏やかに保てます。[Amazonで価格を確認](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
-* **コスパベスト:** **UGREEN Nexode 100W GaN Charger ($59.99)** — ノートPC・スマホ・イヤホンを同時に充電でき、靴下に入るような手頃な価格帯も魅力です。[Amazonで価格を確認](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
-* **奮発ギフトベスト:** **Insta360 GO 3S ($399.99)** — 親指サイズの4Kハンズフリー撮影とAppleの「探す」対応で、旅行やペット、家族の思い出を残せます。[Insta360で価格を確認](https://www.insta360.com/sal/go-3s)
+* **総合ベスト:** **[Logitech MX Master 3S](/ja/guides/logitech-mx-master-3s-review-video-kit/) ($99.99)** — macOSとWindowsの両方で仕事やスプレッドシート、編集作業に活躍し、静音クリックで共有スペースも穏やかに保てます。[Amazonで価格を確認](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
+* **コスパベスト:** **[UGREEN Nexode 100W](/ja/guides/ugreen-nexode-100w-gan-charger-review-video-kit/) GaN Charger ($59.99)** — ノートPC・スマホ・イヤホンを同時に充電でき、靴下に入るような手頃な価格帯も魅力です。[Amazonで価格を確認](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
+* **奮発ギフトベスト:** **[Insta360 GO 3S](/ja/guides/insta360-go-3s-review-video-kit/) ($399.99)** — 親指サイズの4Kハンズフリー撮影とAppleの「探す」対応で、旅行やペット、家族の思い出を残せます。[Insta360で価格を確認](https://www.insta360.com/sal/go-3s)
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 
@@ -83,7 +83,7 @@ videoEmbedUrl: ""
 
 ## 用途別おすすめまとめ
 
-* **ランニング・ウォーキング・マインドフルネス音声向け:** 屋外でも周囲の状況を把握でき、独自ケーブルの煩わしさもない **Shokz OpenRun Pro 2 ($179.95)** がおすすめです。
+* **ランニング・ウォーキング・マインドフルネス音声向け:** 屋外でも周囲の状況を把握でき、独自ケーブルの煩わしさもない **[Shokz OpenRun Pro 2](/ja/guides/shokz-openrun-pro-2-review-video-kit/) ($179.95)** がおすすめです。
 * **リモートワーク・表計算・編集作業向け:** 素早いスクロールと静音クリックのために **Logitech MX Master 3S ($99.99)**（できれば濃いめのカラー）を選びましょう。
 * **$50〜$70の実用ギフト向け:** いくつもの単機能プラグをまとめるなら **UGREEN Nexode 100W GaN Charger ($59.99)** が手軽です。
 * **Apple＆トラベルミニマリスト向け:** スマホ・ウォッチ・イヤホンをまとめて持ち歩くなら **Anker MagGo 3-in-1 Charging Station Qi2 ($109.99)** を検討してみてください。

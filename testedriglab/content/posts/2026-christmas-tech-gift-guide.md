@@ -20,9 +20,9 @@ Buying tech gifts for Christmas is risky because novelty fades fast and half-bak
 
 ## Quick Picks: Top Christmas Tech Gifts (2026)
 
-* **Best Overall:** **Logitech MX Master 3S ($99.99)** — Useful across macOS and Windows for work, spreadsheets, and editing, with quiet clicks that keep shared spaces peaceful. [Check Price on Amazon](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
-* **Best Value:** **UGREEN Nexode 100W GaN Charger ($59.99)** — Powers a laptop, phone, and earbuds at once at a sensible stocking-stuffer price point. [Check Price on Amazon](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
-* **Best Splurge:** **Insta360 GO 3S ($399.99)** — Thumb-sized 4K hands-free recording with Apple Find My support for travel, pets, and family moments. [Check Price on Insta360](https://www.insta360.com/sal/go-3s)
+* **Best Overall:** **[Logitech MX Master 3S](/guides/logitech-mx-master-3s-review-video-kit/) ($99.99)** — Useful across macOS and Windows for work, spreadsheets, and editing, with quiet clicks that keep shared spaces peaceful. [Check Price on Amazon](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
+* **Best Value:** **[UGREEN Nexode 100W](/guides/ugreen-nexode-100w-gan-charger-review-video-kit/) GaN Charger ($59.99)** — Powers a laptop, phone, and earbuds at once at a sensible stocking-stuffer price point. [Check Price on Amazon](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
+* **Best Splurge:** **[Insta360 GO 3S](/guides/insta360-go-3s-review-video-kit/) ($399.99)** — Thumb-sized 4K hands-free recording with Apple Find My support for travel, pets, and family moments. [Check Price on Insta360](https://www.insta360.com/sal/go-3s)
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 
@@ -83,7 +83,7 @@ We narrowed down dozens of holiday tech contenders using three practical rules:
 
 ## Recommendation by Use Case
 
-* **For Runners, Walkers & Mindfulness Audio:** Go with the **Shokz OpenRun Pro 2 ($179.95)** so they stay aware of surroundings outdoors and skip proprietary charging cables.
+* **For Runners, Walkers & Mindfulness Audio:** Go with the **[Shokz OpenRun Pro 2](/guides/shokz-openrun-pro-2-review-video-kit/) ($179.95)** so they stay aware of surroundings outdoors and skip proprietary charging cables.
 * **For Remote Work, Spreadsheets & Editing:** Pick the **Logitech MX Master 3S ($99.99)** (ideally in a darker finish) for fast scrolling and quiet clicks.
 * **For $50–$70 Practical Gifting:** Grab the **UGREEN Nexode 100W GaN Charger ($59.99)** to replace a tangle of single-purpose plugs.
 * **For Apple & Travel Minimalists:** Choose the **Anker MagGo 3-in-1 Charging Station Qi2 ($109.99)** if they carry phone, watch, and earbuds together.

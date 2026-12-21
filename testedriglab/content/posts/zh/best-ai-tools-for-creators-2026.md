@@ -38,4 +38,4 @@ coverImage: "/assets/covers/best-ai-tools-for-creators-2026.jpg"
 ## 哪些人现在不该为 AI 工具付费？
 
 - **如果你还没验证脚本钩子与选题需求，先别买付费 AI 视频生成器**——先从免费调研和清晰口播开始。
-- **如果你每月发文少于 8 篇，别买按月付费的 SEO 订阅**；像 NeuronWriter 这样在 **AppSumo** 上的一次性买断工具，第一个月就能回本。
+- **如果你每月发文少于 8 篇，别买按月付费的 SEO 订阅**；像 [NeuronWriter](/zh/guides/neuronwriter-review-video-kit/) 这样在 **AppSumo** 上的一次性买断工具，第一个月就能回本。

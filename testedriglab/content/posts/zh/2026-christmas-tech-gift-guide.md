@@ -20,9 +20,9 @@ videoEmbedUrl: ""
 
 ## 快速精选：2026 圣诞热门科技礼物
 
-* **综合最佳：** **Logitech MX Master 3S ($99.99)** —— 跨 macOS 和 Windows 都很顺手，适合办公、做表格和剪辑，静音按键还能让共享空间保持安静。[在 Amazon 查看价格](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
-* **高性价比：** **UGREEN Nexode 100W GaN Charger ($59.99)** —— 价格贴近实用的礼物档位，能同时给笔记本电脑、手机和耳机供电。[在 Amazon 查看价格](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
-* **奢华进阶：** **Insta360 GO 3S ($399.99)** —— 大拇指大小的 4K 免手持拍摄设备，支持 Apple Find My，适合旅行、拍宠物和记录家庭时刻。[在 Insta360 查看价格](https://www.insta360.com/sal/go-3s)
+* **综合最佳：** **[Logitech MX Master 3S](/zh/guides/logitech-mx-master-3s-review-video-kit/) ($99.99)** —— 跨 macOS 和 Windows 都很顺手，适合办公、做表格和剪辑，静音按键还能让共享空间保持安静。[在 Amazon 查看价格](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
+* **高性价比：** **[UGREEN Nexode 100W](/zh/guides/ugreen-nexode-100w-gan-charger-review-video-kit/) GaN Charger ($59.99)** —— 价格贴近实用的礼物档位，能同时给笔记本电脑、手机和耳机供电。[在 Amazon 查看价格](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
+* **奢华进阶：** **[Insta360 GO 3S](/zh/guides/insta360-go-3s-review-video-kit/) ($399.99)** —— 大拇指大小的 4K 免手持拍摄设备，支持 Apple Find My，适合旅行、拍宠物和记录家庭时刻。[在 Insta360 查看价格](https://www.insta360.com/sal/go-3s)
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 
@@ -83,7 +83,7 @@ videoEmbedUrl: ""
 
 ## 按使用场景推荐
 
-* **跑步、散步与正念音频：** 选 **Shokz OpenRun Pro 2 ($179.95)**，既能在户外留意周围环境，又不用再带专用充电线。
+* **跑步、散步与正念音频：** 选 **[Shokz OpenRun Pro 2](/zh/guides/shokz-openrun-pro-2-review-video-kit/) ($179.95)**，既能在户外留意周围环境，又不用再带专用充电线。
 * **远程办公、表格与剪辑：** 选 **Logitech MX Master 3S ($99.99)**（深色款更省心），滚轮效率高，按键也安静。
 * **$50–$70 务实送礼：** 选 **UGREEN Nexode 100W GaN Charger ($59.99)**，帮对方精简一堆零散充电头。
 * **苹果与极简差旅党：** 如果对方平时手机、手表和耳机一起带出门，选 **Anker MagGo 3-in-1 Charging Station Qi2 ($109.99)**。

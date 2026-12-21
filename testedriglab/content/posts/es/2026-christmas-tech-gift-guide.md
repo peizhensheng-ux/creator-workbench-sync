@@ -20,9 +20,9 @@ Comprar regalos tecnológicos para Navidad es arriesgado porque la novedad pasa 
 
 ## Selecciones rápidas: mejores regalos tecnológicos de Navidad (2026)
 
-* **Mejor en general:** **Logitech MX Master 3S ($99.99)** — Útil en macOS y Windows para trabajo, hojas de cálculo y edición, con clics silenciosos que mantienen la paz en espacios compartidos. [Ver precio en Amazon](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
-* **Mejor relación calidad-precio:** **UGREEN Nexode 100W GaN Charger ($59.99)** — Carga un portátil, un teléfono y unos auriculares a la vez con un precio sensato para rellenar el calcetín navideño. [Ver precio en Amazon](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
-* **Mejor capricho:** **Insta360 GO 3S ($399.99)** — Grabación en 4K manos libres del tamaño de un pulgar con compatibilidad con Apple Find My para viajes, mascotas y momentos familiares. [Ver precio en Insta360](https://www.insta360.com/sal/go-3s)
+* **Mejor en general:** **[Logitech MX Master 3S](/es/guides/logitech-mx-master-3s-review-video-kit/) ($99.99)** — Útil en macOS y Windows para trabajo, hojas de cálculo y edición, con clics silenciosos que mantienen la paz en espacios compartidos. [Ver precio en Amazon](https://amazon.com/dp/B09HM94VDS?tag=testedriglab-20)
+* **Mejor relación calidad-precio:** **[UGREEN Nexode 100W](/es/guides/ugreen-nexode-100w-gan-charger-review-video-kit/) GaN Charger ($59.99)** — Carga un portátil, un teléfono y unos auriculares a la vez con un precio sensato para rellenar el calcetín navideño. [Ver precio en Amazon](https://amazon.com/dp/B091Z6JTNQ?tag=testedriglab-20)
+* **Mejor capricho:** **[Insta360 GO 3S](/es/guides/insta360-go-3s-review-video-kit/) ($399.99)** — Grabación en 4K manos libres del tamaño de un pulgar con compatibilidad con Apple Find My para viajes, mascotas y momentos familiares. [Ver precio en Insta360](https://www.insta360.com/sal/go-3s)
 
 🎥 `[VIDEO EMBED: 在此处嵌入配套 YouTube 评测视频]`
 
@@ -83,7 +83,7 @@ Filtramos docenas de candidatos tecnológicos navideños aplicando tres reglas p
 
 ## Recomendación según el caso de uso
 
-* **Para corredores, caminantes y audio de mindfulness:** Elige los **Shokz OpenRun Pro 2 ($179.95)** para que mantengan la atención en su entorno al aire libre y se olviden de los cables de carga propietarios.
+* **Para corredores, caminantes y audio de mindfulness:** Elige los **[Shokz OpenRun Pro 2](/es/guides/shokz-openrun-pro-2-review-video-kit/) ($179.95)** para que mantengan la atención en su entorno al aire libre y se olviden de los cables de carga propietarios.
 * **Para teletrabajo, hojas de cálculo y edición:** Quédate con el **Logitech MX Master 3S ($99.99)** (a ser posible en un acabado más oscuro) para desplazarte rápido y hacer clics silenciosos.
 * **Para regalos prácticos de $50–$70:** Hazte con el **UGREEN Nexode 100W GaN Charger ($59.99)** para sustituir un enredo de cargadores de un solo uso.
 * **Para minimalistas de Apple y viajes:** Opta por el **Anker MagGo 3-in-1 Charging Station Qi2 ($109.99)** si llevan teléfono, reloj y auriculares juntos.
