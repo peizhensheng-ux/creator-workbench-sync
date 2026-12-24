@@ -1,9 +1,17 @@
 # 对话同步索引（Office Windows ↔ GitHub ↔ Home Mac）
 
-最后同步时间：2026-12-23 17:50:01
+最后同步时间：2026-12-24 17:40:21
 
 | 日期 | 对话 ID | 首句摘要 | 消息数 | 链接 |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 | `c2554141` | 这是什么情况，你能修复一下吗 | 415 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
+| 2026-12-24 | `bb995c6b` | bb995c6b | 4 | [bb995c6b.md](conversations/2026-12-24/bb995c6b.md) |
+| 2026-12-24 | `7b12a0af` | CapCut（国际版剪映）的 AI 积分（AI Credits），就是用来抵扣它内置的高级 AI 生 | 14 | [7b12a0af.md](conversations/2026-12-24/7b12a0af.md) |
+| 2026-12-24 | `1f5ec898` | 1f5ec898 | 2 | [1f5ec898.md](conversations/2026-12-24/1f5ec898.md) |
+| 2026-12-24 | `a06b2d47` | a06b2d47 | 1 | [a06b2d47.md](conversations/2026-12-24/a06b2d47.md) |
+| 2026-12-24 | `aec79334` | aec79334 | 1 | [aec79334.md](conversations/2026-12-24/aec79334.md) |
+| 2026-12-24 | `ec1c527e` | ec1c527e | 1 | [ec1c527e.md](conversations/2026-12-24/ec1c527e.md) |
+| 2026-12-24 | `68d72cee` | 68d72cee | 2 | [68d72cee.md](conversations/2026-12-24/68d72cee.md) |
 | 2026-12-22 | `9258bf54` | 9258bf54 | 2 | [9258bf54.md](conversations/2026-12-22/9258bf54.md) |
 | 2026-12-22 | `69f39de3` | 69f39de3 | 1 | [69f39de3.md](conversations/2026-12-22/69f39de3.md) |
 | 2026-12-22 | `a181c12b` | a181c12b | 1 | [a181c12b.md](conversations/2026-12-22/a181c12b.md) |
@@ -39,7 +47,6 @@
 | 2026-12-22 | `438aa1fc` | 438aa1fc | 1 | [438aa1fc.md](conversations/2026-12-22/438aa1fc.md) |
 | 2026-12-22 | `0023787a` | 0023787a | 1 | [0023787a.md](conversations/2026-12-22/0023787a.md) |
 | 2026-12-22 | `52fbdb32` | 52fbdb32 | 1 | [52fbdb32.md](conversations/2026-12-22/52fbdb32.md) |
-| 2026-12-14 | `c2554141` | 这是什么情况，你能修复一下吗 | 334 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
 | 2026-12-18 | `55cea8c0` | 你导出的这份 Awin 目录非常有价值！我帮你把里面 895 个商家按 **`testedrigla | 39 | [55cea8c0.md](conversations/2026-12-18/55cea8c0.md) |
 | 2026-12-21 | `11590440` | 我怎么切换账号 | 79 | [11590440.md](conversations/2026-12-21/11590440.md) |
 | 2026-12-21 | `f2a035d3` | 把 output/taoist-breath-and-tongue-reset 自动发到 Pinte | 46 | [f2a035d3.md](conversations/2026-12-21/f2a035d3.md) |
@@ -62,26 +69,26 @@
 | 2026-12-19 | `74012c5e` | 我现在有这么多需要运营的自媒体，主要是发布视频和图文，宣传道家冥想，积攒粉丝，售卖课程 | 123 | [74012c5e.md](conversations/2026-12-19/74012c5e.md) |
 | 2026-12-19 | `43d5564c` | bytebot 你看看github上有没有这个应用，是一个能全自动控制电脑的 | 20 | [43d5564c.md](conversations/2026-12-19/43d5564c.md) |
 | 2026-12-19 | `913414a7` | 你从仓库更新一下对话看看昨天做到哪里了 | 44 | [913414a7.md](conversations/2026-12-19/913414a7.md) |
-| 2026-12-23 | `cb6117e1` | cb6117e1 | 3 | [cb6117e1.md](conversations/2026-12-23/cb6117e1.md) |
-| 2026-12-23 | `a9795875` | a9795875 | 5 | [a9795875.md](conversations/2026-12-23/a9795875.md) |
+| 2026-12-24 | `cb6117e1` | cb6117e1 | 3 | [cb6117e1.md](conversations/2026-12-24/cb6117e1.md) |
+| 2026-12-24 | `a9795875` | a9795875 | 5 | [a9795875.md](conversations/2026-12-24/a9795875.md) |
 | 2026-12-18 | `40e580cf` | 这会是不是要填写支付信息 | 93 | [40e580cf.md](conversations/2026-12-18/40e580cf.md) |
-| 2026-12-23 | `9cc241c7` | 9cc241c7 | 1 | [9cc241c7.md](conversations/2026-12-23/9cc241c7.md) |
-| 2026-12-23 | `54a37966` | 54a37966 | 2 | [54a37966.md](conversations/2026-12-23/54a37966.md) |
-| 2026-12-23 | `0f9764d1` | 0f9764d1 | 1 | [0f9764d1.md](conversations/2026-12-23/0f9764d1.md) |
-| 2026-12-23 | `a64f7248` | a64f7248 | 1 | [a64f7248.md](conversations/2026-12-23/a64f7248.md) |
-| 2026-12-23 | `fbceff9b` | fbceff9b | 1 | [fbceff9b.md](conversations/2026-12-23/fbceff9b.md) |
-| 2026-12-23 | `c3d03a25` | c3d03a25 | 1 | [c3d03a25.md](conversations/2026-12-23/c3d03a25.md) |
-| 2026-12-23 | `6931acb4` | 6931acb4 | 1 | [6931acb4.md](conversations/2026-12-23/6931acb4.md) |
-| 2026-12-23 | `e2e4ab90` | e2e4ab90 | 1 | [e2e4ab90.md](conversations/2026-12-23/e2e4ab90.md) |
-| 2026-12-23 | `eb4677dd` | eb4677dd | 1 | [eb4677dd.md](conversations/2026-12-23/eb4677dd.md) |
-| 2026-12-23 | `38d361cd` | 38d361cd | 1 | [38d361cd.md](conversations/2026-12-23/38d361cd.md) |
+| 2026-12-24 | `9cc241c7` | 9cc241c7 | 1 | [9cc241c7.md](conversations/2026-12-24/9cc241c7.md) |
+| 2026-12-24 | `54a37966` | 54a37966 | 2 | [54a37966.md](conversations/2026-12-24/54a37966.md) |
+| 2026-12-24 | `0f9764d1` | 0f9764d1 | 1 | [0f9764d1.md](conversations/2026-12-24/0f9764d1.md) |
+| 2026-12-24 | `a64f7248` | a64f7248 | 1 | [a64f7248.md](conversations/2026-12-24/a64f7248.md) |
+| 2026-12-24 | `fbceff9b` | fbceff9b | 1 | [fbceff9b.md](conversations/2026-12-24/fbceff9b.md) |
+| 2026-12-24 | `c3d03a25` | c3d03a25 | 1 | [c3d03a25.md](conversations/2026-12-24/c3d03a25.md) |
+| 2026-12-24 | `6931acb4` | 6931acb4 | 1 | [6931acb4.md](conversations/2026-12-24/6931acb4.md) |
+| 2026-12-24 | `e2e4ab90` | e2e4ab90 | 1 | [e2e4ab90.md](conversations/2026-12-24/e2e4ab90.md) |
+| 2026-12-24 | `eb4677dd` | eb4677dd | 1 | [eb4677dd.md](conversations/2026-12-24/eb4677dd.md) |
+| 2026-12-24 | `38d361cd` | 38d361cd | 1 | [38d361cd.md](conversations/2026-12-24/38d361cd.md) |
 | 2026-12-17 | `b662e34e` | apple链接上无线充电器后为啥隔一段时间就有提示音 | 2 | [b662e34e.md](conversations/2026-12-17/b662e34e.md) |
 | 2026-12-17 | `c5b6da86` | 请用 Hostinger Connector 把 C:\Users\Lenovo\.gemini\a | 4 | [c5b6da86.md](conversations/2026-12-17/c5b6da86.md) |
 | 2026-12-16 | `835dfb75` | “请帮我清理并提取当前工作区里的 2026 年公司发文资料，按以下步骤写 Python 脚本并直接在 | 15 | [835dfb75.md](conversations/2026-12-16/835dfb75.md) |
 | 2026-12-16 | `907e83db` | https://itoolab.com/unlock-iphone/ 你看看我用这个可以解锁不 | 7 | [907e83db.md](conversations/2026-12-16/907e83db.md) |
 | 2026-12-16 | `f5052f66` | Antigravity is now available to Google Workspace a | 2 | [f5052f66.md](conversations/2026-12-16/f5052f66.md) |
 | 2026-12-15 | `06f582e7` | https://x.com/KobeissiLetter/status/21321427219932 | 13 | [06f582e7.md](conversations/2026-12-15/06f582e7.md) |
-| 2026-12-23 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-23/ab2d4dd2.md) |
+| 2026-12-24 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-24/ab2d4dd2.md) |
 | 2026-12-15 | `778e2367` | 按照这个视频来部署我自己的 | 42 | [778e2367.md](conversations/2026-12-15/778e2367.md) |
 | 2026-12-14 | `21aee88f` | 你怎么没有汉化 | 4 | [21aee88f.md](conversations/2026-12-14/21aee88f.md) |
 | 2026-11-19 | `17581b2c` | 你帮我下载安装google gmini | 5 | [17581b2c.md](conversations/2026-11-19/17581b2c.md) |
