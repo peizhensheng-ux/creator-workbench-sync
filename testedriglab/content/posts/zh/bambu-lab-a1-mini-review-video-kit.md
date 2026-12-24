@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "/assets/covers/bambu-lab-a1-mini-review-video-kit.jpg"
 videoEmbedUrl: ""
 ---
 **FTC 联盟营销披露：** TestedRigLab 由读者支持提供运营。当你通过本页链接购买时，我们可能会获得联盟佣金，但不会增加你的购买成本——通常通过 Bambu Lab 联盟计划或合作零售商获得约 5%–8% 的佣金。我们会交叉核对用户反馈、论坛帖子和买家投诉，让推荐保持客观务实。

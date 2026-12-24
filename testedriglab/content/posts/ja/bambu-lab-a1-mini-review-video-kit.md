@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "/assets/covers/bambu-lab-a1-mini-review-video-kit.jpg"
 videoEmbedUrl: ""
 ---
 **FTCアフィリエイト開示:** TestedRigLabは読者の皆さまのサポートによって運営されています。本ページのリンクからご購入いただくと、追加費用なしでアフィリエイト報酬（通常、Bambu Labアフィリエイトプログラムまたは提携小売店を通じて5%〜8%）を得ることがあります。おすすめ機種を現実的かつ信頼性の高いものにするため、実際のユーザーレポート、フォーラムの投稿、購入者の不満点なども照らし合わせて確認しています。

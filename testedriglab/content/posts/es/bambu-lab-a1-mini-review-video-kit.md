@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "/assets/covers/bambu-lab-a1-mini-review-video-kit.jpg"
 videoEmbedUrl: ""
 ---
 **Aviso de afiliación de la FTC:** TestedRigLab se financia con el apoyo de sus lectores. Cuando compras a través de los enlaces de esta página, podemos ganar una comisión de afiliado sin costo adicional para ti, normalmente de entre el 5 % y el 8 % a través del Programa de Afiliados de Bambu Lab o comercios asociados. Contrastamos opiniones de propietarios, hilos en foros y quejas de compradores para mantener nuestras recomendaciones con los pies en la tierra.

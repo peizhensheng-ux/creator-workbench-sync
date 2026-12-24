@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min read"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "/assets/covers/bambu-lab-a1-mini-review-video-kit.jpg"
 videoEmbedUrl: ""
 ---
 **FTC Affiliate Disclosure:** TestedRigLab is reader-supported. When you buy through links on this page, we may earn an affiliate commission at no extra cost to you—typically 5%–8% via the Bambu Lab Affiliate Program or partner retailers. We cross-check owner reports, forum threads, and buyer complaints to keep recommendations grounded.

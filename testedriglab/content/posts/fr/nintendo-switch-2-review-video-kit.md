@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "/assets/covers/nintendo-switch-2-review-video-kit.jpg"
 videoEmbedUrl: ""
 ---
 **Divulgation d'affiliation FTC :** TestedRigLab est une publication de tests indépendante. Lorsque vous achetez via les liens de cette page, nous pouvons percevoir une petite commission d'affiliation sans frais supplémentaires pour vous — généralement de 1 % à 3 % sur l'électronique via Amazon Associates (`testedriglab-20`). Nos recommandations reflètent des retours d'acheteurs recoupés et des compromis concrets, jamais des placements payants.

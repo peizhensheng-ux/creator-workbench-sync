@@ -7,7 +7,7 @@ updatedAt: "2026-12-17"
 readTime: "6 min"
 featured: "true"
 affiliateDisclosure: true
-coverImage: ""
+coverImage: "/assets/covers/nintendo-switch-2-review-video-kit.jpg"
 videoEmbedUrl: ""
 ---
 **FTC 联属网络营销披露：** TestedRigLab 是一个独立的评测媒体。当您通过本页面上的链接购买时，我们可能会赚取少量的联属网络营销佣金，且无需您支付额外费用——通过 Amazon Associates 购买电子产品通常为 1% 至 3%。我们的推荐反映了交叉验证的买家反馈和权衡考量，绝不接受付费排位。

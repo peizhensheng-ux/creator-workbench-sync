@@ -434,7 +434,7 @@ def load_markdown_posts_for_lang(lang_code: str) -> list[dict]:
         if not subtitle:
             for ln in body.splitlines():
                 t = ln.strip()
-                if not t or t.startswith("#") or t.startswith(">") or t.startswith("|") or t.startswith("*") or t.startswith("-") or t == "---":
+                if not t or t.startswith("#") or t.startswith(">") or t.startswith("|") or t.startswith("*") or t.startswith("-") or t.startswith("![") or t == "---":
                     continue
                 plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t)
                 plain = re.sub(r"[*_`]", "", plain).strip()
@@ -619,7 +619,7 @@ def render_layout(
   <link rel="canonical" href="{esc(canonical)}" />
   {" ".join(hreflang_links)}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="/assets/style.css?v=20261213a" />
+  <link rel="stylesheet" href="/assets/style.css?v=20261224a" />
   <meta property="og:site_name" content="{SITE_NAME}" />
   <meta property="og:type" content="{'article' if '/guides/' in rel_path else 'website'}" />
   <meta property="og:title" content="{esc(title)}" />
@@ -728,10 +728,17 @@ def render_card(loc: dict, article: dict) -> str:
             )
         )
     )
+    card_img_src = cover_src
+    card_w, card_h = 1280, 720
+    if cover_src.startswith("/assets/covers/") and not cover_src.startswith("/assets/covers/thumbs/"):
+        thumb_name = Path(cover_src).name
+        if (COVERS_DIR / "thumbs" / thumb_name).exists():
+            card_img_src = f"/assets/covers/thumbs/{thumb_name}"
+            card_w, card_h = 640, 360
     return f"""
     <article class="guide-card" data-category="{esc(article['category'])}">
       <a class="guide-card-cover" href="{esc(href)}">
-        <img src="{esc(cover_src)}" alt="{esc(article['coverAlt'])}" width="1280" height="720" loading="lazy" />
+        <img src="{esc(card_img_src)}" alt="{esc(article['coverAlt'])}" width="{card_w}" height="{card_h}" loading="lazy" />
       </a>
       <div class="guide-card-body">
         <div class="guide-card-meta">
