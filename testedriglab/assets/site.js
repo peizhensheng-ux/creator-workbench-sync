@@ -30,6 +30,29 @@
     searchInput.addEventListener('input', applyFilters);
   }
 
+  // Homepage sort toggle (Popular vs Newest)
+  const sortSelect = document.getElementById('guide-sort');
+  const grid = document.querySelector('.guides-grid');
+  if (sortSelect && grid) {
+    sortSelect.addEventListener('change', () => {
+      const mode = sortSelect.value;
+      const items = Array.from(grid.querySelectorAll('.guide-card'));
+      items.sort((a, b) => {
+        const popA = Number(a.getAttribute('data-pop') || 0);
+        const popB = Number(b.getAttribute('data-pop') || 0);
+        const dateA = a.getAttribute('data-date') || '';
+        const dateB = b.getAttribute('data-date') || '';
+        if (mode === 'newest') {
+          if (dateB !== dateA) return dateB.localeCompare(dateA);
+          return popB - popA;
+        }
+        if (popB !== popA) return popB - popA;
+        return dateB.localeCompare(dateA);
+      });
+      items.forEach((el) => grid.appendChild(el));
+    });
+  }
+
   // Language switcher navigation
   const langSelect = document.getElementById('lang-select');
   if (langSelect) {

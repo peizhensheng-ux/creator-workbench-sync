@@ -68,6 +68,55 @@ CATEGORY_SLUGS = [
 ]
 CATEGORY_ORDER = {slug: i for i, slug in enumerate(CATEGORY_SLUGS)}
 
+POPULARITY_SCORE: dict[str, int] = {
+    # Top 9 flagship picks (rows 1-3)
+    "dji-osmo-pocket-3-review-video-kit": 100,
+    "sony-wh-1000xm5-review-video-kit": 99,
+    "logitech-mx-master-3s-review-video-kit": 98,
+    "bose-quietcomfort-ultra-headphones-2nd-gen-review-video-kit": 97,
+    "nintendo-switch-2-review-video-kit": 96,
+    "bambu-lab-a1-mini-review-video-kit": 95,
+    "keychron-q1-max-review-video-kit": 94,
+    "ringconn-gen-3-review-video-kit": 93,
+    "fujifilm-instax-mini-evo-review-video-kit": 92,
+    # High-demand second tier
+    "oura-ring-4-review-video-kit": 85,
+    "anker-prime-power-bank-20k-220w-black-myth-review-video-kit": 84,
+    "anker-prime-charger-250w-6-ports-ganprime-review-video-kit": 83,
+    "shokz-openrun-pro-2-review-video-kit": 82,
+    "insta360-go-3s-review-video-kit": 81,
+    "ember-mug-2-review-video-kit": 80,
+    "elevenlabs-ai-voice-review-video-kit": 79,
+    "heygen-ai-video-review-video-kit": 78,
+    "ugreen-nexode-100w-gan-charger-review-video-kit": 77,
+    "theragun-sense-review-video-kit": 76,
+    "rayneo-air-3s-review-video-kit": 75,
+    "jbl-go-4-review-video-kit": 74,
+    "loop-switch-2-review-video-kit": 73,
+    "apple-airtag-2nd-gen-review-video-kit": 72,
+    "best-ai-tools-for-creators-2026": 71,
+    # Demote outdated seasonal & duplicate test posts
+    "2026-christmas-tech-gift-guide": -10,
+    "anker-christmas-deals-2026-review": -15,
+    "top-5-picks-anker-vs-anker-vs-anker-vs-anker": -30,
+}
+
+SORT_LABELS: dict[str, tuple[str, str]] = {
+    "en": ("🔥 Most Popular", "🕒 Newest First"),
+    "zh": ("🔥 热门推荐", "🕒 最新发布"),
+    "fr": ("🔥 Populaires", "🕒 Plus récents"),
+    "es": ("🔥 Populares", "🕒 Más recientes"),
+    "ja": ("🔥 人気順", "🕒 新着順"),
+}
+
+
+def date_sort_num(d: str) -> int:
+    digits = re.sub(r"[^0-9]", "", d or "")
+    try:
+        return int(digits[:8]) if len(digits) >= 8 else 0
+    except ValueError:
+        return 0
+
 EXTRA_CATEGORY_META = {
     "holiday-gifts": {
         "en": {"nav": "Holiday Gifts", "name": "Holiday Gift Guides", "description": "Curated seasonal tech and creator gift guides backed by real buyer pros, hidden flaws, and budget tiers."},
@@ -701,7 +750,7 @@ def render_layout(
     </div>
   </footer>
 
-  <script src="/assets/site.js?v=20261212b" defer></script>
+  <script src="/assets/site.js?v=20261225a" defer></script>
 </body>
 </html>
 """
@@ -735,8 +784,9 @@ def render_card(loc: dict, article: dict) -> str:
         if (COVERS_DIR / "thumbs" / thumb_name).exists():
             card_img_src = f"/assets/covers/thumbs/{thumb_name}"
             card_w, card_h = 640, 360
+    pop_score = POPULARITY_SCORE.get(article["slug"], 50)
     return f"""
-    <article class="guide-card" data-category="{esc(article['category'])}">
+    <article class="guide-card" data-category="{esc(article['category'])}" data-date="{esc(article['updatedDate'])}" data-pop="{pop_score}">
       <a class="guide-card-cover" href="{esc(href)}">
         <img src="{esc(card_img_src)}" alt="{esc(article['coverAlt'])}" width="{card_w}" height="{card_h}" loading="lazy" />
       </a>
@@ -1177,7 +1227,8 @@ def render_homepage(loc: dict, all_locales: list[dict], articles: list[dict]) ->
     cards = "".join(render_card(loc, a) for a in articles)
 
     ui = get_ui(loc)
-    featured_posts = [a for a in articles if a.get("featured") or a["category"] in ("holiday-gifts", "ai-tools")][:2]
+    featured_posts = articles[:2]
+    sort_pop_label, sort_new_label = SORT_LABELS.get(loc["code"], SORT_LABELS["en"])
     featured_html = ""
     if featured_posts:
         fcards = []
@@ -1214,7 +1265,13 @@ def render_homepage(loc: dict, all_locales: list[dict], articles: list[dict]) ->
       <section aria-label="Filter buying guides">
         <div class="filter-bar">
           <div class="category-pills">{"".join(pills)}</div>
-          <input type="search" id="guide-search" class="search-input" placeholder="{esc(hm['searchPlaceholder'])}" aria-label="{esc(hm['searchPlaceholder'])}" />
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <select id="guide-sort" class="search-input" style="max-width:170px;" aria-label="Sort guides">
+              <option value="popular">{esc(sort_pop_label)}</option>
+              <option value="newest">{esc(sort_new_label)}</option>
+            </select>
+            <input type="search" id="guide-search" class="search-input" placeholder="{esc(hm['searchPlaceholder'])}" aria-label="{esc(hm['searchPlaceholder'])}" />
+          </div>
         </div>
         <div class="guides-grid">{cards}</div>
       </section>
@@ -1425,7 +1482,7 @@ def main() -> int:
             lang_articles.append(data)
         lang_md_posts = load_markdown_posts_for_lang(code)
         lang_articles.extend(lang_md_posts)
-        lang_articles.sort(key=lambda a: (CATEGORY_ORDER.get(a["category"], 99), a["slug"]))
+        lang_articles.sort(key=lambda a: (-POPULARITY_SCORE.get(a["slug"], 50), -date_sort_num(a.get("updatedDate", "")), a["slug"]))
         articles_by_lang[code] = lang_articles
 
     if all_errors:
