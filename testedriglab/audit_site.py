@@ -34,6 +34,8 @@ def main() -> int:
             issues.append(f"BROKEN_IMAGE_TAG: {rel}")
         if "[VIDEO EMBED:" in text:
             issues.append(f"LEAKED_VIDEO_PLACEHOLDER: {rel}")
+        if re.search(r"<p>#{4,6}\s+", text):
+            issues.append(f"LEAKED_MARKDOWN_HEADING: {rel}")
         if "<title></title>" in text or "<title>" not in text:
             issues.append(f"MISSING_TITLE: {rel}")
         if 'name="description"' not in text:

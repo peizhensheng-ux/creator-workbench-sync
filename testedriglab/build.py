@@ -54,7 +54,8 @@ def build_org_entity() -> dict:
 IMPACT_SITE_VERIFICATION = "6d4f8a95-21c2-45a8-addc-d7539ec25cd9"
 PARTNERBOOST_VERIFY_CODE = "32dc01246faccb7f5b3cad5016dd5033"
 GSC_VERIFICATION_CONTENT = ""
-GA4_MEASUREMENT_ID = ""
+GA4_MEASUREMENT_ID = "G-SG0GX2VXS5"
+CLARITY_PROJECT_ID = "zvso3ou8hm"
 CF_ANALYTICS_TOKEN = ""
 
 LOCALE_CODES = ["en", "zh", "fr", "es", "ja"]
@@ -95,10 +96,12 @@ POPULARITY_SCORE: dict[str, int] = {
     "loop-switch-2-review-video-kit": 73,
     "apple-airtag-2nd-gen-review-video-kit": 72,
     "best-ai-tools-for-creators-2026": 71,
-    # Demote outdated seasonal & duplicate test posts
+    # Demote outdated seasonal posts
     "2026-christmas-tech-gift-guide": -10,
-    "anker-christmas-deals-2026-review": -15,
-    "top-5-picks-anker-vs-anker-vs-anker-vs-anker": -30,
+}
+
+HOMEPAGE_HIDDEN_SLUGS: set[str] = {
+    "2026-christmas-tech-gift-guide",
 }
 
 SORT_LABELS: dict[str, tuple[str, str]] = {
@@ -282,7 +285,7 @@ def extract_faqs_from_markdown(md_text: str) -> list[dict]:
     return faqs
 
 
-def render_markdown_with_toc(md_text: str, prefix: str = "", valid_slugs: set[str] | None = None) -> tuple[str, list[tuple[str, str]]]:
+def render_markdown_with_toc(md_text: str, prefix: str = "", valid_slugs: set[str] | None = None, hero_cover: str = "") -> tuple[str, list[tuple[str, str]]]:
     lines = md_text.splitlines()
     out: list[str] = []
     toc: list[tuple[str, str]] = []
@@ -347,9 +350,11 @@ def render_markdown_with_toc(md_text: str, prefix: str = "", valid_slugs: set[st
                 continue
             if src_u.startswith("/") and not (ROOT / src_u.lstrip("/")).exists():
                 continue
+            if hero_cover and src_u == hero_cover:
+                continue
             src_esc = esc(src_u)
             cap = f"<figcaption>{alt_t}</figcaption>" if alt_t else ""
-            out.append(f'<figure class="md-figure" style="margin:20px 0;text-align:center;"><img src="{src_esc}" alt="{alt_t}" loading="lazy" style="max-width:100%;border-radius:12px;border:1px solid #e5e5e0;" />{cap}</figure>')
+            out.append(f'<figure class="md-figure" style="margin:24px 0;text-align:center;"><img src="{src_esc}" alt="{alt_t}" width="1280" height="720" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;" />{cap}</figure>')
         elif line.startswith("## "):
             sec_idx += 1
             heading = line[3:].strip()
@@ -358,6 +363,12 @@ def render_markdown_with_toc(md_text: str, prefix: str = "", valid_slugs: set[st
             out.append(f'<h2 id="{anchor}">{md_inline(heading, prefix, valid_slugs)}</h2>')
         elif line.startswith("### "):
             out.append(f"<h3>{md_inline(line[4:].strip(), prefix, valid_slugs)}</h3>")
+        elif line.startswith("#### "):
+            out.append(f"<h4>{md_inline(line[5:].strip(), prefix, valid_slugs)}</h4>")
+        elif line.startswith("##### "):
+            out.append(f"<h5>{md_inline(line[6:].strip(), prefix, valid_slugs)}</h5>")
+        elif line.startswith("###### "):
+            out.append(f"<h6>{md_inline(line[7:].strip(), prefix, valid_slugs)}</h6>")
         elif line.startswith("> "):
             out.append(f"<blockquote>{md_inline(line[2:].strip(), prefix, valid_slugs)}</blockquote>")
         elif line.strip() == "---":
@@ -650,6 +661,14 @@ def render_layout(
             f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
             f'gtag("js",new Date());gtag("config","{esc(GA4_MEASUREMENT_ID)}");</script>'
         )
+    if CLARITY_PROJECT_ID:
+        analytics_parts.append(
+            f'<script>(function(c,l,a,r,i,t,y){{'
+            f'c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};'
+            f't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;'
+            f'y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);'
+            f'}})(window,document,"clarity","script","{esc(CLARITY_PROJECT_ID)}");</script>'
+        )
     if CF_ANALYTICS_TOKEN:
         analytics_parts.append(
             f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
@@ -668,7 +687,7 @@ def render_layout(
   <link rel="canonical" href="{esc(canonical)}" />
   {" ".join(hreflang_links)}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="/assets/style.css?v=20261224a" />
+  <link rel="stylesheet" href="/assets/style.css?v=20261229b" />
   <meta property="og:site_name" content="{SITE_NAME}" />
   <meta property="og:type" content="{'article' if '/guides/' in rel_path else 'website'}" />
   <meta property="og:title" content="{esc(title)}" />
@@ -694,7 +713,7 @@ def render_layout(
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="{esc(loc_path(prefix, '/'))}" class="{'active' if active_nav == 'home' else ''}">{esc(nav['guides'])}</a>
-        <a href="{esc(loc_path(prefix, '/category/holiday-gifts/'))}" class="{'active' if active_nav == 'holiday-gifts' else ''}">🎄 {esc(nav['holidayGifts'])}</a>
+        <a href="{esc(loc_path(prefix, '/category/holiday-gifts/'))}" class="{'active' if active_nav == 'holiday-gifts' else ''}">{esc(nav['holidayGifts'])}</a>
         <a href="{esc(loc_path(prefix, '/category/ai-tools/'))}" class="{'active' if active_nav == 'ai-tools' else ''}">{esc(nav['aiTools'])}</a>
         <a href="{esc(loc_path(prefix, '/category/pc-components-cooling/'))}" class="{'active' if active_nav == 'pc-components-cooling' else ''}">{esc(nav['components'])}</a>
         <a href="{esc(loc_path(prefix, '/category/monitors-displays/'))}" class="{'active' if active_nav == 'monitors-displays' else ''}">{esc(nav['monitors'])}</a>
@@ -709,12 +728,6 @@ def render_layout(
           </select>
         </div>
       </nav>
-    </div>
-    <div class="subbar">
-      <div class="container subbar-inner">
-        <span>{esc(loc['subbarLeft'])}</span>
-        <span>{esc(loc['subbarRight'])}</span>
-      </div>
     </div>
   </header>
 
@@ -756,6 +769,17 @@ def render_layout(
 """
 
 
+def clean_card_title(title: str) -> str:
+    t = title or ""
+    t = re.sub(r"\s*&\s*Video Kit\b", "", t, flags=re.I)
+    t = re.sub(r"\s*与视频套件", "", t)
+    t = re.sub(r"\s*(?:&|et)\s*kit\s+vid[ée]o\b", "", t, flags=re.I)
+    t = re.sub(r"\s*y\s+kit\s+de\s+v[íi]deo\b", "", t, flags=re.I)
+    t = re.sub(r"\s*[&＆]\s*(?:ビデオ|動画)キット", "", t)
+    t = re.sub(r"\s{2,}", " ", t).strip(" :-–—")
+    return t or title
+
+
 def render_card(loc: dict, article: dict) -> str:
     prefix = loc["prefix"]
     href = loc_path(prefix, f"/guides/{article['slug']}/")
@@ -785,6 +809,7 @@ def render_card(loc: dict, article: dict) -> str:
             card_img_src = f"/assets/covers/thumbs/{thumb_name}"
             card_w, card_h = 640, 360
     pop_score = POPULARITY_SCORE.get(article["slug"], 50)
+    display_title = clean_card_title(article["title"])
     return f"""
     <article class="guide-card" data-category="{esc(article['category'])}" data-date="{esc(article['updatedDate'])}" data-pop="{pop_score}">
       <a class="guide-card-cover" href="{esc(href)}">
@@ -795,7 +820,7 @@ def render_card(loc: dict, article: dict) -> str:
           <span>{esc(cat_name)}</span>
           <span class="date">{esc(article['updatedDate'])}</span>
         </div>
-        <h3><a href="{esc(href)}">{esc(article['title'])}</a></h3>
+        <h3><a href="{esc(href)}">{esc(display_title)}</a></h3>
         <p>{esc(article['subtitle'])}</p>
         <div class="guide-card-footer">
           <span>{esc(article['readTime'])}</span>
@@ -1027,10 +1052,10 @@ def render_article_page(loc: dict, all_locales: list[dict], article: dict, relat
 
         <aside class="article-sidebar" aria-label="Guide Navigation and Top Pick">
           {sidebar_pick_html}
-          <div class="sidebar-card">
-            <h3>{esc(ui['onThisPage'])}</h3>
+          <details class="sidebar-card sidebar-group" open>
+            <summary>{esc(ui['onThisPage'])}</summary>
             <ul class="toc-list">{toc_html}</ul>
-          </div>
+          </details>
         </aside>
       </div>
 
@@ -1058,7 +1083,12 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
     art_t = loc["article"]
     ui = get_ui(loc)
     cat_name = loc["categories"][post["category"]]["name"]
-    body_html_md, toc_items = render_markdown_with_toc(post["markdownBody"], prefix=prefix, valid_slugs=valid_slugs)
+    hero_cover = post.get("coverImage") or (
+        f"/assets/covers/{post['slug']}.jpg"
+        if (COVERS_DIR / f"{post['slug']}.jpg").exists()
+        else ""
+    )
+    body_html_md, toc_items = render_markdown_with_toc(post["markdownBody"], prefix=prefix, valid_slugs=valid_slugs, hero_cover=hero_cover)
     toc_html = "".join(f'<li><a href="#{esc(aid)}">{esc(label)}</a></li>' for aid, label in toc_items)
     extracted_faqs = extract_faqs_from_markdown(post["markdownBody"])
 
@@ -1137,7 +1167,7 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
 
         <aside class="article-sidebar" aria-label="Guide Navigation">
           {sidebar_pick_html}
-          {f'<div class="sidebar-card"><h3>{esc(ui["onThisPage"])}</h3><ul class="toc-list">{toc_html}</ul></div>' if toc_html else ''}
+          {f'<details class="sidebar-card sidebar-group" open><summary>{esc(ui["onThisPage"])}</summary><ul class="toc-list">{toc_html}</ul></details>' if toc_html else ''}
         </aside>
       </div>
 
@@ -1218,33 +1248,23 @@ def render_markdown_post_page(loc: dict, all_locales: list[dict], post: dict, re
 def render_homepage(loc: dict, all_locales: list[dict], articles: list[dict]) -> str:
     prefix = loc["prefix"]
     hm = loc["home"]
-    pills = [f'<button type="button" class="pill active" data-filter-category="all">{esc(hm["allGuides"])} ({len(articles)})</button>']
+    home_articles = [a for a in articles if a["slug"] not in HOMEPAGE_HIDDEN_SLUGS]
+    pills = [f'<button type="button" class="pill active" data-filter-category="all">{esc(hm["allGuides"])} ({len(home_articles)})</button>']
     for slug in CATEGORY_SLUGS:
-        count = sum(1 for a in articles if a["category"] == slug)
+        count = sum(1 for a in home_articles if a["category"] == slug)
         pills.append(f'<button type="button" class="pill" data-filter-category="{slug}">{esc(loc["categories"][slug]["name"])} ({count})</button>')
 
-    stats_html = "".join(f"<div><strong>{esc(val)}</strong> {esc(label)}</div>" for val, label in hm["stats"])
-    cards = "".join(render_card(loc, a) for a in articles)
-
-    ui = get_ui(loc)
-    featured_posts = articles[:2]
+    stat_items = []
+    for idx, (val, label) in enumerate(hm["stats"]):
+        display_val = str(len(home_articles)) if idx == 0 else (str(len(CATEGORY_SLUGS)) if idx == 1 else val)
+        stat_items.append(
+            f'<div class="stat-item"><strong class="stat-value">{esc(display_val)}</strong>'
+            f'<span class="stat-label">{esc(label)}</span></div>'
+        )
+    stats_html = "".join(stat_items)
+    cards = "".join(render_card(loc, a) for a in home_articles)
     sort_pop_label, sort_new_label = SORT_LABELS.get(loc["code"], SORT_LABELS["en"])
     featured_html = ""
-    if featured_posts:
-        fcards = []
-        for fp in featured_posts:
-            is_holiday = fp["category"] == "holiday-gifts"
-            href = loc_path(prefix, f"/guides/{fp['slug']}/")
-            badge = ui["holidayBadge"] if is_holiday else ui["aiBadge"]
-            fcards.append(f"""
-            <div class="featured-card {'holiday' if is_holiday else ''}">
-              <span class="featured-badge">{badge}</span>
-              <h2><a href="{esc(href)}">{esc(fp['title'])}</a></h2>
-              <p>{esc(fp['subtitle'])}</p>
-              <div><a class="ref-btn" href="{esc(href)}">{esc(hm['readGuide'])}</a></div>
-            </div>
-            """)
-        featured_html = f'<section class="featured-strip" aria-label="Featured Seasonal and AI Guides">{"".join(fcards)}</section>'
 
     body = f"""
     <main class="container">
