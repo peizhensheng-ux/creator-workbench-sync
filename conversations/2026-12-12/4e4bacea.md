@@ -1,4 +1,4 @@
-# 对话记录 `4e4bacea`
+# [旧档-已合并] Monid与TikHub初始配置 (`4e4bacea`)
 
 - **Conversation ID**: `4e4bacea-5530-4b80-b587-c6d522e19998`
 - **日期**: 2026-12-12
@@ -1752,7 +1752,7 @@ Pinterest 这个平台你也给放进去，放到监测选品以及后面我要�
 
 ### 2. 怎么核对是不是绑了你的 Wise 美元账户？
 在这个页面里看 **Bank accounts** 列表：
-- 如果看到末尾四位是 **`•••• 8010`**（对应你 Wise 账号 `213324188010`），币种是 **USD**，且标记为 **Default（默认）**，就说明已经绑好了。
+- 如果看到末尾四位是 **`•••• 8010`**（对应你 Wise 账号 `[REDACTED_BANK_INFO]`），币种是 **USD**，且标记为 **Default（默认）**，就说明已经绑好了。
 - 如果还没绑，或者绑的是其他卡：点 **+ Add bank account（添加银行账户）** → 国家选 **United States**、币种选 **USD** → 填入 Wise 里点 `🏛 213324188010` 看到的 **ACH Routing Number（9位）** 和 **Account Number（`213324188010`）**，保存后设为默认即可。
 
 ### 3. 顺便确认你的 Stripe 是不是美区
@@ -3435,7 +3435,7 @@ https://github.com/peizhensheng-ux/ai-profile
 
 ### 🧑 **User** (2026-12-15 22:43:20)
 
-ghp_[REDACTED]
+[REDACTED_GITHUB_TOKEN]
 
 ---
 
@@ -3502,7 +3502,7 @@ ghp_[REDACTED]
 2. 在该目录下创建 .gitignore，排除 node_modules/、.next/、out/、__pycache__/、*.pyc、testedriglab/dist/、testedriglab/testedriglab-dist-latest.zip、*.db-wal、*.db-shm、.DS_Store、Thumbs.db
 3. 用 Node 的 node:sqlite 对 creator-workbench/data/workbench.db 执行一次 PRAGMA wal_checkpoint(TRUNCATE); 确保所有数据都合并进主数据库文件
 4. 初始化 git（branch 为 main），提交所有文件并 push 到私有仓库：https://github.com/peizhensheng-ux/creator-workbench-sync.git
-（注：我的 GitHub 用户名是 peizhensheng-ux，Token 是 ghp_[REDACTED]）
+（注：我的 GitHub 用户名是 peizhensheng-ux，Token 是 [REDACTED_GITHUB_TOKEN]）
 ```
 
 等明天单位推上去之后，明晚你回家打开 Mac 跟我说一声 **“单位已经推上去了”**，我直接帮你把最新版拉回这台 Mac 并接好跨平台路径兼容，以后两边就永远 10 秒同步一致了！
