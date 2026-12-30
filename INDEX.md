@@ -1,19 +1,21 @@
 # 对话同步索引（Office Windows ↔ GitHub ↔ Home Mac）
 
-最后同步时间：2026-12-29 17:50:08
+最后同步时间：2026-12-30 17:50:06
 
 | 日期 | 对话 ID | 对话标题 / 摘要 | 消息数 | 链接 |
 | --- | --- | --- | --- | --- |
-| 2026-12-28 | `0eaf6138` | 【测评站】TestedRigLab 网站运营与 SEO 优化 | 35 | [0eaf6138.md](conversations/2026-12-28/0eaf6138.md) |
-| 2026-12-29 | `3d9bc98b` | 3d9bc98b | 1 | [3d9bc98b.md](conversations/2026-12-29/3d9bc98b.md) |
-| 2026-12-29 | `2f0c22fd` | 2f0c22fd | 1 | [2f0c22fd.md](conversations/2026-12-29/2f0c22fd.md) |
-| 2026-12-29 | `90cee59f` | 90cee59f | 1 | [90cee59f.md](conversations/2026-12-29/90cee59f.md) |
-| 2026-12-29 | `82e8a558` | 82e8a558 | 1 | [82e8a558.md](conversations/2026-12-29/82e8a558.md) |
-| 2026-12-29 | `764ac156` | 764ac156 | 1 | [764ac156.md](conversations/2026-12-29/764ac156.md) |
+| 2026-12-28 | `af04074b` | [整理总控] 历史对话切割分类与重建归档 | 22 | [af04074b.md](conversations/2026-12-28/af04074b.md) |
+| 2026-12-28 | `6b1051fb` | 【道家与视频】道家自媒体素材、TikTok 与 CapCut 大赛 | 26 | [6b1051fb.md](conversations/2026-12-28/6b1051fb.md) |
+| 2026-12-30 | `5ac11252` | 5ac11252 | 1 | [5ac11252.md](conversations/2026-12-30/5ac11252.md) |
+| 2026-12-28 | `0eaf6138` | 【测评站】TestedRigLab 网站运营与 SEO 优化 | 36 | [0eaf6138.md](conversations/2026-12-28/0eaf6138.md) |
+| 2026-12-30 | `3d9bc98b` | 3d9bc98b | 1 | [3d9bc98b.md](conversations/2026-12-30/3d9bc98b.md) |
+| 2026-12-30 | `2f0c22fd` | 2f0c22fd | 1 | [2f0c22fd.md](conversations/2026-12-30/2f0c22fd.md) |
+| 2026-12-30 | `90cee59f` | 90cee59f | 1 | [90cee59f.md](conversations/2026-12-30/90cee59f.md) |
+| 2026-12-30 | `82e8a558` | 82e8a558 | 1 | [82e8a558.md](conversations/2026-12-30/82e8a558.md) |
+| 2026-12-30 | `764ac156` | 764ac156 | 1 | [764ac156.md](conversations/2026-12-30/764ac156.md) |
 | 2026-12-28 | `09b143fa` | 【学习笔记】AI/商业课程学习与文档整理 | 14 | [09b143fa.md](conversations/2026-12-28/09b143fa.md) |
-| 2026-12-29 | `1cc453eb` | 1cc453eb | 1 | [1cc453eb.md](conversations/2026-12-29/1cc453eb.md) |
-| 2026-12-29 | `430a8747` | 430a8747 | 1 | [430a8747.md](conversations/2026-12-29/430a8747.md) |
-| 2026-12-28 | `6b1051fb` | 【道家与视频】道家自媒体素材、TikTok 与 CapCut 大赛 | 17 | [6b1051fb.md](conversations/2026-12-28/6b1051fb.md) |
+| 2026-12-30 | `1cc453eb` | 1cc453eb | 1 | [1cc453eb.md](conversations/2026-12-30/1cc453eb.md) |
+| 2026-12-30 | `430a8747` | 430a8747 | 1 | [430a8747.md](conversations/2026-12-30/430a8747.md) |
 | 2026-12-29 | `5fb9a7d0` | 5fb9a7d0 | 2 | [5fb9a7d0.md](conversations/2026-12-29/5fb9a7d0.md) |
 | 2026-12-29 | `d9a1d388` | d9a1d388 | 1 | [d9a1d388.md](conversations/2026-12-29/d9a1d388.md) |
 | 2026-12-29 | `02bef8cb` | 02bef8cb | 1 | [02bef8cb.md](conversations/2026-12-29/02bef8cb.md) |
@@ -95,25 +97,24 @@
 | 2026-12-29 | `0023787a` | 0023787a | 1 | [0023787a.md](conversations/2026-12-29/0023787a.md) |
 | 2026-12-29 | `52fbdb32` | 52fbdb32 | 1 | [52fbdb32.md](conversations/2026-12-29/52fbdb32.md) |
 | 2026-12-28 | `ba45fe44` | 咨询虚拟卡开卡充值要求 | 4 | [ba45fe44.md](conversations/2026-12-28/ba45fe44.md) |
-| 2026-12-28 | `af04074b` | [整理总控] 历史对话切割分类与重建归档 | 15 | [af04074b.md](conversations/2026-12-28/af04074b.md) |
-| 2026-12-29 | `970965bf` | 970965bf | 2 | [970965bf.md](conversations/2026-12-29/970965bf.md) |
+| 2026-12-30 | `970965bf` | 970965bf | 2 | [970965bf.md](conversations/2026-12-30/970965bf.md) |
 | 2026-12-28 | `5ac02a61` | 【单位办公】公司发文资料与制度文档处理 | 2 | [5ac02a61.md](conversations/2026-12-28/5ac02a61.md) |
 | 2026-12-28 | `c728b9df` | 【工作台与同步】Creator Workbench 与双机/知识库同步 | 2 | [c728b9df.md](conversations/2026-12-28/c728b9df.md) |
 | 2026-12-28 | `b2ab823b` | 【联盟营销】海外联盟平台申请、选品与收款 | 2 | [b2ab823b.md](conversations/2026-12-28/b2ab823b.md) |
 | 2026-12-24 | `7b12a0af` | [旧档-已拆分] CapCut积分/语音转文字/GSC索引/课程笔记 | 23 | [7b12a0af.md](conversations/2026-12-24/7b12a0af.md) |
 | 2026-12-14 | `c2554141` | [旧档-已拆分] 199轮综合长对话(工作台/测评站/联盟/同步/道家) | 451 | [c2554141.md](conversations/2026-12-14/c2554141.md) |
-| 2026-12-29 | `3cc35fdc` | 3cc35fdc | 1 | [3cc35fdc.md](conversations/2026-12-29/3cc35fdc.md) |
+| 2026-12-30 | `3cc35fdc` | 3cc35fdc | 1 | [3cc35fdc.md](conversations/2026-12-30/3cc35fdc.md) |
 | 2026-12-28 | `a04eef80` | 【道家与视频】道家自媒体素材、TikTok 与 CapCut 大赛 | 33 | [a04eef80.md](conversations/2026-12-28/a04eef80.md) |
 | 2026-12-28 | `21b4b5a0` | 【测评站】TestedRigLab 网站运营与 SEO 优化 | 2 | [21b4b5a0.md](conversations/2026-12-28/21b4b5a0.md) |
 | 2026-12-28 | `74f6a104` | 【工作台与同步】Creator Workbench 与双机/知识库同步 | 2 | [74f6a104.md](conversations/2026-12-28/74f6a104.md) |
 | 2026-12-28 | `7b5a075d` | 【联盟营销】海外联盟平台申请、选品与收款 | 2 | [7b5a075d.md](conversations/2026-12-28/7b5a075d.md) |
 | 2026-12-28 | `f6ebb8e5` | 【学习笔记】AI/商业课程学习与文档整理 | 2 | [f6ebb8e5.md](conversations/2026-12-28/f6ebb8e5.md) |
-| 2026-12-29 | `bb995c6b` | bb995c6b | 4 | [bb995c6b.md](conversations/2026-12-29/bb995c6b.md) |
-| 2026-12-29 | `1f5ec898` | 1f5ec898 | 2 | [1f5ec898.md](conversations/2026-12-29/1f5ec898.md) |
-| 2026-12-29 | `a06b2d47` | a06b2d47 | 1 | [a06b2d47.md](conversations/2026-12-29/a06b2d47.md) |
-| 2026-12-29 | `aec79334` | aec79334 | 1 | [aec79334.md](conversations/2026-12-29/aec79334.md) |
-| 2026-12-29 | `ec1c527e` | ec1c527e | 1 | [ec1c527e.md](conversations/2026-12-29/ec1c527e.md) |
-| 2026-12-29 | `68d72cee` | 68d72cee | 2 | [68d72cee.md](conversations/2026-12-29/68d72cee.md) |
+| 2026-12-30 | `bb995c6b` | bb995c6b | 4 | [bb995c6b.md](conversations/2026-12-30/bb995c6b.md) |
+| 2026-12-30 | `1f5ec898` | 1f5ec898 | 2 | [1f5ec898.md](conversations/2026-12-30/1f5ec898.md) |
+| 2026-12-30 | `a06b2d47` | a06b2d47 | 1 | [a06b2d47.md](conversations/2026-12-30/a06b2d47.md) |
+| 2026-12-30 | `aec79334` | aec79334 | 1 | [aec79334.md](conversations/2026-12-30/aec79334.md) |
+| 2026-12-30 | `ec1c527e` | ec1c527e | 1 | [ec1c527e.md](conversations/2026-12-30/ec1c527e.md) |
+| 2026-12-30 | `68d72cee` | 68d72cee | 2 | [68d72cee.md](conversations/2026-12-30/68d72cee.md) |
 | 2026-12-24 | `20beb1e3` | [整理总控] 家里Mac历史对话同步与分类重建 | 74 | [20beb1e3.md](conversations/2026-12-24/20beb1e3.md) |
 | 2026-12-24 | `9768cbb9` | [旧档-已合并] CapCut×ADC视频大赛调研 | 96 | [9768cbb9.md](conversations/2026-12-24/9768cbb9.md) |
 | 2026-12-18 | `55cea8c0` | [旧档-已拆分] Awin与Impact商家筛选申请 | 39 | [55cea8c0.md](conversations/2026-12-18/55cea8c0.md) |
@@ -128,26 +129,26 @@
 | 2026-12-19 | `74012c5e` | [旧档-已合并] 道家冥想自媒体矩阵与工作台搭建 | 123 | [74012c5e.md](conversations/2026-12-19/74012c5e.md) |
 | 2026-12-19 | `43d5564c` | [旧档-一次性] Bytebot自动控制电脑GitHub调研 | 20 | [43d5564c.md](conversations/2026-12-19/43d5564c.md) |
 | 2026-12-19 | `913414a7` | [旧档-已合并] 仓库进度同步与代码优化规则 | 44 | [913414a7.md](conversations/2026-12-19/913414a7.md) |
-| 2026-12-29 | `cb6117e1` | cb6117e1 | 3 | [cb6117e1.md](conversations/2026-12-29/cb6117e1.md) |
-| 2026-12-29 | `a9795875` | a9795875 | 5 | [a9795875.md](conversations/2026-12-29/a9795875.md) |
+| 2026-12-30 | `cb6117e1` | cb6117e1 | 3 | [cb6117e1.md](conversations/2026-12-30/cb6117e1.md) |
+| 2026-12-30 | `a9795875` | a9795875 | 5 | [a9795875.md](conversations/2026-12-30/a9795875.md) |
 | 2026-12-18 | `40e580cf` | [旧档-已拆分] 联盟收款税务配置与GitHub工具安装 | 93 | [40e580cf.md](conversations/2026-12-18/40e580cf.md) |
-| 2026-12-29 | `9cc241c7` | 9cc241c7 | 1 | [9cc241c7.md](conversations/2026-12-29/9cc241c7.md) |
-| 2026-12-29 | `54a37966` | 54a37966 | 2 | [54a37966.md](conversations/2026-12-29/54a37966.md) |
-| 2026-12-29 | `0f9764d1` | 0f9764d1 | 1 | [0f9764d1.md](conversations/2026-12-29/0f9764d1.md) |
-| 2026-12-29 | `a64f7248` | a64f7248 | 1 | [a64f7248.md](conversations/2026-12-29/a64f7248.md) |
-| 2026-12-29 | `fbceff9b` | fbceff9b | 1 | [fbceff9b.md](conversations/2026-12-29/fbceff9b.md) |
-| 2026-12-29 | `c3d03a25` | c3d03a25 | 1 | [c3d03a25.md](conversations/2026-12-29/c3d03a25.md) |
-| 2026-12-29 | `6931acb4` | 6931acb4 | 1 | [6931acb4.md](conversations/2026-12-29/6931acb4.md) |
-| 2026-12-29 | `e2e4ab90` | e2e4ab90 | 1 | [e2e4ab90.md](conversations/2026-12-29/e2e4ab90.md) |
-| 2026-12-29 | `eb4677dd` | eb4677dd | 1 | [eb4677dd.md](conversations/2026-12-29/eb4677dd.md) |
-| 2026-12-29 | `38d361cd` | 38d361cd | 1 | [38d361cd.md](conversations/2026-12-29/38d361cd.md) |
+| 2026-12-30 | `9cc241c7` | 9cc241c7 | 1 | [9cc241c7.md](conversations/2026-12-30/9cc241c7.md) |
+| 2026-12-30 | `54a37966` | 54a37966 | 2 | [54a37966.md](conversations/2026-12-30/54a37966.md) |
+| 2026-12-30 | `0f9764d1` | 0f9764d1 | 1 | [0f9764d1.md](conversations/2026-12-30/0f9764d1.md) |
+| 2026-12-30 | `a64f7248` | a64f7248 | 1 | [a64f7248.md](conversations/2026-12-30/a64f7248.md) |
+| 2026-12-30 | `fbceff9b` | fbceff9b | 1 | [fbceff9b.md](conversations/2026-12-30/fbceff9b.md) |
+| 2026-12-30 | `c3d03a25` | c3d03a25 | 1 | [c3d03a25.md](conversations/2026-12-30/c3d03a25.md) |
+| 2026-12-30 | `6931acb4` | 6931acb4 | 1 | [6931acb4.md](conversations/2026-12-30/6931acb4.md) |
+| 2026-12-30 | `e2e4ab90` | e2e4ab90 | 1 | [e2e4ab90.md](conversations/2026-12-30/e2e4ab90.md) |
+| 2026-12-30 | `eb4677dd` | eb4677dd | 1 | [eb4677dd.md](conversations/2026-12-30/eb4677dd.md) |
+| 2026-12-30 | `38d361cd` | 38d361cd | 1 | [38d361cd.md](conversations/2026-12-30/38d361cd.md) |
 | 2026-12-17 | `b662e34e` | [旧档-一次性] Apple无线充电提示音排查 | 2 | [b662e34e.md](conversations/2026-12-17/b662e34e.md) |
 | 2026-12-17 | `c5b6da86` | [旧档-已合并] Hostinger部署TestedRigLab测试 | 4 | [c5b6da86.md](conversations/2026-12-17/c5b6da86.md) |
 | 2026-12-16 | `835dfb75` | [旧档-已合并] 2026公司发文资料Python清洗 | 15 | [835dfb75.md](conversations/2026-12-16/835dfb75.md) |
 | 2026-12-16 | `907e83db` | [旧档-一次性] 美版卡贴机AppleID解锁咨询 | 7 | [907e83db.md](conversations/2026-12-16/907e83db.md) |
 | 2026-12-16 | `f5052f66` | [旧档-一次性] Google Workspace版Antigravity动态 | 2 | [f5052f66.md](conversations/2026-12-16/f5052f66.md) |
 | 2026-12-15 | `06f582e7` | [旧档-已合并] Kobeissi商业思维总结与登录排查 | 13 | [06f582e7.md](conversations/2026-12-15/06f582e7.md) |
-| 2026-12-29 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-29/ab2d4dd2.md) |
+| 2026-12-30 | `ab2d4dd2` | ab2d4dd2 | 1 | [ab2d4dd2.md](conversations/2026-12-30/ab2d4dd2.md) |
 | 2026-12-15 | `778e2367` | [旧档-已合并] 个人AI档案库ai-profile与WorkBuddy迁移 | 42 | [778e2367.md](conversations/2026-12-15/778e2367.md) |
 | 2026-12-14 | `21aee88f` | 你怎么没有汉化 | 4 | [21aee88f.md](conversations/2026-12-14/21aee88f.md) |
 | 2026-12-12 | `4e4bacea` | [旧档-已合并] Monid与TikHub初始配置 | 347 | [4e4bacea.md](conversations/2026-12-12/4e4bacea.md) |
